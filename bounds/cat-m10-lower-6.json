@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1",
+  "orbit": "cat",
+  "m": 10,
+  "direction": "lower",
+  "rank": 6,
+  "certificate": {
+    "script": "verify_challenge/cert_cat_m9_m10_projection.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(cat_10) >= 6"
+  },
+  "provenance": {
+    "author": "Eric Moore",
+    "reference": "bounds/cat-m8-lower-6.json (Jonas Helsen)",
+    "method": "projection monotonicity (computational-basis postselection of the last qubit) applied to the exact bound chi(cat_8) >= 6",
+    "date": "2026-12-01",
+    "github": [
+      "emooreatx"
+    ],
+    "compute": {
+      "cpu_hours": 0.0,
+      "wall_clock_hours": 0.0,
+      "runs": 0,
+      "hardware": "none beyond the m=8 certificate, which this cell re-runs"
+    }
+  },
+  "notes": "chi(psi (x) phi) >= chi(psi) when phi has a nonzero computational amplitude, applied 2 time(s) to chi(cat_8) >= 6, the bound of bounds/cat-m8-lower-6.json (Jonas Helsen). The step is <0| on the last qubit in the computational (Z) basis: <0|_last cat_{m+1} = 2^(-1/2) cat_m exactly, since the even-weight strings with last bit 0 are those of cat_m with the same phases; each stabilizer term goes to a stabilizer ray or zero. The wrapper verify_challenge/cert_cat_m9_m10_projection.py checks the identity at m = 8 and 9 in exact arithmetic, runs cert_cat_m8_pauli.py afresh, requires its claim line and prints the derived ones. Puts the cell at 6 <= chi <= 9 (the recorded upper bound), replacing the recorded lower bound of 4 that this narrows."
+}
