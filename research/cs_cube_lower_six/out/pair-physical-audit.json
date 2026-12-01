@@ -1,0 +1,35 @@
+{
+  "inputs_sha256": {
+    "anchor-orbits.tsv": "91fb80a7c50a1f115165dd080cf6a0d878da86dc2d556762ac5966bb1499635e",
+    "pair-orbits.tsv": "eee6467d87a23a858feec29a824afc924cdca8070fd038d996c8dab6bf3782dd",
+    "pair-projection-receipts.tsv": "f535af22a2b27514c00d1e469d9904bd0a9df06b08728d36a4183caffab275c6",
+    "pair-projection-seeds.json": "d85854eaf2af61401a82a265df3f1463cf3b931e5534dc4982025f63e5d7cb16"
+  },
+  "group_transformations_per_seed": 165888,
+  "certified_seed_labels_used_as_input": 9,
+  "distinct_physical_signed_subgroups_per_seed": {
+    "4739158": 165888,
+    "284766": 41472,
+    "284933": 41472,
+    "5265507": 41472,
+    "5265510": 82944,
+    "282885": 82944,
+    "1069146": 41472,
+    "280682": 41472,
+    "278801": 2592
+  },
+  "distinct_physical_signed_subgroups_in_union": 541728,
+  "pair_representatives": 13187,
+  "supplied_receipts": 13186,
+  "verified_actual_eliminations_and_signed_conjugacies": 13186,
+  "individually_checked_pauli_eliminations": 26372,
+  "direct_six_qubit_matrix_replays": 39558,
+  "missing_or_unverified_pair_ids": [
+    5735
+  ],
+  "receipt_failures": [],
+  "positive_and_negative_controls_passed": true,
+  "wrong_eigenvalue_sign_rejected_on_first_real_pair": true,
+  "scope": "Seed four-qubit rank verdicts and pair enumeration supplied; both eigenvalue eliminations and a concrete six-qubit (anti)unitary witness checked for every accepted receipt.",
+  "physical_orbit_archive_sha256": "f23232b920ceb9e0242c4b716fbd18374e20979cee8ae17007c6ac98b0c68e01"
+}

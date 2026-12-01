@@ -1,0 +1,59 @@
+{
+  "complete_pool_numerator_condition": "4096*fidelity >= 287; lowest realized numerator 288",
+  "source_cpp_sha256": "29060af8625125e4b27cd5df5f1be66cf0f2bee5dbd106d1b292b6863b0a7a37",
+  "input_orbits_sha256": "91fb80a7c50a1f115165dd080cf6a0d878da86dc2d556762ac5966bb1499635e",
+  "old_counts_sha256": "47e04ddff6ab769d444626afcf41d1a343bd381b113d35ce68bbea329828677a",
+  "table_sha256": "1b4f683f57e22d134b828fae02b5c2f1ae9bf1f92a0569cd8a3855d38ea2d7b4",
+  "first_count": 32,
+  "old_bin_match_of_both_types_in_all_32_rows": true,
+  "sum_over_representatives": {
+    "old_orthogonal": 219862,
+    "old_unbiased": 127902,
+    "below_one_tenth_orthogonal": 0,
+    "below_one_tenth_unbiased": 28237,
+    "all_orthogonal": 219862,
+    "all_unbiased": 156139,
+    "below_one_tenth": 28237,
+    "all_second_candidates": 376001
+  },
+  "sum_over_all_physical_firsts": {
+    "old_orthogonal": 961629912,
+    "old_unbiased": 578076416,
+    "below_one_tenth_orthogonal": 0,
+    "below_one_tenth_unbiased": 132423936,
+    "all_orthogonal": 961629912,
+    "all_unbiased": 710500352,
+    "below_one_tenth": 132423936,
+    "all_second_candidates": 1672130264
+  },
+  "complete_counts_stderr": "all_rays 315057600 theoretical_integer_cutoff 287 minimum_observed_score 288 complete_pool 3699560 old_pool 418472 lower_score_pool 3281088 surviving_first_orbits 32 first_orbit_weight 201896\n",
+  "independent_stream_checks": [
+    {
+      "orbit": 27,
+      "stream_rows": 17954,
+      "stream_sha256": "a9a2f072ee8733c33b8995013a4cef28d3ff59f8f1ba3a868e798b5068950d1e",
+      "all_rows_certified_by_dense_64_component_residual": true,
+      "parameter_mask_samples": 142,
+      "old_orthogonal": 6561,
+      "old_unbiased": 9034,
+      "below_one_tenth_orthogonal": 0,
+      "below_one_tenth_unbiased": 2359,
+      "stderr": "all_rays 315057600 theoretical_integer_cutoff 287 minimum_observed_score 288 complete_pool 3699560 old_pool 418472 lower_score_pool 3281088 surviving_first_orbits 32 first_orbit_weight 201896\n"
+    },
+    {
+      "orbit": 42,
+      "stream_rows": 1610,
+      "stream_sha256": "f8fa06128243a79fae8e10bccf348c54c875f0cd343a1ce38537b7d5c15f1153",
+      "all_rows_certified_by_dense_64_component_residual": true,
+      "parameter_mask_samples": 13,
+      "old_orthogonal": 0,
+      "old_unbiased": 1370,
+      "below_one_tenth_orthogonal": 0,
+      "below_one_tenth_unbiased": 240,
+      "stderr": "all_rays 315057600 theoretical_integer_cutoff 287 minimum_observed_score 288 complete_pool 3699560 old_pool 418472 lower_score_pool 3281088 surviving_first_orbits 32 first_orbit_weight 201896\n"
+    }
+  ],
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "seconds": 2.3
+}

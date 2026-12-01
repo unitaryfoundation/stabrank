@@ -1,0 +1,26 @@
+{
+  "schema_version": "0.1",
+  "orbit": "CS",
+  "m": 3,
+  "rank": 6,
+  "direction": "lower",
+  "certificate": {
+    "script": "verify_challenge/cert_cs_cube_lower_six.py",
+    "expect": "CERTIFIED chi(CS^3) >= 6",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Yuchen Liu",
+    "reference": "Yuchen Liu, The exact stabilizer rank of three controlled-S magic states (2026). Certificate guide: research/cs_cube_lower_six/README.md.",
+    "method": "Pauli postselection, affine stabilizer census, exact Gram constraints and finite-field incidence certificates",
+    "date": "2026-11-30",
+    "compute": {
+      "gpu_hours": 0,
+      "hardware": "Local arm64 Mac CPU for certificate discovery and reproduction. OpenAI Codex inference was remote. Aggregate search CPU-hours and inference costs are unavailable."
+    },
+    "github": [
+      "xiaoxiaoy0819"
+    ]
+  },
+  "notes": "Five arbitrary pure six-qubit stabilizer rays with complex coefficients cannot span the three-copy CS state. The existing six-term upper bound closes the interval. Yuchen Liu (School of Physics, Peking University) selected the question and directed the research. OpenAI Codex developed the reductions, implemented the tests and drafted the manuscript. Separate model-assisted checks were run locally. The multi-file lower certificate requires a maintainer to stage the included research files under the documented fork CI policy."
+}
