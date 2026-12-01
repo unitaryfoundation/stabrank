@@ -5672,6 +5672,106 @@
     "note": "The complete list of six-term stabilizer decompositions of |sqrtT>^5 lives in the stored batch outputs under research/sqrtt_m5_rank6/results/: for each of the 8,585 orbit representatives of the five-qubit stabilizer states under S_5 x <S^(x)5>, the residue classes modulo V4 + span(pivot) under two primes and every class that could carry a decomposition (one candidate set in all, the 18 symmetric states). The certificate re-enumerates the dictionary and checks its hash, verifies that the stored pivots meet every orbit exactly once, re-runs two blocks from scratch (seed printed) and compares them byte for byte, re-decides the candidate set exactly over Q(zeta_16) (3,375 decompositions, their exact coefficients), closes the list under the group, and runs the lift to six copies in full; completeness rests on the stored outputs and on research/sqrtt_m5_rank6/census.py, which regenerates any block (census.py run 5 OUT --pivots ...).",
     "total": 859
    }
+  },
+  {
+   "slug": "cat-m10-lower-6",
+   "orbit": "cat",
+   "m": 10,
+   "direction": "lower",
+   "rank": 6,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-01",
+   "author": "Eric Moore",
+   "github": [
+    "emooreatx"
+   ],
+   "method": "projection monotonicity (computational-basis postselection of the last qubit) applied to the exact bound chi(cat_8) >= 6",
+   "reference": "bounds/cat-m8-lower-6.json (Jonas Helsen)",
+   "compute": {
+    "cpu_hours": 0.0,
+    "wall_clock_hours": 0.0,
+    "runs": 0,
+    "hardware": "none beyond the m=8 certificate, which this cell re-runs"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "cat-m9-lower-6",
+   "orbit": "cat",
+   "m": 9,
+   "direction": "lower",
+   "rank": 6,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-01",
+   "author": "Eric Moore",
+   "github": [
+    "emooreatx"
+   ],
+   "method": "projection monotonicity (computational-basis postselection of the last qubit) applied to the exact bound chi(cat_8) >= 6",
+   "reference": "bounds/cat-m8-lower-6.json (Jonas Helsen)",
+   "compute": {
+    "cpu_hours": 0.0,
+    "wall_clock_hours": 0.0,
+    "runs": 0,
+    "hardware": "none beyond the m=8 certificate, which this cell re-runs"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "qubit_H-m10-lower-10",
+   "orbit": "qubit_H",
+   "m": 10,
+   "direction": "lower",
+   "rank": 10,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-01",
+   "author": "Eric Moore",
+   "github": [
+    "emooreatx"
+   ],
+   "method": "projection monotonicity applied to the exact bound chi(|H>^9) >= 10",
+   "reference": "bounds/qubit_H-m9-lower-10.json (Jonas Helsen)",
+   "compute": {
+    "cpu_hours": 0.0,
+    "wall_clock_hours": 0.0,
+    "runs": 0,
+    "hardware": "none beyond the m=9 certificate, which this cell re-runs"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "qubit_H-m8-lower-8",
+   "orbit": "qubit_H",
+   "m": 8,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-01",
+   "author": "Eric Moore",
+   "github": [
+    "emooreatx"
+   ],
+   "method": "projection monotonicity applied to the exact bound chi(|H>^7) >= 8",
+   "reference": "bounds/qubit_H-m7-lower-8.json (Jonas Helsen)",
+   "compute": {
+    "cpu_hours": 0.0,
+    "wall_clock_hours": 0.0,
+    "runs": 0,
+    "hardware": "none beyond the m=7 certificate, which this cell re-runs"
+   },
+   "budget_s": null,
+   "attested": null
   }
  ]
 }

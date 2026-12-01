@@ -1,6 +1,6 @@
 {
  "generated_from": "bounds/",
- "head": "aa3ee8491908e289345b9b9bd69abe7441652894",
+ "head": "88cb221d6fcdce3baea7d4e438d48c2c98037480",
  "generated": "2026-12-01",
  "since": "2026-09-15",
  "exponents": [
@@ -896,11 +896,11 @@
    "orbit": "qubit_H",
    "m": 8,
    "lower": {
-    "rank": 6,
-    "tier": "attested",
-    "slug": "qubit_H-m8-lower-6",
-    "date": "2026-09-22",
-    "board_date": "2026-09-22",
+    "rank": 8,
+    "tier": "verified",
+    "slug": "qubit_H-m8-lower-8",
+    "date": "2026-12-01",
+    "board_date": "2026-12-01",
     "moved_since": true
    },
    "upper": {
@@ -940,11 +940,11 @@
    "orbit": "qubit_H",
    "m": 10,
    "lower": {
-    "rank": 6,
-    "tier": "attested",
-    "slug": "qubit_H-m10-lower-6",
-    "date": "2026-09-22",
-    "board_date": "2026-09-22",
+    "rank": 10,
+    "tier": "verified",
+    "slug": "qubit_H-m10-lower-10",
+    "date": "2026-12-01",
+    "board_date": "2026-12-01",
     "moved_since": true
    },
    "upper": {
@@ -1754,11 +1754,11 @@
    "orbit": "cat",
    "m": 9,
    "lower": {
-    "rank": 4,
+    "rank": 6,
     "tier": "verified",
-    "slug": "cat-m9-lower-4",
-    "date": "2026-11-10",
-    "board_date": "2026-11-15",
+    "slug": "cat-m9-lower-6",
+    "date": "2026-12-01",
+    "board_date": "2026-12-01",
     "moved_since": true
    },
    "upper": {
@@ -1776,11 +1776,11 @@
    "orbit": "cat",
    "m": 10,
    "lower": {
-    "rank": 4,
+    "rank": 6,
     "tier": "verified",
-    "slug": "cat-m10-lower-4",
-    "date": "2026-11-10",
-    "board_date": "2026-11-15",
+    "slug": "cat-m10-lower-6",
+    "date": "2026-12-01",
+    "board_date": "2026-12-01",
     "moved_since": true
    },
    "upper": {
@@ -2974,6 +2974,22 @@
   {
    "orbit": "qubit_H",
    "m": 8,
+   "rank": 8,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "qubit_H-m8-lower-8"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "qubit_H",
+   "m": 8,
    "rank": 12,
    "runs": 1,
    "log_runs": 0,
@@ -3081,6 +3097,22 @@
    ],
    "board": [
     "attested"
+   ]
+  },
+  {
+   "orbit": "qubit_H",
+   "m": 10,
+   "rank": 10,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "qubit_H-m10-lower-10"
+   ],
+   "board": [
+    "verified"
    ]
   },
   {
@@ -4232,6 +4264,22 @@
   {
    "orbit": "cat",
    "m": 9,
+   "rank": 6,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "cat-m9-lower-6"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "cat",
+   "m": 9,
    "rank": 9,
    "runs": 1,
    "log_runs": 0,
@@ -4256,6 +4304,22 @@
    "cpu_hours_per_solution": 0.0,
    "bounds": [
     "cat-m10-lower-4"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "cat",
+   "m": 10,
+   "rank": 6,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "cat-m10-lower-6"
    ],
    "board": [
     "verified"
@@ -4587,6 +4651,15 @@
    "median_declared": 0.0,
    "cum_cpu_hours": 8490.652811111113,
    "cum_discoveries": 216
+  },
+  {
+   "date": "2026-12-01",
+   "seeded": false,
+   "cpu_hours": 0.0,
+   "discoveries": 4,
+   "median_declared": 0.0,
+   "cum_cpu_hours": 8490.652811111113,
+   "cum_discoveries": 220
   }
  ],
  "bounds": [
@@ -8333,6 +8406,41 @@
    }
   },
   {
+   "slug": "cat-m10-lower-6",
+   "file": "bounds/cat-m10-lower-6.json",
+   "orbit": "cat",
+   "m": 10,
+   "direction": "lower",
+   "rank": 6,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-01",
+   "author": "Eric Moore",
+   "reference": "bounds/cat-m8-lower-6.json (Jonas Helsen)",
+   "method": "projection monotonicity (computational-basis postselection of the last qubit) applied to the exact bound chi(cat_8) >= 6",
+   "pull_request": 210,
+   "merge_commit": "88cb221d6fcdce3baea7d4e438d48c2c98037480",
+   "merge_date": "2026-12-01",
+   "added_commit": "fd68bd45e6d4a97057e9dccba5c6fb5f7574f823",
+   "added_date": "2026-12-01",
+   "added_subject": "qubit_H m = 8, 10 and cat m = 9, 10: lower bounds by projection monotonicity, with two wrapper certificates",
+   "receipt": "certs/cat-m10-lower-6.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_cat_m9_m10_projection.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.0,
+    "wall_clock_hours": 0.0,
+    "runs": 0,
+    "hardware": "none beyond the m=8 certificate, which this cell re-runs"
+   }
+  },
+  {
    "slug": "cat-m10-upper-9",
    "file": "bounds/cat-m10-upper-9.json",
    "orbit": "cat",
@@ -9093,6 +9201,41 @@
    }
   },
   {
+   "slug": "cat-m9-lower-6",
+   "file": "bounds/cat-m9-lower-6.json",
+   "orbit": "cat",
+   "m": 9,
+   "direction": "lower",
+   "rank": 6,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-01",
+   "author": "Eric Moore",
+   "reference": "bounds/cat-m8-lower-6.json (Jonas Helsen)",
+   "method": "projection monotonicity (computational-basis postselection of the last qubit) applied to the exact bound chi(cat_8) >= 6",
+   "pull_request": 210,
+   "merge_commit": "88cb221d6fcdce3baea7d4e438d48c2c98037480",
+   "merge_date": "2026-12-01",
+   "added_commit": "fd68bd45e6d4a97057e9dccba5c6fb5f7574f823",
+   "added_date": "2026-12-01",
+   "added_subject": "qubit_H m = 8, 10 and cat m = 9, 10: lower bounds by projection monotonicity, with two wrapper certificates",
+   "receipt": "certs/cat-m9-lower-6.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_cat_m9_m10_projection.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.0,
+    "wall_clock_hours": 0.0,
+    "runs": 0,
+    "hardware": "none beyond the m=8 certificate, which this cell re-runs"
+   }
+  },
+  {
    "slug": "cat-m9-upper-9",
    "file": "bounds/cat-m9-upper-9.json",
    "orbit": "cat",
@@ -9196,6 +9339,41 @@
     "wall_clock_hours": 0.001,
     "runs": 1,
     "hardware": "Apple silicon laptop, one core; direct construction, no search"
+   }
+  },
+  {
+   "slug": "qubit_H-m10-lower-10",
+   "file": "bounds/qubit_H-m10-lower-10.json",
+   "orbit": "qubit_H",
+   "m": 10,
+   "direction": "lower",
+   "rank": 10,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-01",
+   "author": "Eric Moore",
+   "reference": "bounds/qubit_H-m9-lower-10.json (Jonas Helsen)",
+   "method": "projection monotonicity applied to the exact bound chi(|H>^9) >= 10",
+   "pull_request": 210,
+   "merge_commit": "88cb221d6fcdce3baea7d4e438d48c2c98037480",
+   "merge_date": "2026-12-01",
+   "added_commit": "fd68bd45e6d4a97057e9dccba5c6fb5f7574f823",
+   "added_date": "2026-12-01",
+   "added_subject": "qubit_H m = 8, 10 and cat m = 9, 10: lower bounds by projection monotonicity, with two wrapper certificates",
+   "receipt": "certs/qubit_H-m10-lower-10.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_h_m8_m10_projection.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.0,
+    "wall_clock_hours": 0.0,
+    "runs": 0,
+    "hardware": "none beyond the m=9 certificate, which this cell re-runs"
    }
   },
   {
@@ -10112,6 +10290,41 @@
     "wall_clock_hours": 0.0,
     "runs": 0,
     "hardware": "none beyond the m=6 certificate, which this cell re-runs"
+   }
+  },
+  {
+   "slug": "qubit_H-m8-lower-8",
+   "file": "bounds/qubit_H-m8-lower-8.json",
+   "orbit": "qubit_H",
+   "m": 8,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-01",
+   "author": "Eric Moore",
+   "reference": "bounds/qubit_H-m7-lower-8.json (Jonas Helsen)",
+   "method": "projection monotonicity applied to the exact bound chi(|H>^7) >= 8",
+   "pull_request": 210,
+   "merge_commit": "88cb221d6fcdce3baea7d4e438d48c2c98037480",
+   "merge_date": "2026-12-01",
+   "added_commit": "fd68bd45e6d4a97057e9dccba5c6fb5f7574f823",
+   "added_date": "2026-12-01",
+   "added_subject": "qubit_H m = 8, 10 and cat m = 9, 10: lower bounds by projection monotonicity, with two wrapper certificates",
+   "receipt": "certs/qubit_H-m8-lower-8.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_h_m8_m10_projection.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.0,
+    "wall_clock_hours": 0.0,
+    "runs": 0,
+    "hardware": "none beyond the m=7 certificate, which this cell re-runs"
    }
   },
   {
