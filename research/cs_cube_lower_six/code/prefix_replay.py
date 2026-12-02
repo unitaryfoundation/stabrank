@@ -43,7 +43,7 @@ PYTHON_DEPS = (
     "prefix_replay.py", "overlap_anchors/supports.py", "overlap_anchors/verify.py",
     "overlap_anchors/verify_seconds.py", "ternary_rotation.py", "rotation_orbit_support.py",
     "copy_product/span_fusion.py", "copy_product/double_classes.py", "pauli_branches/verify.py",
-    "low_fidelity_gram.py", "tight_fibres.py", "two_full_terms.py", "local_pauli_visibility.py",
+    "low_fidelity_gram.py", "local_pauli_visibility.py",
     "local_pauli_visibility_identities.py", "double_pauli/decode.py", "double_pauli/physical_audit.py",
 )
 EVIDENCE = (
@@ -53,6 +53,12 @@ EVIDENCE = (
     "pair-orbit-counts.tsv", "pauli-branch-four.json", "local-pauli-visibility.json",
     "local-pauli-visibility-identities.json", "all_anchors.txt", "double_triples_full.json",
     "pair-projection-seeds.json", "pair-projection-receipts.tsv", "pair-physical-audit.json",
+)
+PROOF_NOTES = (
+    "out/prefix-replay.md", "out/prefix-replay.json", "out/pairwise-pauli.md",
+    "out/two-full-terms-audit.md", "out/local-pauli-visibility-analytic.md",
+    "out/low-fidelity-gram.md", "out/full-second-anchors.md",
+    "out/pauli-branch-four.md", "code/double_pauli/physical_audit.md",
 )
 ROOTS = np.array([[1, 0], [0, 1], [-1, 0], [0, -1]], dtype=np.int64)
 LABELS = np.arange(64, dtype=np.int64)
@@ -460,7 +466,7 @@ def main():
     manifest = [*CXX_FILES.values(), *(CODE / p for p in PYTHON_DEPS)]
     if args.stage is not None:
         base = args.stage.resolve()
-        for p in [*manifest, *(OUT / f for f in EVIDENCE), OUT / "prefix-replay.md"]:
+        for p in [*manifest, *(OUT / f for f in EVIDENCE), *(CODE.parent / f for f in PROOF_NOTES)]:
             to = base / p.relative_to(CODE.parent)
             to.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(p, to)

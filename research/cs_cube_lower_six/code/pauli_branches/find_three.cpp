@@ -233,4 +233,5 @@ int main(int argc,char** argv) {
     std::cout<<"rank >=4\nfour_qubit_rays "<<rays.size()<<"\nall_pairs "<<pairs<<"\ncollinear_projection_triples "<<filtered
              <<"\nactual_triples "<<valid<<"\nseconds "<<std::chrono::duration<double>(std::chrono::steady_clock::now()-start).count()<<"\n";
     check(valid==0);
+    return 0;
 }

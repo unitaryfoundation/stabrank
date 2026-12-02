@@ -1,6 +1,10 @@
 // Three-qubit exact one-sided sieve for many candidate vectors in one file.
 // Reuse the archived Clifford orbit, finite-field arithmetic and projective chart.
-// Keeping that source immutable preserves its independently reviewed evidence hash.
+// An independent complex spanning subset of at most three phase columns
+// retains a nonzero ray minor mod 65537 (squared norm at most 3^3).
+// All larger augmented minors vanish identically for a complex span.
+// Thus a modular exclusion is valid for any integral target. A modular
+// hit or zero target is passed on to the next test; see out/pauli-branch-four.md.
 #define main archived_four_qubit_driver
 #include "pauli_branches/find_three.cpp"
 #undef main

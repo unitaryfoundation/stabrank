@@ -1,18 +1,47 @@
-# Three copies of the controlled-S magic state
+# Three controlled-S states have exact stabilizer rank six
 
 Yuchen Liu, School of Physics, Peking University, Beijing 100871, China.
 
-The claim is that the tensor cube of $(1,1,1,i)/2$ has complex stabilizer rank at least six. Each summand may be any pure six-qubit stabilizer state. Ruoyu Liu previously ruled out four terms, and the challenge already records an upper bound of six. The new exclusion concerns five terms.
+The target is $|CS\rangle=(1,1,1,i)^T/2$. The lower bound allows arbitrary complex coefficients and arbitrary pure six-qubit stabilizer states, including entanglement across the three copies. The exact six-term upper witness already on the board matches this lower bound. [Public paper, §§3–7 and Appendices A–D](https://github.com/xiaoxiaoy0819/cs-stabilizer-rank/releases/download/cs3-v1/CS3-stabilizer-rank.pdf) · [Upper witness](../../bounds/CS-m3-upper-6.json) · [Lower-bound entry](../../bounds/CS-m3-lower-6.json)
 
-Signed Pauli postselection bounds pairwise overlaps in a hypothetical five-term decomposition. Gram constraints and exact enumeration leave 13,187 ordered anchor pairs up to symmetry. A joint Pauli projection excludes 13,186 of them. For the exceptional pair, contractions and antiunitary symmetry restrict the coefficients to 564 pairs. Further contractions and finite-field span checks exclude every pair. The article *The exact stabilizer rank of three controlled-S magic states* gives the mathematical reductions and explicit six-term upper bound.
+## Proof and evidence
 
-In a checkout of the upstream challenge with the files from this contribution at their indicated paths, run these commands with Python 3.11 or later, NumPy, SymPy, jsonschema and a C++17 compiler. Use the ordinary interpreter with assertions enabled.
+| Step | Mathematical argument and finite result |
+|---|---|
+| Signed Pauli measurement | Two terms fixed by the same signed nonidentity Pauli vanish in its opposite outcome. Of 8,190 such outcomes, 8,136 yield rank at least four. The other 54 have intrinsic rank three, yet at least four original indices must survive. The 18 $Z$ cases follow from the incompatible weighted magnitudes. The 36 $X$ cases reduce to 18 exact orbit matches with zero solutions. Hence every pair of columns has overlap modulus 0 or $1/8$. [Main lemma](out/pairwise-pauli.md) · [Inheritance and Z cases](out/two-full-terms-audit.md) · [X cases](out/local-pauli-visibility-analytic.md) |
+| First anchor | Enumerate all 315,057,600 six-qubit rays. A Gram bound first gives fidelity at least $1/10$ (418,472 rays, 44 orbits). The exact phase and lattice test raises it to $29/256$ (201,896 rays, 32 orbits). [Proof and finite tests](out/low-fidelity-gram.md) |
+| Second anchor and pair classes | Project away the first ray. The residual forces a second column above an integer threshold. The 32 first representatives have 376,001 tagged second choices. Removing 102,222 with a common signed stabilizer leaves 273,779. The group fixing each first ray reduces these to 13,187 ordered pairs. [Selection inequality and orbit coverage](out/full-second-anchors.md) |
+| Joint Pauli exclusion | Two signed commuting checks kill both anchors. Nine decoded four-qubit targets have rank at least four. Physical checks transport those exclusions to 13,186 pairs, leaving row 5735. [Field arithmetic](out/pauli-branch-four.md) · [Signed-subgroup receipts](code/double_pauli/physical_audit.md) |
+| Last pair | For the constant column and the three-edge graph column, the coefficient constraints leave 564 pairs. Six three-qubit tests leave 129, 92, 27, 9, 6 and 5. A four-qubit test excludes each of the five. [Two-qubit constraints](out/last-pair-two.json) · [Three-qubit cuts](out/last-pair-three.json) · [Final five](out/last-pair-four.json) |
 
-```sh
+## Why the last test covers arbitrary coefficients
+
+Write $k(x)$ for the number of blocks equal to $11$, and $V(x)=i^{k(x)},\ A(x)=1,\ B(x)=(-1)^{k(x)}$. Start with arbitrary $c,d\in\mathbb C$ in $V=cA+dB+R$. A putative five-term expression leaves $R$ in a span of at most three stabilizers. Two stored stabilizer contractions kill $A$ and each gives a two-qubit target $v_j-dw_j$. Every set of at most three two-qubit stabilizers is contained in a hyperplane spanned by three independent dictionary rays. The 60-ray dictionary gives 1,500 such hyperplanes. For each annihilator $n$ with $nw_j\ne0$, the only possible $d$ is $nv_j/nw_j$. In each contraction no annihilator kills both vectors. The two resulting 555-element sets intersect in $D$, of size 356 including zero.
+
+The antiunitary $J=B K$ (diagonal multiplication by $B$ after complex conjugation) fixes $V$ and interchanges $A,B$. Applying it to the entire equality gives $V=\overline d A+\overline c B+JR$. Thus $\overline c\in D$ and $d\in D$. The Gram bound $G\succeq I/2$ bounds the squared norm of all five normalized coefficients by two. Taking inner products with the two normalized anchors and using Cauchy–Schwarz and the pairwise bound gives
+$$
+\max\left(\left|c+d/8-(18+26i)/64\right|^2,
+          \left|d+c/8-(18-26i)/64\right|^2\right)
+\le (3/64)(2-|c|^2-|d|^2).
+$$
+The optional preliminary single-coefficient inequality in the driver applies the same argument with four other columns and factor $4/64$. All comparisons include equality. Exact rational tests leave the recorded 564 ordered pairs. Each subsequent contraction takes a stabilizer to a stabilizer ray or zero. The finite-field **exclusion** for the three-qubit steps uses only ray minors; each of the final five four-qubit exclusions is checked on its primitive target. [Coefficient constraints](code/last_pair_certificate.py) · [Three-qubit sieve](code/last_pair_three.py) · [Final exact tests](code/last_pair_four.py) · [Rank-lifting lemma](out/pauli-branch-four.md)
+
+## Reproducing the result
+
+In a complete repository checkout, use Python 3.11 or later with NumPy, SymPy, jsonschema, and a C++17 compiler. Leave Python assertions enabled. Run from the repository root.
+
+~~~sh
 python verify_challenge/validate_bounds.py bounds/CS-m3-lower-6.json
 python verify_challenge/stabrank_verify.py bounds/CS-m3-lower-6.json
-```
+python verify_challenge/stabrank_verify.py bounds/CS-m3-upper-6.json
+~~~
 
-The lower witness uses the files in this directory. For a fork PR, the upstream workflow stages new certificate entry scripts alongside trusted helpers. A maintainer can check the complete multi-file contribution in a reviewed checkout. [Upstream contribution rules](https://github.com/unitaryfoundation/stabrank/blob/main/CONTRIBUTING.md#submitting)
+The lower script recompiles its helpers, regenerates the candidate lists, checks the signed Pauli witnesses and replays the final rank decisions. A retained prefix report includes source and input hashes, counts, and timings by stage. For a full run with saved intermediate results, give the entry script a new scratch directory using `--work`. The GitHub fork workflow stages new certificate entry points separately from their research directories. Maintainers can verify this multi-file contribution in the reviewed full checkout. [Prefix report](out/prefix-replay.json) · [Evidence guide](out/prefix-replay.md) · [Upstream submission rules](https://github.com/unitaryfoundation/stabrank/blob/f705ca44a5cf5f73d588df9973a4eacf26a1f69b/CONTRIBUTING.md#submitting)
 
-Yuchen Liu selected the problem, directed the study and requested independent checks. OpenAI Codex developed the reductions, code and manuscript. The author also obtained model-assisted reviews. This contribution contains the computational certificate and supporting data for the challenge, under the repository's Apache-2.0 license.
+## Computation and attribution
+
+The discovery ledger records 16 research attempts through the first completed bound (10 unsuccessful, five partial and one successful). The first recorded research run began at 03:38:31 UTC on 30 November 2026 and the first complete verification was recorded at 10:10:52 UTC, about 6.54 elapsed hours including gaps. These counts group internal process launches by research attempt. Local search and replay used an arm64 Mac without a GPU. Aggregate discovery CPU core-hours across all attempts were not metered. The optional numeric discovery CPU entry is omitted for that reason.
+
+For this revision a complete certificate replay took 105.22 seconds wall time and 101.17 CPU seconds (user plus system, about 0.0281 core-hours). The original maintainer reported 160 seconds for direct replay and 157 seconds through the upstream verifier. The current submission uses the upstream default of 900 seconds. A complete hosted-runner timing is unavailable under the fork staging policy. [Maintainer's timing and review](https://github.com/unitaryfoundation/stabrank/pull/208#pullrequestreview-6138547876)
+
+Yuchen Liu selected the question and directed the research. OpenAI Codex developed the mathematical reductions, search code and manuscript. The recorded unattended research model was `gpt-6.2-astra`. The code, proof notes and challenge data in this contribution use the repository's Apache-2.0 license.

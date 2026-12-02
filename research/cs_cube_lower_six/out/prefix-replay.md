@@ -1,40 +1,24 @@
-# 三份 CS 的首项、第二项及双投影证书
+# Replaying the first two columns and the joint Pauli tests
 
-从 \(t=(1,1,1,i)\)、归一化目标 \(\psi=t^{\otimes3}/8\) 出发，前半证书重建五项分解的完整前两项候选。在 13,187 个有序对代表中，13,186 个有本证书检验的双 Pauli 排除回执。编号 5735 留给最后一对的独立论证。[单一复算入口](../code/prefix_replay.py) · [本次 CPU 复算回执](prefix-replay.json)
+For $t=(1,1,1,i)^T$ and $\psi=t^{\otimes3}/8$, this stage covers every ordered first/second pair of a hypothetical exact five-term representation. It supplies joint Pauli exclusions for every representative except row 5735. The complete certificate continues with the exceptional pair. [English paper](https://github.com/xiaoxiaoy0819/cs-stabilizer-rank/releases/download/cs3-v1/CS3-stabilizer-rank.pdf)
 
-## 在干净目录复跑
+## Reproduce the prefix
 
-需要 Python 3.11 或以上、NumPy、SymPy 和具有 C++17 支持的 GCC 或 Clang。计算只需 CPU 和本地文件。以已有证书目录为当前目录，运行
+With Python, NumPy, SymPy and a C++17 compiler, run from `research/cs_cube_lower_six/`. Use an empty scratch directory for `--work`. The prefix can also be copied to a separate location with the driver's `--stage` option.
 
 ~~~sh
-python3 code/prefix_replay.py --stage /path/to/scratch/cs3-bundle
-cd /path/to/scratch/cs3-bundle
-python3 -I -B code/prefix_replay.py --work /path/to/scratch/cs3-replay
+python -I -B code/prefix_replay.py --work /path/to/new/scratch-directory
 ~~~
 
-第一步向指定目录复制 22 份运行源码、18 个计算输入及本说明。目录可以改名，代码只在随包的 \(\texttt{code/}\) 和 \(\texttt{out/}\) 中定位输入。官方已知六项正对照随包提供，SHA-256 为 \(\texttt{f5239442e55de91e35daab342768e05ec612f4269511af5a5af2a7ad6247affd}\)。第二步从源文件编译六个可执行程序，在 \(\texttt{--work}\) 下生成全部中间结果和最终 \(\texttt{prefix-replay.json}\)。可用 \(\texttt{--summary}\) 指定最终 JSON 的路径，\(\texttt{--cxx}\) 可指定编译器。输入源码和数据的逐文件哈希均在回执中；更换机器时，可逐项比较科学输出，运行时间和编译器版本单独记录。[上游六项文件](https://github.com/unitaryfoundation/stabrank/blob/f705ca44a5cf5f73d588df9973a4eacf26a1f69b/bounds/CS-m3-upper-6.json)
+The output `prefix-replay.json` records SHA-256 hashes of the inputs and compiled-program **sources**, comparisons of regenerated lists, run counts and measured times. The checked-in example is a full prefix run from this revision. Timings and compiler versions can differ between machines. [Replay code](../code/prefix_replay.py) · [Reference report](prefix-replay.json)
 
-## 逐层核对的内容
+| Premise or result | Evidence |
+|---|---|
+| All 8,190 signed Pauli outcomes, including the 54 rank-three outcomes and the auxiliary-state inheritance proof | [Pairwise proof](pairwise-pauli.md), [Z proof](two-full-terms-audit.md), [X proof](local-pauli-visibility-analytic.md), [branch counts](pauli-branch-four.json), [18 weighted matches](local-pauli-visibility.json) |
+| Six-qubit score histogram, 418,472 first candidates and 44 orbits at the initial threshold | [Census](overlap-anchors.json), [orbit file](anchor-orbits.tsv) |
+| First threshold raised to 464/4096, leaving 201,896 rays and 32 orbits | [Gram and lattice proof](low-fidelity-gram.md), [4,096 phase patterns](low-fidelity-gram.json) |
+| Residual criterion and 376,001 tagged second choices, 273,779 compatible, 13,187 representative pairs | [Second-column proof](full-second-anchors.md), [counts by first](full-second-anchor-counts.tsv), [pair representatives](pair-orbits.tsv) |
+| All 16 optimal two-copy triples and their complex weights | [All-pairs enumeration](all_anchors.txt), [weighted deck](double_triples_full.json) |
+| Nine joint projections with no three-ray span, 13,186 eliminations and zero-based row 5735 left | [Field lemma and rank tests](pauli-branch-four.md), [physical replay argument](../code/double_pauli/physical_audit.md), [seed data](pair-projection-seeds.json), [per-pair receipts](pair-projection-receipts.tsv) |
 
-| 检验 | 覆盖或结果 |
-|---|---:|
-| 原计算基及按对称性加权的全字典普查 | 315,057,600 条六比特稳定子；按支撑维数划分的全部保真度档相同 |
-| \(F\ge1/10\) 的首项 | 418,472 条，44 个轨道，逐字节对照归档清单 |
-| 排除 \(\max_j 4096 F_j\le424\) | 全部 4,096 个 Gram 相位由顺序主子式及整数 Schur 补独立复算；唯一剩余谱的 17,883,136 个有序高斯点五元组均不能满足投影范数等式 |
-| 升高首项门槛至 \(464/4096=29/256\) | 201,896 条首项，32 个轨道 |
-| 原字典重建第二项 | 376,001 行；逐行重算全部 64 个振幅的内积及投去首项后的残差；完整 TSV 的 SHA-256 为 \(\texttt{5c573b025636da3d84d25828186ae45ff6b4b2e7f247243e103b4a0961c9a0a0}\) |
-| 去除有共同带符号 Pauli 的项对，再按固定首项的对称归并 | 273,779 个带首项标签的物理选择，13,187 个有序对代表；代表文件与各首项计数逐字节相同 |
-| 双副本最低秩分类及辅助检验 | 重新枚举 36,720 条四比特稳定子、全部 674,160,840 对；16 组三元组与归档相同；48 个复系数逐组用高斯有理数线性方程解回原振幅 |
-| 九个双投影种子 | 从两个生成元重解 Clifford 解码，与 \(I+g+h+gh\) 在 64 个振幅上的独立高斯整数作用吻合；对每个非零逻辑目标再次遍历全部 674,160,840 对，三项命中为零 |
-| 13,186 条实物回执 | 每个种子枚举 165,888 个保目标物理变换；每条回执重放三个 Pauli 的全部 64 列并逐项检验两个消去，剩余编号 5735 |
-
-已知双 CS 的三项分解作为正对照，另以已穷举为四项的两比特态附加稳定子辅助位作为负对照。程序还重新验证单 Pauli 论证所用的跨副本分支及局部 \(X\) 的切片和相位控制。数值门槛及残差比较均用整数。校准中承载小高斯整数的机器复数仅用于可精确表示的整数运算，正例系数由 SymPy 的精确线性代数回代。
-
-## 计算证书使用的解析引理
-
-1. 纯稳定子态具有仿射支撑、模四线性和偶系数二次相位。任一五项分解的两项不能共享非恒等带符号 Pauli，故其归一化内积模为 0 或 \(1/8\)。证明用到稳定子投影不增秩、最短双副本三元组在稳定子辅助位上的继承性，以及局部 \(Z\) 和 \(X\) 的可见性论证。[两两重叠证明](pairwise-pauli.md) · [局部两点证明](two-full-terms-audit.md) · [局部 \(X\) 的解析排除](local-pauli-visibility-analytic.md)
-2. 五项的 Gram 矩阵最小本征值至少为 \(1/2\)，从而至少一项满足 \(F\ge1/10\)。若五列两两无偏，令原支撑维数为 \(k_j\)，\(\omega=e^{i\pi/4}\)。原规范的 \(64\langle s_j,\psi\rangle\) 属于 \(\omega^{k_j-6}\mathbb Z[i]\)。\(\langle s_i,s_j\rangle\) 的高斯整数分子范数为 \(2^{k_i+k_j-6}\)，其相位属于 \(\omega^{k_i+k_j-6}\{\pm1,\pm i\}\)。将 Gram 首行调为正实数后，所有目标重叠落在同一个 \(\omega^{k_1}\mathbb Z[i]\)，这是格点穷举的公共相位前提。[谱与格点证明](low-fidelity-gram.md)
-3. 令首项为 \(s\)、\(r=(I-|s\rangle\langle s|)\psi\)，至少一个剩余列 \(b\) 满足 \(|\langle b,r\rangle|^2\ge9(1-F(s))/64\)。三角不等式给出的原始分数阈值在每个允许的首项上严格大于 286，程序用平方后的整数式逐首项检查，因此保留 \(4096F(b)\ge287\) 足以覆盖。[第二项选择推导](full-second-anchors.md)
-4. 四比特秩筛选取素数 65,537，并令 \(i\mapsto256\)。逻辑目标各坐标的模平方严格小于 256，对含至多一列目标和三列稳定子的子式，Hadamard 界保证非零高斯整数范数小于 65,537。有限域的排除由此提升到复数域。在线性投影上匹配三点共线并回原始 16 个坐标复核，搜索穷尽全部锚点对。[秩检查与校准](pauli-branch-four.md) · [物理子群检验](../code/double_pauli/physical_audit.md)
-
-要由本前半证书得到三副本的完整秩，还需结合编号 5735 的独立排除及上游已证的 \(\chi(CS^{\otimes3})\ge5\)。该上游证明的附录也给出稳定子辅助位的继承论证。[已知下界及其附录](https://github.com/unitaryfoundation/stabrank/blob/f705ca44a5cf5f73d588df9973a4eacf26a1f69b/research/cs_cube_lower_5/manuscript.md)
+The exact arithmetic and the analytic arguments have separate roles. The phase-vector and integer tests establish finite statements about the complete dictionaries and recorded witnesses. The proofs above show why the original complex five-column equation would have to produce one of the tested possibilities. The matcher includes a planted positive case. The rank test includes a known rank-three target and a separately certified rank-four control. The physical replay also tests a wrong eigenvalue sign.

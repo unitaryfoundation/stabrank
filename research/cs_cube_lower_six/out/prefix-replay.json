@@ -1,0 +1,398 @@
+{
+  "claim_scope": "Reconstruct all tagged first/second representatives and certify double-Pauli exclusion for exactly the 13,186 receipts. Pair 5735 is deliberately outside this certificate.",
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "sympy": "1.14.0",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "target_one_copy_gaussian_entries": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "source_sha256_by_problem_relative_path": {
+    "code/overlap_anchors/census.cpp": "cce2719d363aa6d842a9151a8f9dbf82393fd0ec865ae2f7aaed8bb40971ae74",
+    "code/anchor_orbits.cpp": "5a5df2b83db24a910affd83e147c141519876add09d740d3bd753326520eb82b",
+    "code/overlap_anchors/complete_seconds.cpp": "29060af8625125e4b27cd5df5f1be66cf0f2bee5dbd106d1b292b6863b0a7a37",
+    "code/pair_orbits.cpp": "f55121a69848b3046d813d335c36351e826640f7d731808aca49e8fb29f4c26e",
+    "code/pauli_branches/find_three.cpp": "09bd568cfc0a0de1e6df2dda0b07e3b32afe8fb6a51e689048aca2d494fd70c2",
+    "code/copy_product/check_all_anchors.cpp": "512126736032e0d32972f21b460c61923ed801998a6b01323c4fde96e1d07057",
+    "code/prefix_replay.py": "82830a30f2fba92c523f365fa182eb81e0fd19f3afd9d3377e7a4c54f6aee047",
+    "code/overlap_anchors/supports.py": "87bdaf310d3698b0bc3e1a8effc31a814b4e76b40f18fa0ce765c8126be76045",
+    "code/overlap_anchors/verify.py": "630fb54e54016d5255627e2b09aab478abb5780baead71a6e9b91314f380466a",
+    "code/overlap_anchors/verify_seconds.py": "96d8dd8fabece26dd63acb7453b8f6dbcae74ecc9e9c1e8e7a649d34366ffeb5",
+    "code/ternary_rotation.py": "54cf3603b0c264571c829a5613da5586097accbb0e60beb764a4c08e0806f6b1",
+    "code/rotation_orbit_support.py": "49db99b845f34df4a386acfd42a0f070f37a5e29a54c8d7c6ba2292ec1838d99",
+    "code/copy_product/span_fusion.py": "aa2677ea020f52b1f96bd0f040036b02f65d3cf48e98307cd057d951b259e4d8",
+    "code/copy_product/double_classes.py": "cdf6d2fbb5c3f60b5392ae7e9e65620b1e8230c84ab84ce05ca7438b91317f91",
+    "code/pauli_branches/verify.py": "d43a07d385e30d261f86f7b43d46a05edf4091209d76056e484e59c7bf21b4f0",
+    "code/low_fidelity_gram.py": "9ed19d438d94aac9071b0523ae170da30d0558c56ddb1c2d188a9980e1126822",
+    "code/local_pauli_visibility.py": "db8697cb4605455e0a2e29e533cd665bc5abacdd085623f88e8cfecf6cef5ca0",
+    "code/local_pauli_visibility_identities.py": "bfa3da9e55f5b59daee136da183314349d1adee723c2287234e755dba1b35819",
+    "code/double_pauli/decode.py": "11fd8d522c245a1aac2f901f66132fb47ae49e5a5cfb1506651185c4c819eec1",
+    "code/double_pauli/physical_audit.py": "e4214104e9d1d18de21bb2310b4938a63d61495bcbdacfdc325e1567ab05386c"
+  },
+  "evidence_sha256_by_problem_relative_path": {
+    "out/prefix-replay-upper-six.json": "f5239442e55de91e35daab342768e05ec612f4269511af5a5af2a7ad6247affd",
+    "out/overlap-anchors.json": "edef6ac1596a7bb9ae3ce66514073862355242a4c0148f963be5a8bd358a49ff",
+    "out/overlap-anchors.zip": "5776de2a8a8ec8720bb0e60e6b2a59983ea96d621fce934cd77c4896ab0bd1c0",
+    "out/anchor-orbits.tsv": "91fb80a7c50a1f115165dd080cf6a0d878da86dc2d556762ac5966bb1499635e",
+    "out/second-anchor-counts.tsv": "47e04ddff6ab769d444626afcf41d1a343bd381b113d35ce68bbea329828677a",
+    "out/low-fidelity-gram.json": "efc2e6a48e366c584590344ec882518a821517ff90339201a3798f080ac906d7",
+    "out/full-second-anchor-counts.tsv": "1b4f683f57e22d134b828fae02b5c2f1ae9bf1f92a0569cd8a3855d38ea2d7b4",
+    "out/full-second-anchor-check.json": "75ae5a30d2d265a13e11f35d7259bc891ab441f5fc0ff81fb759fdfccb511b1e",
+    "out/pair-orbits.tsv": "eee6467d87a23a858feec29a824afc924cdca8070fd038d996c8dab6bf3782dd",
+    "out/pair-orbit-counts.tsv": "c08b90d608e633dd568774f3e053263f3108d88d4580a367310943b900b943ac",
+    "out/pauli-branch-four.json": "835103c48a3d93e7bd1d0c395eabd8d3ef736f3538503d7c2e244652b6c515c2",
+    "out/local-pauli-visibility.json": "99f0261a4676a13d7c179ddc60c1518bb68bf7f9f834f1c4614a4a60e15ecdc6",
+    "out/local-pauli-visibility-identities.json": "ab68ebe2ea1a3cbe869cda3a82a09b18c49c7554ae138d9ca8129a81aa37dac0",
+    "out/all_anchors.txt": "11775699802704359c334d0a90c9e2c2fbdb3d35e3633e51b4c3b1a2bf45c459",
+    "out/double_triples_full.json": "5dd2a9f3c6c6601f116c5741aa1d2d86feadb2d95fed39907d48b87df64da35c",
+    "out/pair-projection-seeds.json": "d85854eaf2af61401a82a265df3f1463cf3b931e5534dc4982025f63e5d7cb16",
+    "out/pair-projection-receipts.tsv": "f535af22a2b27514c00d1e469d9904bd0a9df06b08728d36a4183caffab275c6",
+    "out/pair-physical-audit.json": "d111c385d4a66eee5e35faccadbb31ca5bb8cbff0509e06466ca4a1df3f10590"
+  },
+  "official_six_term_calibration_sha256": "f5239442e55de91e35daab342768e05ec612f4269511af5a5af2a7ad6247affd",
+  "census": {
+    "all_six_qubit_rays": 315057600,
+    "anchors_above_one_tenth": 418472,
+    "direct_and_orbit_histograms_checked": true,
+    "first_orbits": 44,
+    "anchor_table_sha256": "55047a167da539220ddbee5df5b714d87671be5e0c101d66b743e9af6a138830",
+    "byte_identical_files": {
+      "anchor-orbits.tsv": "91fb80a7c50a1f115165dd080cf6a0d878da86dc2d556762ac5966bb1499635e",
+      "second-anchor-counts.tsv": "47e04ddff6ab769d444626afcf41d1a343bd381b113d35ce68bbea329828677a"
+    },
+    "qualifying_orbits_after_gram": 32,
+    "qualifying_physical_firsts": 201896
+  },
+  "low_gram": {
+    "gram_choices": 4096,
+    "surviving_gram_phases": [
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "scores": [
+      360,
+      392,
+      400,
+      416,
+      424
+    ],
+    "gaussian_values": 40,
+    "tuples_tested": 46302,
+    "exact_fits": 0,
+    "independent_integer_schur_checks": 4096,
+    "unquotiented_ordered_choices_after_norm_bound": 17883136,
+    "unquotiented_fits": 0,
+    "next_numerator_over_4096": 464
+  },
+  "prefixes": {
+    "ordered_seconds_checked_in_all_64_coordinates": 376001,
+    "all_seconds_content_sha256": "5c573b025636da3d84d25828186ae45ff6b4b2e7f247243e103b4a0961c9a0a0",
+    "compatible_ordered_seconds": 273779,
+    "no_shared_nonidentity_signed_pauli_for_retained_pairs": true,
+    "ordered_pair_representatives": 13187,
+    "byte_identical_files": {
+      "full-second-anchor-counts.tsv": "1b4f683f57e22d134b828fae02b5c2f1ae9bf1f92a0569cd8a3855d38ea2d7b4",
+      "pair-orbits.tsv": "eee6467d87a23a858feec29a824afc924cdca8070fd038d996c8dab6bf3782dd",
+      "pair-orbit-counts.tsv": "c08b90d608e633dd568774f3e053263f3108d88d4580a367310943b900b943ac"
+    }
+  },
+  "ranks": {
+    "reconstructed_two_copy_minimum_decompositions": {
+      "enumerated_4q_stabilizer_rays": 36720,
+      "triples": 16,
+      "independent_three_term_coefficients": 48,
+      "all_anchor_output_sha256": "11775699802704359c334d0a90c9e2c2fbdb3d35e3633e51b4c3b1a2bf45c459",
+      "calibrated_input_sha256": "5dd2a9f3c6c6601f116c5741aa1d2d86feadb2d95fed39907d48b87df64da35c"
+    },
+    "signed_single_pauli_summary": {
+      "nonidentity_signed_branches": 8190,
+      "multicopy_at_least_four": 8100,
+      "single_copy_at_least_four": 36,
+      "single_copy_exactly_three": 54,
+      "all_at_least_four": 8136
+    },
+    "calibrated_ranks": [
+      "rank 3",
+      "rank >=4"
+    ],
+    "nine_double_pauli_targets": {
+      "278801": {
+        "signed_generators": [
+          [
+            4,
+            10,
+            -1
+          ],
+          [
+            32,
+            2,
+            1
+          ]
+        ],
+        "max_modulus_squared": 2,
+        "primitive_logical_target_sha256": "0466c1c749ff22a68713e6ab74ec940fe7b2ee5719597a3d8422133600b6bd9e",
+        "rank_check": [
+          "rank >=4",
+          "four_qubit_rays 36720",
+          "all_pairs 674160840",
+          "collinear_projection_triples 8692267",
+          "actual_triples 0"
+        ]
+      },
+      "280682": {
+        "signed_generators": [
+          [
+            17,
+            34,
+            -1
+          ],
+          [
+            42,
+            19,
+            1
+          ]
+        ],
+        "max_modulus_squared": 4,
+        "primitive_logical_target_sha256": "bfd14b708ac59b3234a093749beface95598c7947fbd5810728328fd71c568b1",
+        "rank_check": [
+          "rank >=4",
+          "four_qubit_rays 36720",
+          "all_pairs 674160840",
+          "collinear_projection_triples 8692316",
+          "actual_triples 0"
+        ]
+      },
+      "282885": {
+        "signed_generators": [
+          [
+            21,
+            42,
+            -1
+          ],
+          [
+            1,
+            5,
+            -1
+          ]
+        ],
+        "max_modulus_squared": 2,
+        "primitive_logical_target_sha256": "fa1e6c58ad82e37318eb8e70cb4a4f106b6ecc8c1ea444bf00754a78cce50189",
+        "rank_check": [
+          "rank >=4",
+          "four_qubit_rays 36720",
+          "all_pairs 674160840",
+          "collinear_projection_triples 8692265",
+          "actual_triples 0"
+        ]
+      },
+      "284766": {
+        "signed_generators": [
+          [
+            17,
+            34,
+            -1
+          ],
+          [
+            42,
+            10,
+            -1
+          ]
+        ],
+        "max_modulus_squared": 18,
+        "primitive_logical_target_sha256": "e53cac7fef2eed00b901fd8d57e032b024f7402864741a79741c5d34f403d547",
+        "rank_check": [
+          "rank >=4",
+          "four_qubit_rays 36720",
+          "all_pairs 674160840",
+          "collinear_projection_triples 8692316",
+          "actual_triples 0"
+        ]
+      },
+      "284933": {
+        "signed_generators": [
+          [
+            21,
+            2,
+            -1
+          ],
+          [
+            32,
+            20,
+            -1
+          ]
+        ],
+        "max_modulus_squared": 5,
+        "primitive_logical_target_sha256": "be5453152b59b3b17fa9f0ee987325d5c56bda8b9cc3949ec68893d5b12646f7",
+        "rank_check": [
+          "rank >=4",
+          "four_qubit_rays 36720",
+          "all_pairs 674160840",
+          "collinear_projection_triples 8692361",
+          "actual_triples 0"
+        ]
+      },
+      "1069146": {
+        "signed_generators": [
+          [
+            4,
+            34,
+            -1
+          ],
+          [
+            15,
+            15,
+            -1
+          ]
+        ],
+        "max_modulus_squared": 5,
+        "primitive_logical_target_sha256": "87ba76faedad5687450e14573971f80312c09af42e0052047baa0d005add55da",
+        "rank_check": [
+          "rank >=4",
+          "four_qubit_rays 36720",
+          "all_pairs 674160840",
+          "collinear_projection_triples 8692347",
+          "actual_triples 0"
+        ]
+      },
+      "4739158": {
+        "signed_generators": [
+          [
+            21,
+            8,
+            -1
+          ],
+          [
+            9,
+            21,
+            -1
+          ]
+        ],
+        "max_modulus_squared": 5,
+        "primitive_logical_target_sha256": "b64251bf5646c3e03354115c38fc872fc12c0bc92f557e969b2d2ce9f701cf24",
+        "rank_check": [
+          "rank >=4",
+          "four_qubit_rays 36720",
+          "all_pairs 674160840",
+          "collinear_projection_triples 8692386",
+          "actual_triples 0"
+        ]
+      },
+      "5265507": {
+        "signed_generators": [
+          [
+            21,
+            10,
+            -1
+          ],
+          [
+            37,
+            49,
+            1
+          ]
+        ],
+        "max_modulus_squared": 5,
+        "primitive_logical_target_sha256": "8eaa23875948402bc86d0b8d0a1d666c3b98fbba461696badb32711712f7f2b6",
+        "rank_check": [
+          "rank >=4",
+          "four_qubit_rays 36720",
+          "all_pairs 674160840",
+          "collinear_projection_triples 8692354",
+          "actual_triples 0"
+        ]
+      },
+      "5265510": {
+        "signed_generators": [
+          [
+            20,
+            34,
+            -1
+          ],
+          [
+            9,
+            23,
+            1
+          ]
+        ],
+        "max_modulus_squared": 17,
+        "primitive_logical_target_sha256": "6a08a175c89273300dad96dfcb6b26cf1fe67eb34a0d315a57fb3a87425ac7be",
+        "rank_check": [
+          "rank >=4",
+          "four_qubit_rays 36720",
+          "all_pairs 674160840",
+          "collinear_projection_triples 8692344",
+          "actual_triples 0"
+        ]
+      }
+    },
+    "physical_receipts": {
+      "inputs_sha256": {
+        "anchor-orbits.tsv": "91fb80a7c50a1f115165dd080cf6a0d878da86dc2d556762ac5966bb1499635e",
+        "pair-orbits.tsv": "eee6467d87a23a858feec29a824afc924cdca8070fd038d996c8dab6bf3782dd",
+        "pair-projection-receipts.tsv": "f535af22a2b27514c00d1e469d9904bd0a9df06b08728d36a4183caffab275c6",
+        "pair-projection-seeds.json": "d85854eaf2af61401a82a265df3f1463cf3b931e5534dc4982025f63e5d7cb16"
+      },
+      "group_transformations_per_seed": 165888,
+      "certified_seed_labels_used_as_input": 9,
+      "distinct_physical_signed_subgroups_per_seed": {
+        "4739158": 165888,
+        "284766": 41472,
+        "284933": 41472,
+        "5265507": 41472,
+        "5265510": 82944,
+        "282885": 82944,
+        "1069146": 41472,
+        "280682": 41472,
+        "278801": 2592
+      },
+      "distinct_physical_signed_subgroups_in_union": 541728,
+      "pair_representatives": 13187,
+      "supplied_receipts": 13186,
+      "verified_actual_eliminations_and_signed_conjugacies": 13186,
+      "individually_checked_pauli_eliminations": 26372,
+      "direct_six_qubit_matrix_replays": 39558,
+      "missing_or_unverified_pair_ids": [
+        5735
+      ],
+      "receipt_failures": [],
+      "positive_and_negative_controls_passed": true,
+      "wrong_eigenvalue_sign_rejected_on_first_real_pair": true,
+      "scope": "Seed four-qubit rank verdicts and pair enumeration supplied; both eigenvalue eliminations and a concrete six-qubit (anti)unitary witness checked for every accepted receipt.",
+      "physical_orbit_archive_sha256": "f23232b920ceb9e0242c4b716fbd18374e20979cee8ae17007c6ac98b0c68e01"
+    }
+  },
+  "seconds_by_stage": {
+    "compile": 2.788,
+    "census": 3.874,
+    "low_gram": 0.235,
+    "prefixes": 5.958,
+    "ranks": 71.826
+  },
+  "seconds_total": 84.696,
+  "analytic_dependencies": [
+    "The stabilizer affine-support/quadratic-phase normal form is exhaustive.",
+    "The two-copy minimal triple classification and ancilla inheritance, the local Z and local X visibility arguments, and the cross-copy contractions imply that two decomposition terms cannot share a signed Pauli.",
+    "The Gram and orthogonal-residual inequalities give the 1/10 initial and 287/4096 second thresholds. The common Gaussian phase and one-surviving-Gram argument give 464/4096 for a maximal first.",
+    "Signed stabilizer projections and Clifford decoding cannot increase stabilizer rank. The finite-field exclusions lift by the Gaussian integer Hadamard bound."
+  ]
+}
