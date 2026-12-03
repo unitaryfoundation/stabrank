@@ -1,0 +1,151 @@
+{
+  "Pauli": "(2*((x<<5)|z))+negative; Y=iXZ",
+  "ray_chart": "first nonzero amplitude equals one",
+  "target": "v[logical i]=t[2i]+t[(2i) xor mask], t[x]=i^(number of original 11 pairs)",
+  "witnesses": {
+    "1": {
+      "signed_generators": [
+        [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        [
+          3,
+          5,
+          9,
+          17,
+          33
+        ],
+        [
+          2,
+          128,
+          256,
+          544,
+          1040
+        ],
+        [
+          2,
+          136,
+          260,
+          512,
+          1024
+        ],
+        [
+          66,
+          136,
+          260,
+          544,
+          1040
+        ]
+      ],
+      "coefficients": [
+        "I",
+        "-2 - 2*I",
+        "1",
+        "1",
+        "-I"
+      ],
+      "column_rank": 5,
+      "number_of_exact_amplitudes": 32
+    },
+    "2": {
+      "signed_generators": [
+        [
+          10,
+          128,
+          322,
+          512,
+          1024
+        ],
+        [
+          3,
+          4,
+          9,
+          17,
+          33
+        ],
+        [
+          3,
+          5,
+          9,
+          544,
+          1040
+        ],
+        [
+          11,
+          17,
+          33,
+          128,
+          320
+        ],
+        [
+          74,
+          128,
+          266,
+          544,
+          1040
+        ]
+      ],
+      "coefficients": [
+        "1 + I",
+        "2 - 2*I",
+        "2*I",
+        "2*I",
+        "1 - I"
+      ],
+      "column_rank": 5,
+      "number_of_exact_amplitudes": 32
+    },
+    "3": {
+      "signed_generators": [
+        [
+          64,
+          128,
+          264,
+          528,
+          1024
+        ],
+        [
+          2,
+          4,
+          9,
+          17,
+          32
+        ],
+        [
+          64,
+          136,
+          269,
+          561,
+          1040
+        ],
+        [
+          66,
+          128,
+          256,
+          529,
+          1056
+        ],
+        [
+          66,
+          136,
+          261,
+          560,
+          1072
+        ]
+      ],
+      "coefficients": [
+        "1/2 - I/2",
+        "2 + 2*I",
+        "1/2 + I/2",
+        "1/2 + I/2",
+        "1/2 - I/2"
+      ],
+      "column_rank": 5,
+      "number_of_exact_amplitudes": 32
+    }
+  }
+}

@@ -1,0 +1,1012 @@
+[
+  {
+    "logical_seed_index": 2,
+    "physical_local_source": {
+      "unsigned_generators": [
+        256,
+        32
+      ],
+      "negative_bits": [
+        0,
+        0
+      ],
+      "logical_three_qubit_amplitudes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "signed_physical_code_count_this_canonical_basis": 0
+    },
+    "source_monomial_stabilizer_order": 12,
+    "signed_symmetry_generators": 6,
+    "projector_orbits": 2556,
+    "rank_four_good_orbits": 1511,
+    "physical_rank_four_codes": 254982,
+    "prefix_decision": "processed 13194 firsts, nonempty 38 edges 273 skipped 0 final leaves 0",
+    "certified_rank_at_least_six": true,
+    "at_most_five_exact_witness": null,
+    "positive_witness_checked_all_complex_amplitudes": false,
+    "prefix_search_seconds": 0.631,
+    "inputs_sha256": {
+      "certified-representatives.npz": "5d5be84afb0d6ddefdcb26aa02b3709367be423d49ebc6b0d87597f4aa9f5932",
+      "review-projection-five-prefix-wmix.bin": "f48f0a7811bfdf30929dfcfea364b9b30a716163c514af4414bb7e33b70f240f",
+      "shared_diagonal_mixed_five.py": "55c9c9903dd3a76b469e84111d89e15be79e938e1a9d1476c03b7689ae8a4e7e",
+      "cs4-review-five-prefix-int": "724d47c20350757b65195781b73ea698a6b1758254f09f3b7109d19e9022c981",
+      "cs4-review-rank3": "0ac5598dedabaaac76ef05e03d094cca1689e272af5f9893c5c50535fec39e8b"
+    }
+  },
+  {
+    "logical_seed_index": 27,
+    "physical_local_source": {
+      "unsigned_generators": [
+        32,
+        320
+      ],
+      "negative_bits": [
+        0,
+        0
+      ],
+      "logical_three_qubit_amplitudes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "signed_physical_code_count_this_canonical_basis": 2016
+    },
+    "source_monomial_stabilizer_order": 4,
+    "signed_symmetry_generators": 5,
+    "projector_orbits": 6701,
+    "rank_four_good_orbits": 3721,
+    "physical_rank_four_codes": 223763,
+    "prefix_decision": "processed 37333 firsts, nonempty 348 edges 1528 skipped 0 final leaves 0",
+    "certified_rank_at_least_six": true,
+    "at_most_five_exact_witness": null,
+    "positive_witness_checked_all_complex_amplitudes": false,
+    "prefix_search_seconds": 1.369,
+    "inputs_sha256": {
+      "certified-representatives.npz": "4071f15cd82cebf8c39bc13c6e0fbe047ed4243f6dcc6d8de44d662ed0030c18",
+      "review-projection-five-prefix-wmix.bin": "e6e4dd7e3a02110da65b097664d37e55c57589fe5f3cd765cf3f0147015b969b",
+      "shared_diagonal_mixed_five.py": "55c9c9903dd3a76b469e84111d89e15be79e938e1a9d1476c03b7689ae8a4e7e",
+      "cs4-review-five-prefix-int": "724d47c20350757b65195781b73ea698a6b1758254f09f3b7109d19e9022c981",
+      "cs4-review-rank3": "0ac5598dedabaaac76ef05e03d094cca1689e272af5f9893c5c50535fec39e8b"
+    }
+  },
+  {
+    "logical_seed_index": 4,
+    "physical_local_source": {
+      "unsigned_generators": [
+        256,
+        544
+      ],
+      "negative_bits": [
+        0,
+        0
+      ],
+      "logical_three_qubit_amplitudes": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "signed_physical_code_count_this_canonical_basis": 112
+    },
+    "source_monomial_stabilizer_order": 48,
+    "signed_symmetry_generators": 8,
+    "projector_orbits": 1048,
+    "rank_four_good_orbits": 352,
+    "physical_rank_four_codes": 190220,
+    "prefix_decision": "MODULAR_CANDIDATE 0 id=1374944 [64,128,256,512,1024,] id=6 [2,5,9,16,32,] id=327 [3,5,9,528,1056,] id=75743 [5,9,67,561,1073,] id=457443 [17,33,64,128,256,]",
+    "certified_rank_at_least_six": false,
+    "at_most_five_exact_witness": {
+      "signed_generators_twice_unsigned_plus_sign": [
+        [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        [
+          2,
+          5,
+          9,
+          16,
+          32
+        ],
+        [
+          3,
+          5,
+          9,
+          528,
+          1056
+        ],
+        [
+          5,
+          9,
+          67,
+          561,
+          1073
+        ],
+        [
+          17,
+          33,
+          64,
+          128,
+          256
+        ]
+      ],
+      "unnormalized_canonical_column_coefficients": [
+        "3 + I",
+        "-4",
+        "-2 + 2*I",
+        "2 - 2*I",
+        "-4 + 2*I"
+      ]
+    },
+    "positive_witness_checked_all_complex_amplitudes": true,
+    "prefix_search_seconds": 4.971,
+    "inputs_sha256": {
+      "certified-representatives.npz": "477983455e380b87a1f1b2c524b99d9c35a454a37d2c6a2b6e680185da220d92",
+      "review-projection-five-prefix-wmix.bin": "b86e1a9f4719e10247a2b087e3cc92d93eb52b55ca7c351da081a2e8b2975e59",
+      "shared_diagonal_mixed_five.py": "55c9c9903dd3a76b469e84111d89e15be79e938e1a9d1476c03b7689ae8a4e7e",
+      "cs4-review-five-prefix-int": "724d47c20350757b65195781b73ea698a6b1758254f09f3b7109d19e9022c981",
+      "cs4-review-rank3": "0ac5598dedabaaac76ef05e03d094cca1689e272af5f9893c5c50535fec39e8b"
+    }
+  },
+  {
+    "logical_seed_index": 30,
+    "physical_local_source": {
+      "unsigned_generators": [
+        288,
+        576
+      ],
+      "negative_bits": [
+        0,
+        0
+      ],
+      "logical_three_qubit_amplitudes": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "signed_physical_code_count_this_canonical_basis": 1344
+    },
+    "source_monomial_stabilizer_order": 24,
+    "signed_symmetry_generators": 6,
+    "projector_orbits": 1638,
+    "rank_four_good_orbits": 606,
+    "physical_rank_four_codes": 175056,
+    "prefix_decision": "MODULAR_CANDIDATE 0 id=1374944 [64,128,256,512,1024,] id=4 [2,4,9,16,32,] id=324 [2,4,9,528,1056,] id=240480 [8,64,128,544,1040,] id=457475 [17,33,64,128,264,]",
+    "certified_rank_at_least_six": false,
+    "at_most_five_exact_witness": {
+      "signed_generators_twice_unsigned_plus_sign": [
+        [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        [
+          2,
+          4,
+          9,
+          16,
+          32
+        ],
+        [
+          2,
+          4,
+          9,
+          528,
+          1056
+        ],
+        [
+          8,
+          64,
+          128,
+          544,
+          1040
+        ],
+        [
+          17,
+          33,
+          64,
+          128,
+          264
+        ]
+      ],
+      "unnormalized_canonical_column_coefficients": [
+        "1 + I",
+        "4",
+        "-2 - 2*I",
+        "2",
+        "2*I"
+      ]
+    },
+    "positive_witness_checked_all_complex_amplitudes": true,
+    "prefix_search_seconds": 0.829,
+    "inputs_sha256": {
+      "certified-representatives.npz": "59b0092bf6010ca209914e456824a5a15a1c407947901712252053359d6b45b6",
+      "review-projection-five-prefix-wmix.bin": "91424b0e13a985749ae94dd1e43bd039fb8681035905e5460fd420054be14625",
+      "shared_diagonal_mixed_five.py": "55c9c9903dd3a76b469e84111d89e15be79e938e1a9d1476c03b7689ae8a4e7e",
+      "cs4-review-five-prefix-int": "724d47c20350757b65195781b73ea698a6b1758254f09f3b7109d19e9022c981",
+      "cs4-review-rank3": "0ac5598dedabaaac76ef05e03d094cca1689e272af5f9893c5c50535fec39e8b"
+    }
+  },
+  {
+    "logical_seed_index": 33,
+    "physical_local_source": {
+      "unsigned_generators": [
+        288,
+        585
+      ],
+      "negative_bits": [
+        0,
+        0
+      ],
+      "logical_three_qubit_amplitudes": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "signed_physical_code_count_this_canonical_basis": 1344
+    },
+    "source_monomial_stabilizer_order": 4,
+    "signed_symmetry_generators": 5,
+    "projector_orbits": 6405,
+    "rank_four_good_orbits": 2499,
+    "physical_rank_four_codes": 152656,
+    "prefix_decision": "MODULAR_CANDIDATE 0 id=1407713 [67,128,256,512,1024,] id=29 [3,4,9,17,33,] id=356 [2,4,9,544,1040,] id=303968 [10,130,324,544,1040,] id=457619 [17,33,64,136,269,]",
+    "certified_rank_at_least_six": false,
+    "at_most_five_exact_witness": {
+      "signed_generators_twice_unsigned_plus_sign": [
+        [
+          67,
+          128,
+          256,
+          512,
+          1024
+        ],
+        [
+          3,
+          4,
+          9,
+          17,
+          33
+        ],
+        [
+          2,
+          4,
+          9,
+          544,
+          1040
+        ],
+        [
+          10,
+          130,
+          324,
+          544,
+          1040
+        ],
+        [
+          17,
+          33,
+          64,
+          136,
+          269
+        ]
+      ],
+      "unnormalized_canonical_column_coefficients": [
+        "1 + I",
+        "4*I",
+        "2 - 2*I",
+        "2",
+        "2*I"
+      ]
+    },
+    "positive_witness_checked_all_complex_amplitudes": true,
+    "prefix_search_seconds": 0.229,
+    "inputs_sha256": {
+      "certified-representatives.npz": "716695ef3cd76158e9e5564fe728bb984a3e1dd4a4a8a16c024a1d6e6f289bd2",
+      "review-projection-five-prefix-wmix.bin": "a2201eb46642ba51b3516630ad151ff0c493aafa28024b1cd8df0556a9206afe",
+      "shared_diagonal_mixed_five.py": "55c9c9903dd3a76b469e84111d89e15be79e938e1a9d1476c03b7689ae8a4e7e",
+      "cs4-review-five-prefix-int": "724d47c20350757b65195781b73ea698a6b1758254f09f3b7109d19e9022c981",
+      "cs4-review-rank3": "0ac5598dedabaaac76ef05e03d094cca1689e272af5f9893c5c50535fec39e8b"
+    }
+  },
+  {
+    "logical_seed_index": 39,
+    "physical_local_source": {
+      "unsigned_generators": [
+        32,
+        322
+      ],
+      "negative_bits": [
+        0,
+        0
+      ],
+      "logical_three_qubit_amplitudes": [
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          -2,
+          0
+        ]
+      ],
+      "signed_physical_code_count_this_canonical_basis": 2016
+    },
+    "source_monomial_stabilizer_order": 2,
+    "signed_symmetry_generators": 4,
+    "projector_orbits": 11645,
+    "rank_four_good_orbits": 4774,
+    "physical_rank_four_codes": 156830,
+    "prefix_decision": "MODULAR_CANDIDATE 0 id=1538784 [74,128,258,512,1024,] id=28 [2,4,9,17,33,] id=1408096 [66,128,264,544,1040,] id=1409760 [66,132,256,512,1024,] id=1545312 [74,140,270,544,1040,]",
+    "certified_rank_at_least_six": false,
+    "at_most_five_exact_witness": {
+      "signed_generators_twice_unsigned_plus_sign": [
+        [
+          74,
+          128,
+          258,
+          512,
+          1024
+        ],
+        [
+          2,
+          4,
+          9,
+          17,
+          33
+        ],
+        [
+          66,
+          128,
+          264,
+          544,
+          1040
+        ],
+        [
+          66,
+          132,
+          256,
+          512,
+          1024
+        ],
+        [
+          74,
+          140,
+          270,
+          544,
+          1040
+        ]
+      ],
+      "unnormalized_canonical_column_coefficients": [
+        "1",
+        "4*I",
+        "-I",
+        "1",
+        "-I"
+      ]
+    },
+    "positive_witness_checked_all_complex_amplitudes": true,
+    "prefix_search_seconds": 0.178,
+    "inputs_sha256": {
+      "certified-representatives.npz": "2746bc9c0b4150c1e1c19347073bacba3f128e2b9f2e065276564ed5173ff6f8",
+      "review-projection-five-prefix-wmix.bin": "632c41eb9138e79e9c765dda84c89763e9e9e64091916d7d040c433e3cc1415e",
+      "shared_diagonal_mixed_five.py": "55c9c9903dd3a76b469e84111d89e15be79e938e1a9d1476c03b7689ae8a4e7e",
+      "cs4-review-five-prefix-int": "724d47c20350757b65195781b73ea698a6b1758254f09f3b7109d19e9022c981",
+      "cs4-review-rank3": "0ac5598dedabaaac76ef05e03d094cca1689e272af5f9893c5c50535fec39e8b"
+    }
+  },
+  {
+    "logical_seed_index": 6,
+    "physical_local_source": {
+      "unsigned_generators": [
+        256,
+        33
+      ],
+      "negative_bits": [
+        0,
+        0
+      ],
+      "logical_three_qubit_amplitudes": [
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "signed_physical_code_count_this_canonical_basis": 0
+    },
+    "source_monomial_stabilizer_order": 24,
+    "signed_symmetry_generators": 6,
+    "projector_orbits": 1472,
+    "rank_four_good_orbits": 553,
+    "physical_rank_four_codes": 162600,
+    "prefix_decision": "MODULAR_CANDIDATE 0 id=1374944 [64,128,256,512,1024,] id=31 [3,5,9,17,33,] id=240480 [8,64,128,544,1040,] id=244448 [8,68,130,512,1024,] id=1440864 [68,130,264,544,1040,]",
+    "certified_rank_at_least_six": false,
+    "at_most_five_exact_witness": {
+      "signed_generators_twice_unsigned_plus_sign": [
+        [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        [
+          3,
+          5,
+          9,
+          17,
+          33
+        ],
+        [
+          8,
+          64,
+          128,
+          544,
+          1040
+        ],
+        [
+          8,
+          68,
+          130,
+          512,
+          1024
+        ],
+        [
+          68,
+          130,
+          264,
+          544,
+          1040
+        ]
+      ],
+      "unnormalized_canonical_column_coefficients": [
+        "1 + I",
+        "-4",
+        "1 - I",
+        "1 - I",
+        "-1 - I"
+      ]
+    },
+    "positive_witness_checked_all_complex_amplitudes": true,
+    "prefix_search_seconds": 0.278,
+    "inputs_sha256": {
+      "certified-representatives.npz": "80e68955b987ab8af3d7a003661f476dc85a30c343506563640b8d698130d84d",
+      "review-projection-five-prefix-wmix.bin": "d6b4bc3358afb6e8f71de41b91226326a298e07631b0902eca4df0788635b1d0",
+      "shared_diagonal_mixed_five.py": "55c9c9903dd3a76b469e84111d89e15be79e938e1a9d1476c03b7689ae8a4e7e",
+      "cs4-review-five-prefix-int": "724d47c20350757b65195781b73ea698a6b1758254f09f3b7109d19e9022c981",
+      "cs4-review-rank3": "0ac5598dedabaaac76ef05e03d094cca1689e272af5f9893c5c50535fec39e8b"
+    }
+  },
+  {
+    "logical_seed_index": 14,
+    "physical_local_source": {
+      "unsigned_generators": [
+        256,
+        545
+      ],
+      "negative_bits": [
+        0,
+        0
+      ],
+      "logical_three_qubit_amplitudes": [
+        [
+          3,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -3,
+          1
+        ]
+      ],
+      "signed_physical_code_count_this_canonical_basis": 112
+    },
+    "source_monomial_stabilizer_order": 24,
+    "signed_symmetry_generators": 6,
+    "projector_orbits": 1454,
+    "rank_four_good_orbits": 522,
+    "physical_rank_four_codes": 159196,
+    "prefix_decision": "MODULAR_CANDIDATE 1 id=40704 [2,128,256,512,1056,] id=23 [3,5,9,16,33,] id=1379216 [64,136,260,544,1073,] id=1407888 [66,128,256,544,1073,] id=1411840 [66,136,260,512,1056,]",
+    "certified_rank_at_least_six": false,
+    "at_most_five_exact_witness": {
+      "signed_generators_twice_unsigned_plus_sign": [
+        [
+          2,
+          128,
+          256,
+          512,
+          1056
+        ],
+        [
+          3,
+          5,
+          9,
+          16,
+          33
+        ],
+        [
+          64,
+          136,
+          260,
+          544,
+          1073
+        ],
+        [
+          66,
+          128,
+          256,
+          544,
+          1073
+        ],
+        [
+          66,
+          136,
+          260,
+          512,
+          1056
+        ]
+      ],
+      "unnormalized_canonical_column_coefficients": [
+        "1 - I",
+        "-4",
+        "1",
+        "1 + I",
+        "-I"
+      ]
+    },
+    "positive_witness_checked_all_complex_amplitudes": true,
+    "prefix_search_seconds": 0.307,
+    "inputs_sha256": {
+      "certified-representatives.npz": "83e4ad71d24d9a2450d94a99f0826ff16cf5d8038a0376de3ce2f254d548b950",
+      "review-projection-five-prefix-wmix.bin": "9653d0cde02f3ccd27cf2d0fdad0c85bbe6909c6631d89f049c0767760c7dc25",
+      "shared_diagonal_mixed_five.py": "55c9c9903dd3a76b469e84111d89e15be79e938e1a9d1476c03b7689ae8a4e7e",
+      "cs4-review-five-prefix-int": "724d47c20350757b65195781b73ea698a6b1758254f09f3b7109d19e9022c981",
+      "cs4-review-rank3": "0ac5598dedabaaac76ef05e03d094cca1689e272af5f9893c5c50535fec39e8b"
+    }
+  },
+  {
+    "logical_seed_index": 8,
+    "physical_local_source": {
+      "unsigned_generators": [
+        256,
+        49
+      ],
+      "negative_bits": [
+        0,
+        0
+      ],
+      "logical_three_qubit_amplitudes": [
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "signed_physical_code_count_this_canonical_basis": 0
+    },
+    "source_monomial_stabilizer_order": 24,
+    "signed_symmetry_generators": 6,
+    "projector_orbits": 1454,
+    "rank_four_good_orbits": 522,
+    "physical_rank_four_codes": 158660,
+    "prefix_decision": "MODULAR_CANDIDATE 1 id=1375232 [64,128,264,512,1056,] id=23 [3,5,9,16,33,] id=259 [3,5,8,512,1056,] id=211684 [8,16,33,64,128,] id=1440660 [68,130,257,544,1073,]",
+    "certified_rank_at_least_six": false,
+    "at_most_five_exact_witness": {
+      "signed_generators_twice_unsigned_plus_sign": [
+        [
+          64,
+          128,
+          264,
+          512,
+          1056
+        ],
+        [
+          3,
+          5,
+          9,
+          16,
+          33
+        ],
+        [
+          3,
+          5,
+          8,
+          512,
+          1056
+        ],
+        [
+          8,
+          16,
+          33,
+          64,
+          128
+        ],
+        [
+          68,
+          130,
+          257,
+          544,
+          1073
+        ]
+      ],
+      "unnormalized_canonical_column_coefficients": [
+        "1 - I",
+        "4",
+        "2 + 2*I",
+        "2 - 2*I",
+        "1 - I"
+      ]
+    },
+    "positive_witness_checked_all_complex_amplitudes": true,
+    "prefix_search_seconds": 0.426,
+    "inputs_sha256": {
+      "certified-representatives.npz": "671e320f23a092ce462909df83716e95a85d599ad50a0af30fe928bd3da67146",
+      "review-projection-five-prefix-wmix.bin": "7b13d66c1f911f3bd01d8ddcd0d449f67033404b49879e3f5f9a7c0fe922eaee",
+      "shared_diagonal_mixed_five.py": "55c9c9903dd3a76b469e84111d89e15be79e938e1a9d1476c03b7689ae8a4e7e",
+      "cs4-review-five-prefix-int": "724d47c20350757b65195781b73ea698a6b1758254f09f3b7109d19e9022c981",
+      "cs4-review-rank3": "0ac5598dedabaaac76ef05e03d094cca1689e272af5f9893c5c50535fec39e8b"
+    }
+  },
+  {
+    "logical_seed_index": 41,
+    "physical_local_source": {
+      "unsigned_generators": [
+        288,
+        66
+      ],
+      "negative_bits": [
+        0,
+        0
+      ],
+      "logical_three_qubit_amplitudes": [
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "signed_physical_code_count_this_canonical_basis": 0
+    },
+    "source_monomial_stabilizer_order": 8,
+    "signed_symmetry_generators": 6,
+    "projector_orbits": 3837,
+    "rank_four_good_orbits": 895,
+    "physical_rank_four_codes": 96674,
+    "prefix_decision": "MODULAR_CANDIDATE 0 id=1374944 [64,128,256,512,1024,] id=0 [2,4,8,16,32,] id=365534 [12,67,385,561,1073,] id=369472 [12,70,386,528,1056,] id=457443 [17,33,64,128,256,]",
+    "certified_rank_at_least_six": false,
+    "at_most_five_exact_witness": {
+      "signed_generators_twice_unsigned_plus_sign": [
+        [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        [
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        [
+          12,
+          67,
+          385,
+          561,
+          1073
+        ],
+        [
+          12,
+          70,
+          386,
+          528,
+          1056
+        ],
+        [
+          17,
+          33,
+          64,
+          128,
+          256
+        ]
+      ],
+      "unnormalized_canonical_column_coefficients": [
+        "2",
+        "-4*I",
+        "1 + I",
+        "-1 + I",
+        "-2 + 2*I"
+      ]
+    },
+    "positive_witness_checked_all_complex_amplitudes": true,
+    "prefix_search_seconds": 188.539,
+    "inputs_sha256": {
+      "certified-representatives.npz": "9e8d0570630c2e7d9f2dbf13c78e5f521df13c3224aec31a74dc22ed35e2e980",
+      "review-projection-five-prefix-wmix.bin": "a51276829e3d532fcc26ec96b46430a6b9f0ae66a97fc2fa954010bb12e8de4e",
+      "shared_diagonal_mixed_five.py": "55c9c9903dd3a76b469e84111d89e15be79e938e1a9d1476c03b7689ae8a4e7e",
+      "cs4-review-five-prefix-int": "724d47c20350757b65195781b73ea698a6b1758254f09f3b7109d19e9022c981",
+      "cs4-review-rank3": "0ac5598dedabaaac76ef05e03d094cca1689e272af5f9893c5c50535fec39e8b"
+    }
+  }
+]

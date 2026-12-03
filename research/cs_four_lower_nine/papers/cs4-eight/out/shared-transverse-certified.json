@@ -1,0 +1,263 @@
+{
+  "physical_signed_measurement": 66816,
+  "logical_core_bits": [
+    0,
+    1,
+    2
+  ],
+  "signed_seven_measurements": 32766,
+  "logical_dictionary": 81284860800,
+  "forbidden_signed_labels": 7270,
+  "class_multiplicities": {
+    "43": 4,
+    "133": 2,
+    "139": 8,
+    "208": 16,
+    "211": 8,
+    "361": 4,
+    "384": 144,
+    "394": 192,
+    "767": 2,
+    "820": 8,
+    "842": 16,
+    "848": 8,
+    "914": 18,
+    "926": 144,
+    "930": 288,
+    "941": 2304,
+    "950": 72,
+    "958": 576,
+    "963": 1152,
+    "978": 2304
+  },
+  "six_qubit_rank_sources": {
+    "43": [
+      {
+        "six_or_higher_recovery": [
+          5,
+          1280
+        ],
+        "logical_incidence": "shared-d2t0s0-physical-code-ids.npz"
+      },
+      {
+        "six_or_higher_recovery": [
+          66816,
+          5
+        ],
+        "logical_incidence": "shared-d0t2s1-physical-code-ids.npz"
+      }
+    ],
+    "133": [
+      {
+        "direct_dictionary": {
+          "quick-six-o133-proof.json": "1dc25f7966f0bebbf969aafd855b5c5bcda16f661bce1f60271c22cc010f1ae2",
+          "quick-six-o133-bans.bin": "71eddc901a1761ea7b06e1a084b4a4f22104fe8331837ed1e1ed3b0c7afd3289",
+          "quick-six-o133-batch-741169-96-20.npz": "d6767d449fba6f289bb751fd19c3a8f71524aa3e340ac622a64965d95f0d907a",
+          "quick-six-o133-batch-235117-512-28.npz": "6698fe0a7f6f1de183f614a8cd32aae602ca06f8ffa747ad83a41d69910056c5"
+        }
+      }
+    ],
+    "139": [
+      {
+        "direct_dictionary": {
+          "quick-six-o139-proof.json": "970334ef2719ebc91f7aad4f5007e3f1c88f4c84444282ddf300b6ca649de31e",
+          "quick-six-o139-bans.bin": "db2d68d89b3f7a197d7eacad5ef09387deba63c44c2f82b1e786e026c73b07e3",
+          "quick-six-o139-batch-741169-96-20.npz": "6c78c926657fea84acf3443b2a232a0ff2b3f8e7d66b28765d92ab52b424392b",
+          "quick-six-o139-batch-235117-512-28.npz": "8da3f8e46a692f408113f439f8dd12203a9e4f60bc9cdc14674802b535895026"
+        }
+      }
+    ],
+    "208": [
+      {
+        "six_or_higher_recovery": [
+          66816,
+          525
+        ],
+        "logical_incidence": "shared-d0t2s1-physical-code-ids.npz"
+      }
+    ],
+    "211": [
+      {
+        "six_or_higher_recovery": [
+          66816,
+          520
+        ],
+        "logical_incidence": "shared-d0t2s1-physical-code-ids.npz"
+      }
+    ],
+    "361": [
+      {
+        "direct_dictionary": {
+          "quick-six-o361-proof.json": "39157af715e9f6a153109cf7d3d7a80e864361947ad2819f53d436bec385c274",
+          "quick-six-o361-bans.bin": "224849063ffd62d576dfbd91b56edcea26d5aebc8f978d3e95b7d37139b6b78d",
+          "quick-six-o361-batch-741169-96-20.npz": "7d9cb106603514f025aec1bad33eba91ca989f6ccfdd98571574063597ddcea5",
+          "quick-six-o361-batch-235117-512-28.npz": "97bb7adc3e32857ae9c4fd169f0e1f2960aede1ebdfc4898785ad45eb89d6db9"
+        }
+      }
+    ],
+    "384": [
+      {
+        "direct_dictionary": {
+          "quick-six-o384-proof.json": "79c1317fe8715f092e0d0320b88897c6db7bc1b1f6259ef47bef7e10ba3b10a2",
+          "quick-six-o384-bans.bin": "a3a96daee17501bf7fd363c50dd80baa77d77db952ad4f519519daa3f505b932",
+          "quick-six-o384-batch-741169-96-20.npz": "5709c73109771235a786b99c8e661210baaca41f951ad96257dee85b4279d77b",
+          "quick-six-o384-batch-235117-512-28.npz": "103a676d46b6390ef195b83a4197f1a0d41a757630c55248ab536d4aae93684f",
+          "quick-six-o384-sparse-span.json": "9164eab90e4d9c7bc950bbcf3489cf7ae8bdb3b362dcde09afe500950543321f"
+        }
+      }
+    ],
+    "394": [
+      {
+        "direct_dictionary": {
+          "quick-six-o394-proof.json": "9da127c04326d0cf8fc79e2be297de1744352dc0761282021181844861f9d18c",
+          "quick-six-o394-bans.bin": "9c75df6ea1a6670a5ae088ab243f352235c8d37cc5ca6bfefce77af11c70de88",
+          "quick-six-o394-batch-741169-96-20.npz": "8285b8828a7eac3e0ce607e0a0d1ced800809452cdf2467a6a8726e435b2bbc1",
+          "quick-six-o394-batch-636411-1536-24.npz": "51bf3c91ff366d8bf4da7e6087bdb3e98254009fcf3da646985af66d2a59e457"
+        }
+      }
+    ],
+    "767": [
+      {
+        "six_or_higher_recovery": [
+          66816,
+          1282
+        ],
+        "logical_incidence": "shared-d0t2s1-physical-code-ids.npz"
+      }
+    ],
+    "820": [
+      {
+        "six_or_higher_recovery": [
+          66816,
+          1536
+        ],
+        "logical_incidence": "shared-d0t2s1-physical-code-ids.npz"
+      }
+    ],
+    "842": [
+      {
+        "direct_dictionary": {
+          "quick-six-o842-proof.json": "4bef78e6760975ab23002f0f524eeefe953700c989caf4b0eeeb75d0c9f01152",
+          "quick-six-o842-bans.bin": "69f03124ca5298a90da4a38bfada579ec9746c90052793a2109982b18c25eb1e",
+          "quick-six-o842-batch-741169-96-20.npz": "3ee6225f637f62bb2f3933f90f4d3eda2258da32db191d8af38328aa41b620e2",
+          "quick-six-o842-batch-235117-512-28.npz": "074bc30153dcaaafc5d5c91335b37d9c213ebd91b78156568fdf2be5f11a63db"
+        }
+      }
+    ],
+    "848": [
+      {
+        "direct_dictionary": {
+          "quick-six-o848-proof.json": "0629d9d37ea45f83df32d202d575c9d7fb7fd3e04c66b5700baed7e738f953b7",
+          "quick-six-o848-bans.bin": "e2f256b65ee03c5ada86b9f7a39e9356bd7a4459dce95b3628fd3650847adb17",
+          "quick-six-o848-batch-741169-96-20.npz": "707e478fb85f027e5842415757ff689377d81d52aa25ecb6b82de7968c123f54",
+          "quick-six-o848-batch-235117-512-28.npz": "46bac05db1a6616d089e9b78343ac3c2e45289f97a89be640481c2e04d8b9c31"
+        }
+      }
+    ],
+    "914": [
+      {
+        "pair_dictionary": {
+          "review-projection-six-pair-o914.json": "b67e21e059aa9ac3597fbfd3db1b42fe62c453dcb32c3b1d87862bed13e9b5be",
+          "review-projection-six-pair-o914-audit.json": "72a1eae36bc0171af0f31f0d7c1f556f89fb6e29b8ba478236f8e6b350437d38",
+          "review-projection-six-pair-o914-witness.tsv": "4ee4a1037aa73635fc5423a9590d027ad96e0fe89a9547452057e8072cab3ec1",
+          "review-projection-six-pair-o914-initial-bans.bin": "4468fd7edcf6f7cbc1a6694b4097c0efeee38adc3c978a0bb09410ef5c6d028c",
+          "quick-six-o914-batch-741169-96-20.npz": "b9186f597f04ce0efd5f7804fbdb635d1512cd65dae20ce1c916ad8341fcfe16",
+          "quick-six-o914-batch-636411-1536-24.npz": "ad7c262e5eacc03e932dcffc663334d92034d52857aa2b41d1dde36a9b96b3d4"
+        }
+      }
+    ],
+    "926": [
+      {
+        "pair_dictionary": {
+          "review-projection-six-pair-o926.json": "2878ec5bccff8a1da01a7f431d0477374240110e2dc0af68f95ff3691fd231c7",
+          "review-projection-six-pair-o926-audit.json": "87c154c69e1e3e6bff126b01b61df73cc124553ea1ce0266ba7c84c04d82bd28",
+          "review-projection-six-pair-o926-witness.tsv": "874a1d4d65d5595952b22d6bcd4d1af337fdc78a9d8f473ca45dfb5c93f11ce5",
+          "review-projection-six-pair-o926-initial-bans.bin": "b6f0bc42ce6dac50a17fa7e497d7f6743c1acd851739c4a5713f8c4f4d728deb",
+          "quick-six-o926-batch-741169-96-20.npz": "1ff83046ebec445f5cae2f723e5b5b9ce3c8183b13acd58151b73250b5599c8a",
+          "quick-six-o926-batch-636411-1536-24.npz": "f1b2101f30cc9c4c5f56aef3aeeeac71497dfb12ab48d788c465af51150992f1"
+        }
+      }
+    ],
+    "930": [
+      {
+        "pair_dictionary": {
+          "review-projection-six-pair-o930.json": "ff430529410a44f91169ef925047673a0b521b0a2a921d7567c6e64956efe105",
+          "review-projection-six-pair-o930-audit.json": "b900d7df28cf075a27dffd430cfad1c2686e41eeb5c3156f7e2f83232cf50f67",
+          "review-projection-six-pair-o930-witness.tsv": "0b4af4030a7d686e9faf9bee4f060a30d28661543b5722eb987695646f1cc4bf",
+          "review-projection-six-pair-o930-initial-bans.bin": "6b786a66f88622c0678610da2fe15d903552fefd6aa6fe86834ab67f03a50735",
+          "quick-six-o930-batch-741169-96-20.npz": "20c5d003315d23ddcb02530b68c6a0f06ed4edbe275f7895f641b21b78df9296",
+          "quick-six-o930-batch-636411-1536-24.npz": "3a68bcc2f1788ff7e7b7b24273a5e3206b1acf470f62dda0002c0914b0a1b6d0"
+        }
+      }
+    ],
+    "941": [
+      {
+        "pair_dictionary": {
+          "review-projection-six-pair-o941.json": "c5270c13f002950da6f684cbe522caba58e9b5a9d926c02b422e88c750feb4ae",
+          "review-projection-six-pair-o941-audit.json": "7fce5500f15ee830a0be2ba75859f642ae13ccd5f49992c925f15178fdbc8637",
+          "review-projection-six-pair-o941-witness.tsv": "c6bd045ac6c0bd9805224a87d4cc32acb2b94e7fb351c7e26530050662fc44b7",
+          "review-projection-six-pair-o941-initial-bans.bin": "15cd86742454cc5b69c9371861d59c9d50d486300a3cf9bb7eb4a89278361c48",
+          "quick-six-o941-batch-741169-96-20.npz": "05a41b159118e7c02cbe59536c1b986439ec44c6cf2ec9d39e14475b5c2de8c6",
+          "quick-six-o941-batch-229869-1536-24.npz": "24a5f5ed21cd8d71f5cf1f6dfc6e745ca5c9ec82b73d7b48b69733344b03122d"
+        }
+      }
+    ],
+    "950": [
+      {
+        "direct_dictionary": {
+          "quick-six-o950-proof.json": "415b4ff3b3666f554361336eafd1e9f5c2dcaa6a7210662c23f5d51f61fb3b63",
+          "quick-six-o950-bans.bin": "b6e32c1230a5c3e0f37e5492fbfcddcf7f8a636515431a3515dfcf8e0c3d7ae1",
+          "quick-six-o950-batch-741169-96-20.npz": "20ff94692ca03b41ce1805154646efddd63fba5bb10eb24b0eb58b439835d08c",
+          "quick-six-o950-batch-636411-1536-24.npz": "5cfb20281d553daf876d6d9077d7587fd73694105ecffbd02c25c17fada2de39"
+        }
+      }
+    ],
+    "958": [
+      {
+        "direct_dictionary": {
+          "quick-six-o958-proof.json": "39f7532f6837604d4719d7d4bc6cb19cf400411599b565be763b466dc7f82e53",
+          "quick-six-o958-bans.bin": "806c2f559fd79c50aaa0d47df0750a4e1dab9c39154eb1989a72a19a5ce47cb9",
+          "quick-six-o958-batch-741169-96-20.npz": "8f5261d8f33bb90eda1eec842a91ce3a296272ec2ba77896e64e8416b6dcdfdc",
+          "quick-six-o958-batch-636411-1536-24.npz": "b7bdcdefc1809593420f7ce0b8ed0b01f3f4d0dd92c733a16d72ce37c7ebc64b"
+        }
+      }
+    ],
+    "963": [
+      {
+        "pair_dictionary": {
+          "review-projection-six-pair-o963.json": "efd985dbe55b801ce9f8aadb99759685636a844b2dc56f65837eee6b31403334",
+          "review-projection-six-pair-o963-audit.json": "6c637c969746e9e05c7b0ecc020d23ce3460ea6382421ea5ab5e7d1739452419",
+          "review-projection-six-pair-o963-witness.tsv": "08c2f8e2e8dc7c3461b0e705af71a978479d8631d52b3fbb7e5d2d50addb0965",
+          "review-projection-six-pair-o963-initial-bans.bin": "dc6fc69e09c6aa3589958535d30a8da1b1aa2c70dbe7ec31c32ebf5003d427d0",
+          "quick-six-o963-batch-741169-96-20.npz": "41c2757c8ad90fdf6df7046bbbd5796ca07b5d4a1e518283854b2f8aa2297eed",
+          "quick-six-o963-batch-636411-1536-24.npz": "e3f80718dfb65053f8a10a554f1f702c8ba8b387b7e64a4f9212cf27fe41bcbb"
+        }
+      }
+    ],
+    "978": [
+      {
+        "pair_dictionary": {
+          "review-projection-six-pair-o978.json": "12dcb5856bed3c163708e08a63437b06943849c9ecdd808575b871115cdf9335",
+          "review-projection-six-pair-o978-audit.json": "aced603fefe318c5d940072efc6bb1f47c91b8f2449d5e81244c602ad8d33e8c",
+          "review-projection-six-pair-o978-witness.tsv": "2ea409ccccb70f89baf4dd0d32e36675d22a83932b7088bc89563627348606eb",
+          "review-projection-six-pair-o978-initial-bans.bin": "df2c45217fa7449dfa544f9103e48e68dd618c38ebbeed1d694788e062f2c15b",
+          "quick-six-o978-batch-741169-96-20.npz": "2fb8771cf0a81da3ff569a81350f9a0407365d26a4b3fcc2c015d3dcc6e22aa3",
+          "quick-six-o978-batch-229869-1536-24.npz": "1928861526193fa07a8db3515b1f7d371a966dff57d24097cacbe0265bbc681b"
+        }
+      }
+    ]
+  },
+  "complete_result": {
+    "product_only": true,
+    "complete_product_ray_count": 31152
+  },
+  "exact_product_six_supports": 256,
+  "liftable_product_supports": 0,
+  "inputs": {
+    "shared-transverse-native-single-labels.npz": "290be83b9731a2a70d6b99f8785a09f58ca83ade12574a5bdeb554a37cb0a26d",
+    "shared-transverse-product.json": "f208abd2b4c6f19401250aa9a4ab0166a04c3b2bf6fbd23d6e14b674ffdb5285",
+    "review-projection-transverse-product.json": "3ba474b9ae1bbb4a4230979cdc6c12f23ea3ea62cb0a4cd76a30f079c5409498",
+    "two-check-direct-incidence.json": "987fd0a8b20d1d2a2b8a15ba67994824034125bc8490548379f07be7c8ff3b34",
+    "review-projection-classified-physical.json": "5a4ce1f66828e916b88b991816153ef26f0beb57d645e0d508c6f5e79e895c2c"
+  }
+}

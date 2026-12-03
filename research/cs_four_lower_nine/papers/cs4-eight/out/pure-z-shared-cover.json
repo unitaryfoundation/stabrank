@@ -1,0 +1,145 @@
+{
+  "all_nontrivial_signed_paulis": 131070,
+  "excluded_shared": 130584,
+  "remaining_shared": 486,
+  "remaining_signed_by_copy_weight": {
+    "2": 108,
+    "3": 216,
+    "4": 162
+  },
+  "excluded_mask_sha256": "e4cf51ab90762b16ac95de5c010e591906b49fbaa762631c6712e98cbe89190d",
+  "sources": [
+    {
+      "source": "local-x-seven.md",
+      "source_sha256": "bcbd11e96ca895bb2c072d6499719fcf7e9f56a3d3e015715b811ade6c70003b",
+      "physical_shared_seeds": [
+        1,
+        65537,
+        256,
+        65792
+      ],
+      "expanded_signed_labels": 120,
+      "new_labels": 120
+    },
+    {
+      "source": "six-o113-cascade-018175392856-intrinsic-support.json",
+      "source_sha256": "9982cc37edd45e46222b7113ef61d77d0c83792f568b8241479ec8363a21afc5",
+      "physical_shared_seeds": [
+        81920,
+        69760,
+        86144
+      ],
+      "expanded_signed_labels": 1776,
+      "new_labels": 1728
+    },
+    {
+      "source": "six-o124-cascade-040cad0a2f6b-intrinsic-support.json",
+      "source_sha256": "8db2ef50d577ec93d9e4a0e228d45005312deef2bbd366d9f31f9ae48db0096b",
+      "physical_shared_seeds": [
+        81920,
+        98324,
+        114708
+      ],
+      "expanded_signed_labels": 2640,
+      "new_labels": 2592
+    },
+    {
+      "source": "six-o125-cascade-3c0c55a081f9-intrinsic-support.json",
+      "source_sha256": "e6932acc1548708efb08db8f03389b3b9d69f291e825718b442709a116eb7f57",
+      "physical_shared_seeds": [
+        81920,
+        98325,
+        114709
+      ],
+      "expanded_signed_labels": 2640,
+      "new_labels": 2592
+    },
+    {
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic-graph.json",
+      "source_sha256": "ac3a4245d03174b2332a7a8c1b0c53110c9183d9cc1612972c96649329f7f6b4",
+      "physical_shared_seeds": [
+        77824,
+        86016,
+        90112
+      ],
+      "expanded_signed_labels": 912,
+      "new_labels": 0
+    },
+    {
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic-graph.json",
+      "source_sha256": "b1fa0cca7d7908f9dae827f5478935159cfc4fc22469688e41e7e5f1d0b164d5",
+      "physical_shared_seeds": [
+        81920,
+        70656,
+        87040
+      ],
+      "expanded_signed_labels": 7824,
+      "new_labels": 6912
+    },
+    {
+      "source": "six-o135-cascade-6858b87452a8-intrinsic-support.json",
+      "source_sha256": "e09d99a2263c0dfecb576da93a25efc25864f88a1c5bfe066be1db9c09ee4f0f",
+      "physical_shared_seeds": [
+        81920,
+        5248,
+        21632
+      ],
+      "expanded_signed_labels": 17328,
+      "new_labels": 17280
+    },
+    {
+      "source": "shared-transverse-certified.json",
+      "source_sha256": "58818818ea9c6c39ae328a9d0f515f9e100d87385e2fce92f3f61f62774a2bf8",
+      "physical_shared_seeds": [
+        1280
+      ],
+      "expanded_signed_labels": 864,
+      "new_labels": 864
+    },
+    {
+      "source": "review-projection-d1t2s0-seven-final.json",
+      "source_sha256": "1d275c84ffd9970472d302e2413635565a6d5757d686deecbe54e39aa6885b2d",
+      "physical_shared_seeds": [
+        70657
+      ],
+      "expanded_signed_labels": 10368,
+      "new_labels": 0
+    },
+    {
+      "source": "review-projection-d1t3s0-seven-final.json",
+      "source_sha256": "0731b9421c440d9bd562913a3d1947253a15347162d6d3b04b39c0bc8b858f94",
+      "physical_shared_seeds": [
+        87041
+      ],
+      "expanded_signed_labels": 41472,
+      "new_labels": 41472
+    },
+    {
+      "source": "review-projection-d0t4s0-seven-final.json",
+      "source_sha256": "89abcbd6138253fd7241ff32359b7e87d9730eca7ce1b404df44365298084adb",
+      "physical_shared_seeds": [
+        87296
+      ],
+      "expanded_signed_labels": 20736,
+      "new_labels": 20736
+    },
+    {
+      "source": "review-projection-d0t4s1-seven-final.json",
+      "source_sha256": "8b298d2819b5af5e2ba32e61a71d83200846b6e4be184f64379d866364e5f285",
+      "physical_shared_seeds": [
+        21760
+      ],
+      "expanded_signed_labels": 20736,
+      "new_labels": 20736
+    },
+    {
+      "source": "review-projection-d2t2s0-seven-final.json",
+      "source_sha256": "ff9388fc4ec6cfd5d1af64cbbe583c875f4c291589151908d9244140c9c12041",
+      "physical_shared_seeds": [
+        86021
+      ],
+      "expanded_signed_labels": 15552,
+      "new_labels": 15552
+    }
+  ]
+}

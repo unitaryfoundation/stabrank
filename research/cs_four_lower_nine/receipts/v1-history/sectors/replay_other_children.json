@@ -1,0 +1,69 @@
+{
+  "registered_files": 409,
+  "six": {
+    "110": {
+      "stage": "six-o110-cascade-d4ce02ec0e80-intrinsic",
+      "positive_five_qubit_sources": 46,
+      "signed_bans": 7587,
+      "remaining_rays": 0,
+      "target_nonzero": 64,
+      "support_histogram": {},
+      "four_seeds": 2915,
+      "expanded_four_seeds": 5273556,
+      "five_candidate_rays_recomputed": 782
+    },
+    "113": {
+      "stage": "six-o113-cascade-018175392856-intrinsic",
+      "positive_five_qubit_sources": 49,
+      "signed_bans": 7987,
+      "remaining_rays": 32,
+      "target_nonzero": 48,
+      "support_histogram": {
+        "1": 32
+      },
+      "four_seeds": 2859,
+      "expanded_four_seeds": 5246604,
+      "five_candidate_rays_recomputed": 717
+    },
+    "124": {
+      "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+      "positive_five_qubit_sources": 49,
+      "signed_bans": 7500,
+      "remaining_rays": 64,
+      "target_nonzero": 64,
+      "support_histogram": {
+        "1": 64
+      },
+      "four_seeds": 5893,
+      "expanded_four_seeds": 4859088,
+      "five_candidate_rays_recomputed": 1146
+    },
+    "125": {
+      "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+      "positive_five_qubit_sources": 34,
+      "signed_bans": 7492,
+      "remaining_rays": 200,
+      "target_nonzero": 64,
+      "support_histogram": {
+        "1": 64,
+        "2": 128,
+        "8": 8
+      },
+      "four_seeds": 4912,
+      "expanded_four_seeds": 4870224,
+      "five_candidate_rays_recomputed": 431
+    },
+    "126": {
+      "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+      "positive_five_qubit_sources": 69,
+      "signed_bans": 7975,
+      "remaining_rays": 0,
+      "target_nonzero": 64,
+      "support_histogram": {},
+      "four_seeds": 5346,
+      "expanded_four_seeds": 5289396,
+      "five_candidate_rays_recomputed": 1284
+    }
+  },
+  "seconds": 29.193
+}

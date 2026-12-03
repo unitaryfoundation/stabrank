@@ -1,0 +1,48 @@
+{
+  "registered_files": 409,
+  "six": {
+    "116": {
+      "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+      "positive_five_qubit_sources": 77,
+      "signed_bans": 4358,
+      "remaining_rays": 2180,
+      "target_nonzero": 56,
+      "support_histogram": {
+        "1": 64,
+        "2": 1060,
+        "4": 396,
+        "8": 364,
+        "16": 200,
+        "32": 48,
+        "64": 48
+      },
+      "four_seeds": 16780,
+      "expanded_four_seeds": 3791942,
+      "five_candidate_rays_recomputed": 4237,
+      "four_independently_replayed": [
+        16756,
+        13640
+      ],
+      "edges": 14280,
+      "triangles": 0
+    },
+    "135": {
+      "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+      "positive_five_qubit_sources": 133,
+      "signed_bans": 7920,
+      "remaining_rays": 64,
+      "target_nonzero": 48,
+      "support_histogram": {
+        "1": 64
+      },
+      "four_seeds": 20807,
+      "expanded_four_seeds": 4990423,
+      "five_candidate_rays_recomputed": 2270,
+      "four_independently_replayed": [
+        3131,
+        1629
+      ]
+    }
+  },
+  "seconds": 37.959
+}

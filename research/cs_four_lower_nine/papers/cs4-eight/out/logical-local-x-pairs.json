@@ -1,0 +1,1756 @@
+{
+  "first_classes": 76,
+  "recovering_codes": 76338,
+  "tested": 13321296,
+  "surviving": 2891,
+  "records": [
+    {
+      "first_index": 0,
+      "score": 450,
+      "mass": 576,
+      "second_cut": 255,
+      "tested": 506304,
+      "survivors": 149,
+      "first_physical_partner_examples": [
+        [
+          16514,
+          16641,
+          16900,
+          1040,
+          18456,
+          4160,
+          24672
+        ],
+        [
+          16514,
+          16647,
+          16902,
+          1040,
+          18456,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 1,
+      "score": 450,
+      "mass": 1152,
+      "second_cut": 255,
+      "tested": 506304,
+      "survivors": 167,
+      "first_physical_partner_examples": [
+        [
+          16514,
+          16641,
+          16900,
+          1040,
+          18456,
+          4160,
+          8224
+        ],
+        [
+          16514,
+          16647,
+          16902,
+          1040,
+          18456,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 2,
+      "score": 360,
+      "mass": 1728,
+      "second_cut": 271,
+      "tested": 204624,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 3,
+      "score": 306,
+      "mass": 5184,
+      "second_cut": 281,
+      "tested": 98928,
+      "survivors": 24,
+      "first_physical_partner_examples": [
+        [
+          16515,
+          16641,
+          16900,
+          1104,
+          18520,
+          4160,
+          8248
+        ],
+        [
+          16515,
+          16647,
+          16902,
+          1104,
+          18520,
+          4160,
+          8248
+        ]
+      ]
+    },
+    {
+      "first_index": 4,
+      "score": 306,
+      "mass": 5184,
+      "second_cut": 281,
+      "tested": 98928,
+      "survivors": 24,
+      "first_physical_partner_examples": [
+        [
+          32,
+          16515,
+          16641,
+          16900,
+          1104,
+          18520,
+          8216
+        ],
+        [
+          32,
+          16515,
+          16647,
+          16902,
+          1104,
+          18520,
+          8216
+        ]
+      ]
+    },
+    {
+      "first_index": 5,
+      "score": 450,
+      "mass": 576,
+      "second_cut": 255,
+      "tested": 506304,
+      "survivors": 149,
+      "first_physical_partner_examples": [
+        [
+          16514,
+          16641,
+          16900,
+          1040,
+          2056,
+          4160,
+          8224
+        ],
+        [
+          16514,
+          16647,
+          16902,
+          1040,
+          2056,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 6,
+      "score": 360,
+      "mass": 1728,
+      "second_cut": 271,
+      "tested": 204624,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 7,
+      "score": 324,
+      "mass": 5184,
+      "second_cut": 278,
+      "tested": 121392,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 8,
+      "score": 288,
+      "mass": 864,
+      "second_cut": 285,
+      "tested": 7344,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 9,
+      "score": 288,
+      "mass": 1296,
+      "second_cut": 285,
+      "tested": 7344,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 10,
+      "score": 320,
+      "mass": 6912,
+      "second_cut": 278,
+      "tested": 116208,
+      "survivors": 18,
+      "first_physical_partner_examples": [
+        [
+          160,
+          16670,
+          514,
+          17418,
+          18450,
+          4161,
+          24672
+        ],
+        [
+          224,
+          16670,
+          514,
+          17418,
+          18450,
+          4161,
+          24673
+        ]
+      ]
+    },
+    {
+      "first_index": 11,
+      "score": 320,
+      "mass": 6912,
+      "second_cut": 278,
+      "tested": 116208,
+      "survivors": 18,
+      "first_physical_partner_examples": [
+        [
+          16515,
+          16671,
+          514,
+          17418,
+          18450,
+          4160,
+          8224
+        ],
+        [
+          16537,
+          16670,
+          514,
+          17419,
+          18451,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 12,
+      "score": 325,
+      "mass": 6912,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 36,
+      "first_physical_partner_examples": [
+        [
+          132,
+          284,
+          539,
+          17438,
+          2062,
+          4160,
+          24672
+        ],
+        [
+          134,
+          285,
+          515,
+          17434,
+          2058,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 13,
+      "score": 325,
+      "mass": 6912,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 36,
+      "first_physical_partner_examples": [
+        [
+          132,
+          284,
+          539,
+          17438,
+          2062,
+          4160,
+          8224
+        ],
+        [
+          134,
+          285,
+          515,
+          17434,
+          2058,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 14,
+      "score": 425,
+      "mass": 576,
+      "second_cut": 259,
+      "tested": 450000,
+      "survivors": 133,
+      "first_physical_partner_examples": [
+        [
+          132,
+          16646,
+          515,
+          1040,
+          18456,
+          4160,
+          24672
+        ],
+        [
+          134,
+          261,
+          16903,
+          1040,
+          18456,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 15,
+      "score": 425,
+      "mass": 1152,
+      "second_cut": 259,
+      "tested": 450000,
+      "survivors": 115,
+      "first_physical_partner_examples": [
+        [
+          132,
+          16646,
+          515,
+          1040,
+          18456,
+          4160,
+          8224
+        ],
+        [
+          134,
+          261,
+          16903,
+          1040,
+          18456,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 16,
+      "score": 340,
+      "mass": 1728,
+      "second_cut": 275,
+      "tested": 181296,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 17,
+      "score": 289,
+      "mass": 5184,
+      "second_cut": 285,
+      "tested": 28080,
+      "survivors": 13,
+      "first_physical_partner_examples": [
+        [
+          132,
+          16646,
+          515,
+          1104,
+          18520,
+          4160,
+          8248
+        ],
+        [
+          134,
+          261,
+          16903,
+          1104,
+          18520,
+          4160,
+          8248
+        ]
+      ]
+    },
+    {
+      "first_index": 18,
+      "score": 289,
+      "mass": 5184,
+      "second_cut": 285,
+      "tested": 28080,
+      "survivors": 13,
+      "first_physical_partner_examples": [
+        [
+          32,
+          132,
+          16646,
+          515,
+          1104,
+          18520,
+          8216
+        ],
+        [
+          32,
+          134,
+          261,
+          16903,
+          1104,
+          18520,
+          8216
+        ]
+      ]
+    },
+    {
+      "first_index": 19,
+      "score": 425,
+      "mass": 576,
+      "second_cut": 259,
+      "tested": 450000,
+      "survivors": 133,
+      "first_physical_partner_examples": [
+        [
+          132,
+          16646,
+          515,
+          1040,
+          2056,
+          4160,
+          8224
+        ],
+        [
+          134,
+          261,
+          16903,
+          1040,
+          2056,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 20,
+      "score": 340,
+      "mass": 1728,
+      "second_cut": 275,
+      "tested": 181296,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 21,
+      "score": 306,
+      "mass": 5184,
+      "second_cut": 281,
+      "tested": 98928,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 22,
+      "score": 325,
+      "mass": 6912,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 36,
+      "first_physical_partner_examples": [
+        [
+          132,
+          276,
+          515,
+          1040,
+          2058,
+          4160,
+          24672
+        ],
+        [
+          132,
+          276,
+          531,
+          1040,
+          2062,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 23,
+      "score": 325,
+      "mass": 6912,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 36,
+      "first_physical_partner_examples": [
+        [
+          132,
+          276,
+          515,
+          1040,
+          2058,
+          4160,
+          8224
+        ],
+        [
+          132,
+          276,
+          531,
+          1040,
+          2062,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 24,
+      "score": 340,
+      "mass": 1728,
+      "second_cut": 275,
+      "tested": 181296,
+      "survivors": 60,
+      "first_physical_partner_examples": [
+        [
+          130,
+          16667,
+          16924,
+          17414,
+          18454,
+          4160,
+          24672
+        ],
+        [
+          136,
+          16664,
+          16924,
+          17423,
+          18454,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 25,
+      "score": 340,
+      "mass": 1728,
+      "second_cut": 275,
+      "tested": 181296,
+      "survivors": 48,
+      "first_physical_partner_examples": [
+        [
+          130,
+          16667,
+          16924,
+          17414,
+          18454,
+          4160,
+          8224
+        ],
+        [
+          136,
+          16664,
+          16924,
+          17423,
+          18454,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 26,
+      "score": 365,
+      "mass": 3456,
+      "second_cut": 270,
+      "tested": 218448,
+      "survivors": 45,
+      "first_physical_partner_examples": [
+        [
+          154,
+          261,
+          16902,
+          1041,
+          2057,
+          4160,
+          24672
+        ],
+        [
+          158,
+          261,
+          16903,
+          1041,
+          2057,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 27,
+      "score": 365,
+      "mass": 3456,
+      "second_cut": 270,
+      "tested": 218448,
+      "survivors": 51,
+      "first_physical_partner_examples": [
+        [
+          154,
+          261,
+          16902,
+          1041,
+          2057,
+          4160,
+          8224
+        ],
+        [
+          158,
+          261,
+          16903,
+          1041,
+          2057,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 28,
+      "score": 292,
+      "mass": 5184,
+      "second_cut": 284,
+      "tested": 59184,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 29,
+      "score": 370,
+      "mass": 1728,
+      "second_cut": 269,
+      "tested": 266832,
+      "survivors": 83,
+      "first_physical_partner_examples": [
+        [
+          138,
+          261,
+          514,
+          1041,
+          2056,
+          4160,
+          24672
+        ],
+        [
+          140,
+          260,
+          515,
+          1041,
+          2056,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 30,
+      "score": 370,
+      "mass": 1728,
+      "second_cut": 269,
+      "tested": 266832,
+      "survivors": 83,
+      "first_physical_partner_examples": [
+        [
+          138,
+          261,
+          514,
+          1041,
+          2056,
+          4160,
+          8224
+        ],
+        [
+          140,
+          260,
+          515,
+          1041,
+          2056,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 31,
+      "score": 296,
+      "mass": 2592,
+      "second_cut": 283,
+      "tested": 64368,
+      "survivors": 4,
+      "first_physical_partner_examples": [
+        [
+          160,
+          16658,
+          16916,
+          1040,
+          18462,
+          20513,
+          24640
+        ],
+        [
+          224,
+          16658,
+          16916,
+          1040,
+          18462,
+          20577,
+          8225
+        ]
+      ]
+    },
+    {
+      "first_index": 32,
+      "score": 340,
+      "mass": 1728,
+      "second_cut": 275,
+      "tested": 181296,
+      "survivors": 48,
+      "first_physical_partner_examples": [
+        [
+          130,
+          261,
+          538,
+          17436,
+          2060,
+          4160,
+          24672
+        ],
+        [
+          134,
+          261,
+          539,
+          17436,
+          2060,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 33,
+      "score": 340,
+      "mass": 1728,
+      "second_cut": 275,
+      "tested": 181296,
+      "survivors": 60,
+      "first_physical_partner_examples": [
+        [
+          130,
+          261,
+          538,
+          17436,
+          2060,
+          4160,
+          8224
+        ],
+        [
+          134,
+          261,
+          539,
+          17436,
+          2060,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 34,
+      "score": 305,
+      "mass": 3456,
+      "second_cut": 281,
+      "tested": 78192,
+      "survivors": 7,
+      "first_physical_partner_examples": [
+        [
+          16545,
+          260,
+          530,
+          1040,
+          2060,
+          20577,
+          24672
+        ],
+        [
+          16609,
+          260,
+          530,
+          1040,
+          2060,
+          20513,
+          24577
+        ]
+      ]
+    },
+    {
+      "first_index": 35,
+      "score": 305,
+      "mass": 3456,
+      "second_cut": 281,
+      "tested": 78192,
+      "survivors": 10,
+      "first_physical_partner_examples": [
+        [
+          65,
+          24737,
+          260,
+          530,
+          1040,
+          2060,
+          4097
+        ],
+        [
+          97,
+          24737,
+          260,
+          530,
+          1040,
+          2060,
+          28673
+        ]
+      ]
+    },
+    {
+      "first_index": 36,
+      "score": 290,
+      "mass": 3456,
+      "second_cut": 284,
+      "tested": 48816,
+      "survivors": 8,
+      "first_physical_partner_examples": [
+        [
+          16523,
+          261,
+          16926,
+          17413,
+          18452,
+          4160,
+          24672
+        ],
+        [
+          16523,
+          16657,
+          16916,
+          1041,
+          18462,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 37,
+      "score": 290,
+      "mass": 3456,
+      "second_cut": 284,
+      "tested": 48816,
+      "survivors": 8,
+      "first_physical_partner_examples": [
+        [
+          16523,
+          261,
+          16926,
+          17413,
+          18452,
+          4160,
+          8224
+        ],
+        [
+          16523,
+          16657,
+          16916,
+          1041,
+          18462,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 38,
+      "score": 290,
+      "mass": 1728,
+      "second_cut": 284,
+      "tested": 48816,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 39,
+      "score": 290,
+      "mass": 1728,
+      "second_cut": 284,
+      "tested": 48816,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 40,
+      "score": 325,
+      "mass": 576,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 25,
+      "first_physical_partner_examples": [
+        [
+          16514,
+          16647,
+          16902,
+          1040,
+          18456,
+          4160,
+          24672
+        ],
+        [
+          16517,
+          260,
+          515,
+          1040,
+          18456,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 41,
+      "score": 325,
+      "mass": 1152,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 25,
+      "first_physical_partner_examples": [
+        [
+          16514,
+          16647,
+          16902,
+          1040,
+          18456,
+          4160,
+          8224
+        ],
+        [
+          16517,
+          260,
+          515,
+          1040,
+          18456,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 42,
+      "score": 325,
+      "mass": 576,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 25,
+      "first_physical_partner_examples": [
+        [
+          16514,
+          16647,
+          16902,
+          1040,
+          2056,
+          4160,
+          8224
+        ],
+        [
+          16517,
+          260,
+          515,
+          1040,
+          2056,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 43,
+      "score": 400,
+      "mass": 576,
+      "second_cut": 264,
+      "tested": 296784,
+      "survivors": 106,
+      "first_physical_partner_examples": [
+        [
+          138,
+          261,
+          514,
+          1041,
+          18456,
+          4160,
+          24672
+        ],
+        [
+          138,
+          16643,
+          16900,
+          1041,
+          18456,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 44,
+      "score": 400,
+      "mass": 1152,
+      "second_cut": 264,
+      "tested": 296784,
+      "survivors": 124,
+      "first_physical_partner_examples": [
+        [
+          138,
+          261,
+          514,
+          1041,
+          18456,
+          4160,
+          8224
+        ],
+        [
+          138,
+          16643,
+          16900,
+          1041,
+          18456,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 45,
+      "score": 320,
+      "mass": 1728,
+      "second_cut": 278,
+      "tested": 116208,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 46,
+      "score": 400,
+      "mass": 576,
+      "second_cut": 264,
+      "tested": 296784,
+      "survivors": 106,
+      "first_physical_partner_examples": [
+        [
+          142,
+          261,
+          515,
+          1041,
+          2056,
+          4160,
+          8224
+        ],
+        [
+          150,
+          261,
+          515,
+          1040,
+          2057,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 47,
+      "score": 320,
+      "mass": 1728,
+      "second_cut": 278,
+      "tested": 116208,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 48,
+      "score": 288,
+      "mass": 5184,
+      "second_cut": 285,
+      "tested": 7344,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 49,
+      "score": 325,
+      "mass": 576,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 25,
+      "first_physical_partner_examples": [
+        [
+          16514,
+          16641,
+          16900,
+          1040,
+          18456,
+          4160,
+          24672
+        ],
+        [
+          16514,
+          16647,
+          16902,
+          1040,
+          18456,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 50,
+      "score": 325,
+      "mass": 1152,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 25,
+      "first_physical_partner_examples": [
+        [
+          16514,
+          16641,
+          16900,
+          1040,
+          18456,
+          4160,
+          8224
+        ],
+        [
+          16514,
+          16647,
+          16902,
+          1040,
+          18456,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 51,
+      "score": 325,
+      "mass": 576,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 25,
+      "first_physical_partner_examples": [
+        [
+          16514,
+          16641,
+          16900,
+          1040,
+          2056,
+          4160,
+          8224
+        ],
+        [
+          16514,
+          16647,
+          16902,
+          1040,
+          2056,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 52,
+      "score": 325,
+      "mass": 3456,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 21,
+      "first_physical_partner_examples": [
+        [
+          130,
+          261,
+          16926,
+          17420,
+          18452,
+          4160,
+          24672
+        ],
+        [
+          134,
+          261,
+          16927,
+          17420,
+          18452,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 53,
+      "score": 325,
+      "mass": 3456,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 21,
+      "first_physical_partner_examples": [
+        [
+          130,
+          261,
+          16926,
+          17420,
+          18452,
+          4160,
+          8224
+        ],
+        [
+          134,
+          261,
+          16927,
+          17420,
+          18452,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 54,
+      "score": 370,
+      "mass": 1728,
+      "second_cut": 269,
+      "tested": 266832,
+      "survivors": 83,
+      "first_physical_partner_examples": [
+        [
+          130,
+          261,
+          16926,
+          17420,
+          18452,
+          4160,
+          24672
+        ],
+        [
+          130,
+          16667,
+          16924,
+          17422,
+          18454,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 55,
+      "score": 370,
+      "mass": 1728,
+      "second_cut": 269,
+      "tested": 266832,
+      "survivors": 83,
+      "first_physical_partner_examples": [
+        [
+          130,
+          261,
+          16926,
+          17420,
+          18452,
+          4160,
+          8224
+        ],
+        [
+          130,
+          16667,
+          16924,
+          17422,
+          18454,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 56,
+      "score": 296,
+      "mass": 2592,
+      "second_cut": 283,
+      "tested": 64368,
+      "survivors": 4,
+      "first_physical_partner_examples": [
+        [
+          2,
+          160,
+          16924,
+          17420,
+          18452,
+          20513,
+          24640
+        ],
+        [
+          2,
+          224,
+          16924,
+          17420,
+          18452,
+          20577,
+          8225
+        ]
+      ]
+    },
+    {
+      "first_index": 57,
+      "score": 365,
+      "mass": 3456,
+      "second_cut": 270,
+      "tested": 218448,
+      "survivors": 51,
+      "first_physical_partner_examples": [
+        [
+          158,
+          16647,
+          515,
+          1041,
+          2057,
+          4160,
+          24672
+        ],
+        [
+          198,
+          16711,
+          579,
+          17416,
+          18448,
+          4160,
+          8231
+        ]
+      ]
+    },
+    {
+      "first_index": 58,
+      "score": 365,
+      "mass": 3456,
+      "second_cut": 270,
+      "tested": 218448,
+      "survivors": 45,
+      "first_physical_partner_examples": [
+        [
+          158,
+          16647,
+          515,
+          1041,
+          2057,
+          4160,
+          8224
+        ],
+        [
+          166,
+          16647,
+          515,
+          17416,
+          18448,
+          4161,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 59,
+      "score": 292,
+      "mass": 5184,
+      "second_cut": 284,
+      "tested": 59184,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 60,
+      "score": 425,
+      "mass": 576,
+      "second_cut": 259,
+      "tested": 450000,
+      "survivors": 133,
+      "first_physical_partner_examples": [
+        [
+          136,
+          260,
+          514,
+          1041,
+          18456,
+          4160,
+          24672
+        ],
+        [
+          136,
+          260,
+          16902,
+          1041,
+          18456,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 61,
+      "score": 425,
+      "mass": 1152,
+      "second_cut": 259,
+      "tested": 450000,
+      "survivors": 115,
+      "first_physical_partner_examples": [
+        [
+          136,
+          260,
+          514,
+          1041,
+          18456,
+          4160,
+          8224
+        ],
+        [
+          136,
+          260,
+          16902,
+          1041,
+          18456,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 62,
+      "score": 340,
+      "mass": 1728,
+      "second_cut": 275,
+      "tested": 181296,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 63,
+      "score": 289,
+      "mass": 5184,
+      "second_cut": 285,
+      "tested": 28080,
+      "survivors": 13,
+      "first_physical_partner_examples": [
+        [
+          152,
+          260,
+          578,
+          1041,
+          18457,
+          4160,
+          8228
+        ],
+        [
+          152,
+          260,
+          16966,
+          1041,
+          18457,
+          4160,
+          24676
+        ]
+      ]
+    },
+    {
+      "first_index": 64,
+      "score": 289,
+      "mass": 5184,
+      "second_cut": 285,
+      "tested": 28080,
+      "survivors": 13,
+      "first_physical_partner_examples": [
+        [
+          32,
+          152,
+          260,
+          16966,
+          1041,
+          18457,
+          24644
+        ],
+        [
+          32,
+          16515,
+          16641,
+          16900,
+          1104,
+          18520,
+          8216
+        ]
+      ]
+    },
+    {
+      "first_index": 65,
+      "score": 425,
+      "mass": 576,
+      "second_cut": 259,
+      "tested": 450000,
+      "survivors": 133,
+      "first_physical_partner_examples": [
+        [
+          140,
+          260,
+          515,
+          1041,
+          2056,
+          4160,
+          8224
+        ],
+        [
+          148,
+          260,
+          515,
+          1040,
+          2057,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 66,
+      "score": 340,
+      "mass": 1728,
+      "second_cut": 275,
+      "tested": 181296,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 67,
+      "score": 306,
+      "mass": 5184,
+      "second_cut": 281,
+      "tested": 98928,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 68,
+      "score": 290,
+      "mass": 1728,
+      "second_cut": 284,
+      "tested": 48816,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 69,
+      "score": 290,
+      "mass": 1728,
+      "second_cut": 284,
+      "tested": 48816,
+      "survivors": 0,
+      "first_physical_partner_examples": []
+    },
+    {
+      "first_index": 70,
+      "score": 325,
+      "mass": 3456,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 21,
+      "first_physical_partner_examples": [
+        [
+          196,
+          16646,
+          579,
+          1040,
+          2056,
+          4160,
+          8229
+        ],
+        [
+          16537,
+          16646,
+          538,
+          1045,
+          2061,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 71,
+      "score": 325,
+      "mass": 3456,
+      "second_cut": 278,
+      "tested": 167472,
+      "survivors": 21,
+      "first_physical_partner_examples": [
+        [
+          16537,
+          16646,
+          538,
+          1045,
+          2061,
+          4160,
+          8224
+        ],
+        [
+          16541,
+          16666,
+          16921,
+          17423,
+          18455,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 72,
+      "score": 290,
+      "mass": 3456,
+      "second_cut": 284,
+      "tested": 48816,
+      "survivors": 8,
+      "first_physical_partner_examples": [
+        [
+          140,
+          284,
+          523,
+          1047,
+          2058,
+          4160,
+          24672
+        ],
+        [
+          154,
+          285,
+          522,
+          1047,
+          2059,
+          4160,
+          24672
+        ]
+      ]
+    },
+    {
+      "first_index": 73,
+      "score": 290,
+      "mass": 3456,
+      "second_cut": 284,
+      "tested": 48816,
+      "survivors": 8,
+      "first_physical_partner_examples": [
+        [
+          140,
+          284,
+          523,
+          1047,
+          2058,
+          4160,
+          8224
+        ],
+        [
+          154,
+          285,
+          522,
+          1047,
+          2059,
+          4160,
+          8224
+        ]
+      ]
+    },
+    {
+      "first_index": 74,
+      "score": 305,
+      "mass": 3456,
+      "second_cut": 281,
+      "tested": 78192,
+      "survivors": 10,
+      "first_physical_partner_examples": [
+        [
+          8,
+          16,
+          16517,
+          260,
+          547,
+          4164,
+          24672
+        ],
+        [
+          8,
+          16,
+          16517,
+          260,
+          611,
+          4164,
+          24676
+        ]
+      ]
+    },
+    {
+      "first_index": 75,
+      "score": 305,
+      "mass": 3456,
+      "second_cut": 281,
+      "tested": 78192,
+      "survivors": 7,
+      "first_physical_partner_examples": [
+        [
+          12,
+          16,
+          16517,
+          260,
+          17927,
+          4160,
+          8224
+        ],
+        [
+          8,
+          20,
+          16517,
+          260,
+          18951,
+          4160,
+          8224
+        ]
+      ]
+    }
+  ]
+}

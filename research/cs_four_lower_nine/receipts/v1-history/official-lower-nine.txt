@@ -1,0 +1,2 @@
+PASS  CS-m4-lower-9.json  chi(|CS>^4) >= 9
+      tier=attested  certificate script asserted: CERTIFIED chi(CS^4) >= 9; re-ran 6 of 273 stored batches from scratch chosen from seed 20261202 and only checked the SHA-256 of the other 267 against research/cs_four_lower_nine/batches.json; the full enumeration (4.23913 CPU-h on Local Apple Silicon arm64, macOS, CPU-only; Apple Clang 21) was not re-run

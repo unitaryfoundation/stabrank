@@ -1,0 +1,13 @@
+{
+  "pure_three_qubit_dictionary": 1080,
+  "physical_single_four_to_three": 510,
+  "independent_prime": 257,
+  "primary_prime": 65537,
+  "planted_one_to_three": 256,
+  "all_controls": 576,
+  "primary_high_0_alternative_high_0": 308,
+  "primary_high_0_alternative_high_1": 0,
+  "primary_high_1_alternative_high_0": 0,
+  "primary_high_1_alternative_high_1": 268,
+  "runtime_seconds": 2.763
+}

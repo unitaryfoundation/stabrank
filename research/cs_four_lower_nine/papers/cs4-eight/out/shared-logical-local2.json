@@ -1,0 +1,34 @@
+[
+  {
+    "class": "d0t1s1",
+    "shared_physical": 65792,
+    "measured_physical": 256,
+    "basis_x": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "basis_z": [
+      512,
+      1024,
+      2048,
+      4096,
+      8192,
+      16384,
+      32768
+    ],
+    "projectors_with_the_required_measurement": {
+      "review-projection-physical-m4.npz": 6,
+      "review-projection-direct-219754-16-orbit.npz": 10368,
+      "review-projection-direct-670391-2-orbit.npz": 20736
+    },
+    "forbidden_signed_logical": 10014,
+    "unsigned_with_both_signs_forbidden": 3027,
+    "file": "shared-logical-local2-d0t1s1.bin",
+    "sha256": "2a9d624eb7438fc77fc25e1d6be9fd72657c0dfcfcc403ebf2cf2669baa77901"
+  }
+]

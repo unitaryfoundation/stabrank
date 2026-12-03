@@ -1,0 +1,3100 @@
+{
+  "physical_p": 20485,
+  "known_rank_six_double_classes": 161,
+  "signed_single_forbidden": 14526,
+  "native_sha256": "3c33a3307c43f9f4e4fa610b629ac545a8d6be9a59e999c2c106c915f3940919",
+  "complete_physical_two_class_check": 32766,
+  "physical_rank_five_double_labels": 32763,
+  "primary_rays_verified": 904,
+  "conflicting_pairs": 408156,
+  "surviving_pairs": 0,
+  "shared_certified_signed_count_histogram": {
+    "12": 37760,
+    "14": 301952,
+    "28": 10560,
+    "30": 44544,
+    "60": 2720,
+    "62": 10620
+  },
+  "all_sources": {
+    "112": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "review-projection-five-cascade-o119.json",
+      "witness": {
+        "source": "review-projection-five-cascade-o119.json",
+        "source_measured_logical": 73,
+        "logical_symmetry_word": [
+          3,
+          1,
+          3
+        ],
+        "actual_measured_logical": 4185,
+        "physical_three_basis": [
+          16384,
+          5249,
+          82233
+        ],
+        "physical_two_basis": [
+          16384,
+          82233
+        ]
+      }
+    },
+    "115": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 1045,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 1045,
+        "physical_three_basis": [
+          12288,
+          20480,
+          94325
+        ],
+        "physical_two_basis": [
+          12288,
+          94325
+        ]
+      }
+    },
+    "119": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "review-projection-five-cascade-o119.json",
+      "witness": {
+        "source": "review-projection-five-cascade-o119.json",
+        "source_measured_logical": 64,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 64,
+        "physical_three_basis": [
+          16384,
+          5249,
+          21905
+        ],
+        "physical_two_basis": [
+          16384,
+          5249
+        ]
+      }
+    },
+    "128": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 21,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 21,
+        "physical_three_basis": [
+          12288,
+          20480,
+          90229
+        ],
+        "physical_two_basis": [
+          12288,
+          90229
+        ]
+      }
+    },
+    "148": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o113-cascade-018175392856-intrinsic.json",
+      "witness": {
+        "source": "six-o113-cascade-018175392856-intrinsic.json",
+        "source_measured_logical": 68,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 68,
+        "physical_three_basis": [
+          16384,
+          4224,
+          20868
+        ],
+        "physical_two_basis": [
+          4224,
+          4484
+        ]
+      }
+    },
+    "150": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+      "witness": {
+        "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+        "source_measured_logical": 72,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 72,
+        "physical_three_basis": [
+          16384,
+          32788,
+          49436
+        ],
+        "physical_two_basis": [
+          49172,
+          49436
+        ]
+      }
+    },
+    "151": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o113-cascade-018175392856-intrinsic.json",
+      "witness": {
+        "source": "six-o113-cascade-018175392856-intrinsic.json",
+        "source_measured_logical": 84,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 84,
+        "physical_three_basis": [
+          16384,
+          4224,
+          20900
+        ],
+        "physical_two_basis": [
+          4224,
+          4516
+        ]
+      }
+    },
+    "153": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+      "witness": {
+        "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+        "source_measured_logical": 136,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 136,
+        "physical_three_basis": [
+          16384,
+          32789,
+          49693
+        ],
+        "physical_two_basis": [
+          49173,
+          49693
+        ]
+      }
+    },
+    "158": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o113-cascade-018175392856-intrinsic.json",
+      "witness": {
+        "source": "six-o113-cascade-018175392856-intrinsic.json",
+        "source_measured_logical": 2053,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2053,
+        "physical_three_basis": [
+          16384,
+          4224,
+          53397
+        ],
+        "physical_two_basis": [
+          4224,
+          53397
+        ]
+      }
+    },
+    "160": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "review-projection-five-cascade-o119.json",
+      "witness": {
+        "source": "review-projection-five-cascade-o119.json",
+        "source_measured_logical": 64,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 64,
+        "physical_three_basis": [
+          16384,
+          5249,
+          21905
+        ],
+        "physical_two_basis": [
+          5249,
+          5521
+        ]
+      }
+    },
+    "170": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o113-cascade-018175392856-intrinsic.json",
+      "witness": {
+        "source": "six-o113-cascade-018175392856-intrinsic.json",
+        "source_measured_logical": 84,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 84,
+        "physical_three_basis": [
+          16384,
+          4224,
+          20900
+        ],
+        "physical_two_basis": [
+          4224,
+          20900
+        ]
+      }
+    },
+    "184": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o113-cascade-018175392856-intrinsic.json",
+      "witness": {
+        "source": "six-o113-cascade-018175392856-intrinsic.json",
+        "source_measured_logical": 1092,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 1092,
+        "physical_three_basis": [
+          16384,
+          4224,
+          29060
+        ],
+        "physical_two_basis": [
+          4224,
+          12676
+        ]
+      }
+    },
+    "186": {
+      "method": "explicit Clifford child",
+      "source": "six-rank-via-five-clifford-audit.json"
+    },
+    "190": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o113-cascade-018175392856-intrinsic.json",
+      "witness": {
+        "source": "six-o113-cascade-018175392856-intrinsic.json",
+        "source_measured_logical": 3077,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 3077,
+        "physical_three_basis": [
+          16384,
+          4224,
+          61589
+        ],
+        "physical_two_basis": [
+          4224,
+          61589
+        ]
+      }
+    },
+    "196": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o113-cascade-018175392856-intrinsic.json",
+      "witness": {
+        "source": "six-o113-cascade-018175392856-intrinsic.json",
+        "source_measured_logical": 1029,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 1029,
+        "physical_three_basis": [
+          16384,
+          4224,
+          28805
+        ],
+        "physical_two_basis": [
+          4224,
+          28805
+        ]
+      }
+    },
+    "216": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+      "witness": {
+        "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+        "source_measured_logical": 104,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 104,
+        "physical_three_basis": [
+          16384,
+          32788,
+          49468
+        ],
+        "physical_two_basis": [
+          49172,
+          49468
+        ]
+      }
+    },
+    "217": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+      "witness": {
+        "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+        "source_measured_logical": 168,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 168,
+        "physical_three_basis": [
+          16384,
+          32789,
+          49725
+        ],
+        "physical_two_basis": [
+          49173,
+          49725
+        ]
+      }
+    },
+    "218": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+      "witness": {
+        "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+        "source_measured_logical": 257,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 257,
+        "physical_three_basis": [
+          16384,
+          32788,
+          50325
+        ],
+        "physical_two_basis": [
+          49172,
+          50325
+        ]
+      }
+    },
+    "220": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+      "witness": {
+        "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+        "source_measured_logical": 289,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 289,
+        "physical_three_basis": [
+          16384,
+          32788,
+          50357
+        ],
+        "physical_two_basis": [
+          49172,
+          50357
+        ]
+      }
+    },
+    "221": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+      "witness": {
+        "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+        "source_measured_logical": 352,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 352,
+        "physical_three_basis": [
+          16384,
+          32788,
+          50612
+        ],
+        "physical_two_basis": [
+          49172,
+          50612
+        ]
+      }
+    },
+    "227": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+      "witness": {
+        "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+        "source_measured_logical": 545,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 545,
+        "physical_three_basis": [
+          16384,
+          32788,
+          51253
+        ],
+        "physical_two_basis": [
+          49172,
+          51253
+        ]
+      }
+    },
+    "234": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "review-projection-five-cascade-o119.json",
+      "witness": {
+        "source": "review-projection-five-cascade-o119.json",
+        "source_measured_logical": 73,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 73,
+        "physical_three_basis": [
+          16384,
+          5249,
+          87448
+        ],
+        "physical_two_basis": [
+          5249,
+          71064
+        ]
+      }
+    },
+    "250": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+      "witness": {
+        "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+        "source_measured_logical": 104,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 104,
+        "physical_three_basis": [
+          16384,
+          32788,
+          49468
+        ],
+        "physical_two_basis": [
+          32788,
+          49468
+        ]
+      }
+    },
+    "251": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 517,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 517,
+        "physical_three_basis": [
+          16384,
+          5248,
+          89237
+        ],
+        "physical_two_basis": [
+          5248,
+          72853
+        ]
+      }
+    },
+    "253": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+      "witness": {
+        "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+        "source_measured_logical": 289,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 289,
+        "physical_three_basis": [
+          16384,
+          32788,
+          50357
+        ],
+        "physical_two_basis": [
+          32788,
+          50357
+        ]
+      }
+    },
+    "258": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 529,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 529,
+        "physical_three_basis": [
+          16384,
+          5248,
+          23713
+        ],
+        "physical_two_basis": [
+          5248,
+          7329
+        ]
+      }
+    },
+    "260": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+      "witness": {
+        "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+        "source_measured_logical": 545,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 545,
+        "physical_three_basis": [
+          16384,
+          32788,
+          51253
+        ],
+        "physical_two_basis": [
+          32788,
+          51253
+        ]
+      }
+    },
+    "280": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+      "witness": {
+        "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+        "source_measured_logical": 104,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 104,
+        "physical_three_basis": [
+          16384,
+          32789,
+          49597
+        ],
+        "physical_two_basis": [
+          49173,
+          49597
+        ]
+      }
+    },
+    "284": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+      "witness": {
+        "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+        "source_measured_logical": 416,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 416,
+        "physical_three_basis": [
+          16384,
+          32789,
+          50869
+        ],
+        "physical_two_basis": [
+          49173,
+          50869
+        ]
+      }
+    },
+    "290": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+      "witness": {
+        "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+        "source_measured_logical": 104,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 104,
+        "physical_three_basis": [
+          16384,
+          32789,
+          49597
+        ],
+        "physical_two_basis": [
+          32789,
+          49597
+        ]
+      }
+    },
+    "293": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+      "witness": {
+        "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+        "source_measured_logical": 168,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 168,
+        "physical_three_basis": [
+          16384,
+          32789,
+          49725
+        ],
+        "physical_two_basis": [
+          32789,
+          49725
+        ]
+      }
+    },
+    "308": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 21,
+        "logical_symmetry_word": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "actual_measured_logical": 4117,
+        "physical_three_basis": [
+          12288,
+          20480,
+          65653
+        ],
+        "physical_two_basis": [
+          20480,
+          65653
+        ]
+      }
+    },
+    "310": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o106-cascade-24056e2a7fa8-intrinsic.json",
+      "witness": {
+        "source": "six-o106-cascade-24056e2a7fa8-intrinsic.json",
+        "source_measured_logical": 64,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 64,
+        "physical_three_basis": [
+          16384,
+          21,
+          16917
+        ],
+        "physical_two_basis": [
+          21,
+          16917
+        ]
+      }
+    },
+    "320": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 339,
+        "logical_symmetry_word": [
+          1,
+          2
+        ],
+        "actual_measured_logical": 4432,
+        "physical_three_basis": [
+          12288,
+          20480,
+          66928
+        ],
+        "physical_two_basis": [
+          20480,
+          66928
+        ]
+      }
+    },
+    "322": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o110-cascade-d4ce02ec0e80-intrinsic.json",
+      "witness": {
+        "source": "six-o110-cascade-d4ce02ec0e80-intrinsic.json",
+        "source_measured_logical": 368,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 368,
+        "physical_three_basis": [
+          16384,
+          4096,
+          21920
+        ],
+        "physical_two_basis": [
+          20480,
+          21920
+        ]
+      }
+    },
+    "334": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 1108,
+        "logical_symmetry_word": [
+          3,
+          4,
+          5,
+          3
+        ],
+        "actual_measured_logical": 5204,
+        "physical_three_basis": [
+          12288,
+          20480,
+          82292
+        ],
+        "physical_two_basis": [
+          20480,
+          82292
+        ]
+      }
+    },
+    "336": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 1124,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 1124,
+        "physical_three_basis": [
+          12288,
+          20480,
+          29060
+        ],
+        "physical_two_basis": [
+          20480,
+          16772
+        ]
+      }
+    },
+    "338": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o110-cascade-d4ce02ec0e80-intrinsic.json",
+      "witness": {
+        "source": "six-o110-cascade-d4ce02ec0e80-intrinsic.json",
+        "source_measured_logical": 116,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 116,
+        "physical_three_basis": [
+          16384,
+          4096,
+          20900
+        ],
+        "physical_two_basis": [
+          20480,
+          4516
+        ]
+      }
+    },
+    "344": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 2053,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2053,
+        "physical_three_basis": [
+          12288,
+          20480,
+          57349
+        ],
+        "physical_two_basis": [
+          24576,
+          57349
+        ]
+      }
+    },
+    "346": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o110-cascade-d4ce02ec0e80-intrinsic.json",
+      "witness": {
+        "source": "six-o110-cascade-d4ce02ec0e80-intrinsic.json",
+        "source_measured_logical": 1061,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 1061,
+        "physical_three_basis": [
+          16384,
+          4096,
+          28805
+        ],
+        "physical_two_basis": [
+          20480,
+          28805
+        ]
+      }
+    },
+    "348": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 21,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 21,
+        "physical_three_basis": [
+          12288,
+          20480,
+          90229
+        ],
+        "physical_two_basis": [
+          20480,
+          90229
+        ]
+      }
+    },
+    "352": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 100,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 100,
+        "physical_three_basis": [
+          12288,
+          20480,
+          24964
+        ],
+        "physical_two_basis": [
+          20480,
+          24964
+        ]
+      }
+    },
+    "354": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 84,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 84,
+        "physical_three_basis": [
+          12288,
+          20480,
+          90484
+        ],
+        "physical_two_basis": [
+          20480,
+          90484
+        ]
+      }
+    },
+    "360": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 2053,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2053,
+        "physical_three_basis": [
+          12288,
+          20480,
+          57349
+        ],
+        "physical_two_basis": [
+          20480,
+          57349
+        ]
+      }
+    },
+    "363": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 2069,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2069,
+        "physical_three_basis": [
+          12288,
+          20480,
+          122997
+        ],
+        "physical_two_basis": [
+          20480,
+          122997
+        ]
+      }
+    },
+    "366": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 2085,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2085,
+        "physical_three_basis": [
+          12288,
+          20480,
+          57477
+        ],
+        "physical_two_basis": [
+          20480,
+          57477
+        ]
+      }
+    },
+    "369": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 2101,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2101,
+        "physical_three_basis": [
+          12288,
+          20480,
+          123125
+        ],
+        "physical_two_basis": [
+          20480,
+          123125
+        ]
+      }
+    },
+    "385": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+      "witness": {
+        "source": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic.json",
+        "source_measured_logical": 336,
+        "logical_symmetry_word": [
+          1,
+          2
+        ],
+        "actual_measured_logical": 4435,
+        "physical_three_basis": [
+          12288,
+          20480,
+          66931
+        ],
+        "physical_two_basis": [
+          20480,
+          66931
+        ]
+      }
+    },
+    "387": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o110-cascade-d4ce02ec0e80-intrinsic.json",
+      "witness": {
+        "source": "six-o110-cascade-d4ce02ec0e80-intrinsic.json",
+        "source_measured_logical": 371,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 371,
+        "physical_three_basis": [
+          16384,
+          4096,
+          21923
+        ],
+        "physical_two_basis": [
+          20480,
+          21923
+        ]
+      }
+    },
+    "418": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "review-projection-five-cascade-o119.json",
+      "witness": {
+        "source": "review-projection-five-cascade-o119.json",
+        "source_measured_logical": 64,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 64,
+        "physical_three_basis": [
+          16384,
+          5249,
+          21905
+        ],
+        "physical_two_basis": [
+          5249,
+          21905
+        ]
+      }
+    },
+    "423": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 68,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 68,
+        "physical_three_basis": [
+          16384,
+          5248,
+          87444
+        ],
+        "physical_two_basis": [
+          5248,
+          87444
+        ]
+      }
+    },
+    "425": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 88,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 88,
+        "physical_three_basis": [
+          16384,
+          5248,
+          21928
+        ],
+        "physical_two_basis": [
+          5248,
+          21928
+        ]
+      }
+    },
+    "431": {
+      "method": "five-qubit incidence",
+      "source": "two-check-direct-incidence.json"
+    },
+    "434": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 2305,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2305,
+        "physical_three_basis": [
+          16384,
+          5248,
+          53393
+        ],
+        "physical_two_basis": [
+          5248,
+          53393
+        ]
+      }
+    },
+    "436": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 2313,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2313,
+        "physical_three_basis": [
+          16384,
+          5248,
+          53401
+        ],
+        "physical_two_basis": [
+          5248,
+          53401
+        ]
+      }
+    },
+    "440": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 261,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 261,
+        "physical_three_basis": [
+          16384,
+          5248,
+          20629
+        ],
+        "physical_two_basis": [
+          5248,
+          20629
+        ]
+      }
+    },
+    "441": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 344,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 344,
+        "physical_three_basis": [
+          16384,
+          5248,
+          20904
+        ],
+        "physical_two_basis": [
+          5248,
+          4520
+        ]
+      }
+    },
+    "443": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 281,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 281,
+        "physical_three_basis": [
+          16384,
+          5248,
+          20649
+        ],
+        "physical_two_basis": [
+          5248,
+          20649
+        ]
+      }
+    },
+    "452": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+      "witness": {
+        "source": "six-o124-cascade-040cad0a2f6b-intrinsic.json",
+        "source_measured_logical": 72,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 72,
+        "physical_three_basis": [
+          16384,
+          32788,
+          49436
+        ],
+        "physical_two_basis": [
+          32788,
+          49436
+        ]
+      }
+    },
+    "453": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+      "witness": {
+        "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+        "source_measured_logical": 136,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 136,
+        "physical_three_basis": [
+          16384,
+          32789,
+          49693
+        ],
+        "physical_two_basis": [
+          32789,
+          49693
+        ]
+      }
+    },
+    "454": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+      "witness": {
+        "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+        "source_measured_logical": 72,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 72,
+        "physical_three_basis": [
+          16384,
+          32789,
+          49565
+        ],
+        "physical_two_basis": [
+          32789,
+          49565
+        ]
+      }
+    },
+    "457": {
+      "method": "five-qubit incidence",
+      "source": "two-check-direct-incidence.json"
+    },
+    "459": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 2561,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2561,
+        "physical_three_basis": [
+          16384,
+          5248,
+          56465
+        ],
+        "physical_two_basis": [
+          5248,
+          56465
+        ]
+      }
+    },
+    "462": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 2581,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2581,
+        "physical_three_basis": [
+          16384,
+          5248,
+          56485
+        ],
+        "physical_two_basis": [
+          5248,
+          56485
+        ]
+      }
+    },
+    "468": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 529,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 529,
+        "physical_three_basis": [
+          16384,
+          5248,
+          23713
+        ],
+        "physical_two_basis": [
+          5248,
+          23713
+        ]
+      }
+    },
+    "469": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 517,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 517,
+        "physical_three_basis": [
+          16384,
+          5248,
+          89237
+        ],
+        "physical_two_basis": [
+          5248,
+          89237
+        ]
+      }
+    },
+    "476": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 1537,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 1537,
+        "physical_three_basis": [
+          16384,
+          5248,
+          31873
+        ],
+        "physical_two_basis": [
+          5248,
+          15489
+        ]
+      }
+    },
+    "479": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 1541,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 1541,
+        "physical_three_basis": [
+          16384,
+          5248,
+          97429
+        ],
+        "physical_two_basis": [
+          5248,
+          81045
+        ]
+      }
+    },
+    "482": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 1545,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 1545,
+        "physical_three_basis": [
+          16384,
+          5248,
+          31881
+        ],
+        "physical_two_basis": [
+          5248,
+          15497
+        ]
+      }
+    },
+    "485": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 1549,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 1549,
+        "physical_three_basis": [
+          16384,
+          5248,
+          97437
+        ],
+        "physical_two_basis": [
+          5248,
+          81053
+        ]
+      }
+    },
+    "508": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "review-projection-five-cascade-o119.json",
+      "witness": {
+        "source": "review-projection-five-cascade-o119.json",
+        "source_measured_logical": 65,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 65,
+        "physical_three_basis": [
+          16384,
+          5249,
+          87440
+        ],
+        "physical_two_basis": [
+          5249,
+          87440
+        ]
+      }
+    },
+    "509": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 71,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 71,
+        "physical_three_basis": [
+          16384,
+          5248,
+          87447
+        ],
+        "physical_two_basis": [
+          5248,
+          87447
+        ]
+      }
+    },
+    "511": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 91,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 91,
+        "physical_three_basis": [
+          16384,
+          5248,
+          21931
+        ],
+        "physical_two_basis": [
+          5248,
+          21931
+        ]
+      }
+    },
+    "538": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o119-cascade-f7d4bc7739d4-intrinsic.json",
+      "witness": {
+        "source": "six-o119-cascade-f7d4bc7739d4-intrinsic.json",
+        "source_measured_logical": 72,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 72,
+        "physical_three_basis": [
+          16384,
+          5249,
+          21913
+        ],
+        "physical_two_basis": [
+          5249,
+          21913
+        ]
+      }
+    },
+    "539": {
+      "method": "existing certified six-qubit rank",
+      "source": [
+        "quick-six-o539-proof.json"
+      ]
+    },
+    "544": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o119-cascade-f7d4bc7739d4-intrinsic.json",
+      "witness": {
+        "source": "six-o119-cascade-f7d4bc7739d4-intrinsic.json",
+        "source_measured_logical": 72,
+        "logical_symmetry_word": [
+          0,
+          3,
+          1,
+          3,
+          4
+        ],
+        "actual_measured_logical": 4169,
+        "physical_three_basis": [
+          16384,
+          5249,
+          82201
+        ],
+        "physical_two_basis": [
+          21633,
+          82201
+        ]
+      }
+    },
+    "549": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+      "witness": {
+        "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+        "source_measured_logical": 141,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 141,
+        "physical_three_basis": [
+          20480,
+          1280,
+          86621
+        ],
+        "physical_two_basis": [
+          21760,
+          86621
+        ]
+      }
+    },
+    "574": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "review-projection-five-cascade-o119.json",
+      "witness": {
+        "source": "review-projection-five-cascade-o119.json",
+        "source_measured_logical": 73,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 73,
+        "physical_three_basis": [
+          16384,
+          5249,
+          87448
+        ],
+        "physical_two_basis": [
+          5249,
+          87448
+        ]
+      }
+    },
+    "575": {
+      "method": "existing certified six-qubit rank",
+      "source": [
+        "quick-six-o575-proof.json"
+      ]
+    },
+    "576": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "review-projection-five-cascade-o119.json",
+      "witness": {
+        "source": "review-projection-five-cascade-o119.json",
+        "source_measured_logical": 73,
+        "logical_symmetry_word": [
+          3,
+          1,
+          3
+        ],
+        "actual_measured_logical": 4185,
+        "physical_three_basis": [
+          16384,
+          5249,
+          82233
+        ],
+        "physical_two_basis": [
+          21633,
+          82233
+        ]
+      }
+    },
+    "578": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+      "witness": {
+        "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+        "source_measured_logical": 140,
+        "logical_symmetry_word": [
+          0,
+          1
+        ],
+        "actual_measured_logical": 330,
+        "physical_three_basis": [
+          20480,
+          1280,
+          89170
+        ],
+        "physical_two_basis": [
+          21760,
+          89170
+        ]
+      }
+    },
+    "598": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 261,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 261,
+        "physical_three_basis": [
+          16384,
+          5120,
+          20501
+        ],
+        "physical_two_basis": [
+          21504,
+          20501
+        ]
+      }
+    },
+    "599": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 293,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 293,
+        "physical_three_basis": [
+          16384,
+          5120,
+          20629
+        ],
+        "physical_two_basis": [
+          21504,
+          20629
+        ]
+      }
+    },
+    "600": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o113-cascade-018175392856-intrinsic.json",
+      "witness": {
+        "source": "six-o113-cascade-018175392856-intrinsic.json",
+        "source_measured_logical": 368,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 368,
+        "physical_three_basis": [
+          16384,
+          4224,
+          21792
+        ],
+        "physical_two_basis": [
+          4224,
+          5408
+        ]
+      }
+    },
+    "601": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o109-cascade-9a988b9e2229-intrinsic.json",
+      "witness": {
+        "source": "six-o109-cascade-9a988b9e2229-intrinsic.json",
+        "source_measured_logical": 128,
+        "logical_symmetry_word": [
+          4,
+          3,
+          2,
+          3,
+          1
+        ],
+        "actual_measured_logical": 169,
+        "physical_three_basis": [
+          16384,
+          149,
+          83207
+        ],
+        "physical_two_basis": [
+          16533,
+          83207
+        ]
+      }
+    },
+    "602": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 281,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 281,
+        "physical_three_basis": [
+          16384,
+          5248,
+          20649
+        ],
+        "physical_two_basis": [
+          21632,
+          20649
+        ]
+      }
+    },
+    "603": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 281,
+        "logical_symmetry_word": [
+          3
+        ],
+        "actual_measured_logical": 313,
+        "physical_three_basis": [
+          16384,
+          5248,
+          20521
+        ],
+        "physical_two_basis": [
+          21632,
+          20521
+        ]
+      }
+    },
+    "604": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 356,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 356,
+        "physical_three_basis": [
+          16384,
+          5120,
+          20884
+        ],
+        "physical_two_basis": [
+          21504,
+          20884
+        ]
+      }
+    },
+    "605": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 68,
+        "logical_symmetry_word": [
+          1,
+          1
+        ],
+        "actual_measured_logical": 4167,
+        "physical_three_basis": [
+          16384,
+          5248,
+          82199
+        ],
+        "physical_two_basis": [
+          21632,
+          82199
+        ]
+      }
+    },
+    "606": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 344,
+        "logical_symmetry_word": [
+          3
+        ],
+        "actual_measured_logical": 376,
+        "physical_three_basis": [
+          16384,
+          5248,
+          20776
+        ],
+        "physical_two_basis": [
+          21632,
+          20776
+        ]
+      }
+    },
+    "609": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 71,
+        "logical_symmetry_word": [
+          1,
+          1
+        ],
+        "actual_measured_logical": 4164,
+        "physical_three_basis": [
+          16384,
+          5120,
+          82196
+        ],
+        "physical_two_basis": [
+          21504,
+          82196
+        ]
+      }
+    },
+    "610": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 360,
+        "logical_symmetry_word": [
+          3
+        ],
+        "actual_measured_logical": 368,
+        "physical_three_basis": [
+          16384,
+          5120,
+          20896
+        ],
+        "physical_two_basis": [
+          21504,
+          20896
+        ]
+      }
+    },
+    "618": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 624,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 624,
+        "physical_three_basis": [
+          16384,
+          5120,
+          23968
+        ],
+        "physical_two_basis": [
+          21504,
+          23968
+        ]
+      }
+    },
+    "619": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 612,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 612,
+        "physical_three_basis": [
+          16384,
+          5120,
+          89492
+        ],
+        "physical_two_basis": [
+          21504,
+          89492
+        ]
+      }
+    },
+    "622": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 529,
+        "logical_symmetry_word": [
+          2,
+          3
+        ],
+        "actual_measured_logical": 1289,
+        "physical_three_basis": [
+          16384,
+          5120,
+          28681
+        ],
+        "physical_two_basis": [
+          21504,
+          28681
+        ]
+      }
+    },
+    "623": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 561,
+        "logical_symmetry_word": [
+          2,
+          3
+        ],
+        "actual_measured_logical": 1321,
+        "physical_three_basis": [
+          16384,
+          5120,
+          28809
+        ],
+        "physical_two_basis": [
+          21504,
+          28809
+        ]
+      }
+    },
+    "624": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 517,
+        "logical_symmetry_word": [
+          1,
+          3,
+          2,
+          4
+        ],
+        "actual_measured_logical": 1285,
+        "physical_three_basis": [
+          16384,
+          5120,
+          28693
+        ],
+        "physical_two_basis": [
+          21504,
+          28693
+        ]
+      }
+    },
+    "625": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 549,
+        "logical_symmetry_word": [
+          1,
+          3,
+          2,
+          4
+        ],
+        "actual_measured_logical": 1317,
+        "physical_three_basis": [
+          16384,
+          5120,
+          28821
+        ],
+        "physical_two_basis": [
+          21504,
+          28821
+        ]
+      }
+    },
+    "633": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 2577,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2577,
+        "physical_three_basis": [
+          16384,
+          5120,
+          56353
+        ],
+        "physical_two_basis": [
+          21504,
+          56353
+        ]
+      }
+    },
+    "634": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 2565,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2565,
+        "physical_three_basis": [
+          16384,
+          5120,
+          121877
+        ],
+        "physical_two_basis": [
+          21504,
+          121877
+        ]
+      }
+    },
+    "636": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 1541,
+        "logical_symmetry_word": [
+          1,
+          4
+        ],
+        "actual_measured_logical": 1573,
+        "physical_three_basis": [
+          16384,
+          5248,
+          97301
+        ],
+        "physical_two_basis": [
+          21632,
+          97301
+        ]
+      }
+    },
+    "638": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 1545,
+        "logical_symmetry_word": [
+          3,
+          4
+        ],
+        "actual_measured_logical": 1577,
+        "physical_three_basis": [
+          16384,
+          5248,
+          31753
+        ],
+        "physical_two_basis": [
+          21632,
+          31753
+        ]
+      }
+    },
+    "639": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 2561,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2561,
+        "physical_three_basis": [
+          16384,
+          5248,
+          56465
+        ],
+        "physical_two_basis": [
+          21632,
+          56465
+        ]
+      }
+    },
+    "641": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 2581,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2581,
+        "physical_three_basis": [
+          16384,
+          5248,
+          56485
+        ],
+        "physical_two_basis": [
+          21632,
+          56485
+        ]
+      }
+    },
+    "666": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 103,
+        "logical_symmetry_word": [
+          1,
+          1
+        ],
+        "actual_measured_logical": 4196,
+        "physical_three_basis": [
+          16384,
+          5120,
+          82324
+        ],
+        "physical_two_basis": [
+          21504,
+          82324
+        ]
+      }
+    },
+    "667": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 379,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 379,
+        "physical_three_basis": [
+          16384,
+          5120,
+          20907
+        ],
+        "physical_two_basis": [
+          21504,
+          20907
+        ]
+      }
+    },
+    "668": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 100,
+        "logical_symmetry_word": [
+          1,
+          1
+        ],
+        "actual_measured_logical": 4199,
+        "physical_three_basis": [
+          16384,
+          5248,
+          82327
+        ],
+        "physical_two_basis": [
+          21632,
+          82327
+        ]
+      }
+    },
+    "669": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 363,
+        "logical_symmetry_word": [
+          3
+        ],
+        "actual_measured_logical": 371,
+        "physical_three_basis": [
+          16384,
+          5120,
+          20899
+        ],
+        "physical_two_basis": [
+          21504,
+          20899
+        ]
+      }
+    },
+    "670": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+      "witness": {
+        "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+        "source_measured_logical": 152,
+        "logical_symmetry_word": [
+          0,
+          1
+        ],
+        "actual_measured_logical": 344,
+        "physical_three_basis": [
+          20480,
+          1280,
+          89200
+        ],
+        "physical_two_basis": [
+          21760,
+          89200
+        ]
+      }
+    },
+    "671": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 627,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 627,
+        "physical_three_basis": [
+          16384,
+          5120,
+          23971
+        ],
+        "physical_two_basis": [
+          21504,
+          23971
+        ]
+      }
+    },
+    "672": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+      "witness": {
+        "source": "six-o116-cascade-163fc9301f3c-intrinsic.json",
+        "source_measured_logical": 615,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 615,
+        "physical_three_basis": [
+          16384,
+          5120,
+          89495
+        ],
+        "physical_two_basis": [
+          21504,
+          89495
+        ]
+      }
+    },
+    "844": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o113-cascade-018175392856-intrinsic.json",
+      "witness": {
+        "source": "six-o113-cascade-018175392856-intrinsic.json",
+        "source_measured_logical": 3093,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 3093,
+        "physical_three_basis": [
+          16384,
+          4224,
+          61621
+        ],
+        "physical_two_basis": [
+          4224,
+          61621
+        ]
+      }
+    },
+    "850": {
+      "method": "explicit Clifford child",
+      "source": "six-rank-via-five-clifford-audit.json"
+    },
+    "924": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 331,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 331,
+        "physical_three_basis": [
+          16384,
+          5248,
+          20875
+        ],
+        "physical_two_basis": [
+          5248,
+          4491
+        ]
+      }
+    },
+    "926": {
+      "method": "existing certified six-qubit rank",
+      "source": [
+        "review-projection-six-pair-o926-audit.json"
+      ]
+    },
+    "932": {
+      "method": "explicit Clifford child",
+      "source": "six-rank-via-five-clifford-audit.json"
+    },
+    "934": {
+      "method": "explicit Clifford child",
+      "source": "six-rank-via-five-clifford-audit.json"
+    },
+    "936": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+      "witness": {
+        "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+        "source_measured_logical": 67,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 67,
+        "physical_three_basis": [
+          16384,
+          32789,
+          115094
+        ],
+        "physical_two_basis": [
+          32789,
+          115094
+        ]
+      }
+    },
+    "941": {
+      "method": "existing certified six-qubit rank",
+      "source": [
+        "review-projection-six-pair-o941-audit.json"
+      ]
+    },
+    "950": {
+      "method": "existing certified six-qubit rank",
+      "source": [
+        "quick-six-o950-proof.json",
+        "review-projection-six-pair-o950-audit.json"
+      ]
+    },
+    "986": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 68,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 68,
+        "physical_three_basis": [
+          16384,
+          70784,
+          21908
+        ],
+        "physical_two_basis": [
+          70784,
+          21908
+        ]
+      }
+    },
+    "987": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 88,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 88,
+        "physical_three_basis": [
+          16384,
+          70784,
+          87464
+        ],
+        "physical_two_basis": [
+          70784,
+          87464
+        ]
+      }
+    },
+    "989": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 261,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 261,
+        "physical_three_basis": [
+          16384,
+          70784,
+          86165
+        ],
+        "physical_two_basis": [
+          70784,
+          86165
+        ]
+      }
+    },
+    "990": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-d48c8376621c-intrinsic.json",
+        "source_measured_logical": 347,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 347,
+        "physical_three_basis": [
+          16384,
+          5248,
+          20907
+        ],
+        "physical_two_basis": [
+          5248,
+          4523
+        ]
+      }
+    },
+    "991": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 281,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 281,
+        "physical_three_basis": [
+          16384,
+          70784,
+          86185
+        ],
+        "physical_two_basis": [
+          70784,
+          86185
+        ]
+      }
+    },
+    "996": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 2569,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2569,
+        "physical_three_basis": [
+          16384,
+          5248,
+          56473
+        ],
+        "physical_two_basis": [
+          5248,
+          56473
+        ]
+      }
+    },
+    "999": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 2589,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2589,
+        "physical_three_basis": [
+          16384,
+          5248,
+          56493
+        ],
+        "physical_two_basis": [
+          5248,
+          56493
+        ]
+      }
+    },
+    "1004": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 529,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 529,
+        "physical_three_basis": [
+          16384,
+          70784,
+          89249
+        ],
+        "physical_two_basis": [
+          70784,
+          89249
+        ]
+      }
+    },
+    "1005": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 517,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 517,
+        "physical_three_basis": [
+          16384,
+          70784,
+          23701
+        ],
+        "physical_two_basis": [
+          70784,
+          23701
+        ]
+      }
+    },
+    "1024": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 71,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 71,
+        "physical_three_basis": [
+          16384,
+          70784,
+          21911
+        ],
+        "physical_two_basis": [
+          70784,
+          21911
+        ]
+      }
+    },
+    "1026": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 91,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 91,
+        "physical_three_basis": [
+          16384,
+          70784,
+          87467
+        ],
+        "physical_two_basis": [
+          70784,
+          87467
+        ]
+      }
+    },
+    "1045": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+      "witness": {
+        "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+        "source_measured_logical": 156,
+        "logical_symmetry_word": [
+          0,
+          1
+        ],
+        "actual_measured_logical": 346,
+        "physical_three_basis": [
+          20480,
+          1280,
+          89202
+        ],
+        "physical_two_basis": [
+          21760,
+          89202
+        ]
+      }
+    },
+    "1061": {
+      "method": "existing certified six-qubit rank",
+      "source": [
+        "quick-six-o1061-proof.json"
+      ]
+    },
+    "1064": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+      "witness": {
+        "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+        "source_measured_logical": 137,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 137,
+        "physical_three_basis": [
+          20480,
+          1280,
+          86613
+        ],
+        "physical_two_basis": [
+          21760,
+          86613
+        ]
+      }
+    },
+    "1066": {
+      "method": "five-qubit incidence",
+      "source": "two-check-direct-incidence.json"
+    },
+    "1083": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "review-projection-five-cascade-o119.json",
+      "witness": {
+        "source": "review-projection-five-cascade-o119.json",
+        "source_measured_logical": 97,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 97,
+        "physical_three_basis": [
+          16384,
+          5249,
+          87312
+        ],
+        "physical_two_basis": [
+          5249,
+          70928
+        ]
+      }
+    },
+    "1084": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+      "witness": {
+        "source": "six-o125-cascade-3c0c55a081f9-intrinsic.json",
+        "source_measured_logical": 402,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 402,
+        "physical_three_basis": [
+          16384,
+          32789,
+          50823
+        ],
+        "physical_two_basis": [
+          49173,
+          50823
+        ]
+      }
+    },
+    "1085": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o113-cascade-018175392856-intrinsic.json",
+      "witness": {
+        "source": "six-o113-cascade-018175392856-intrinsic.json",
+        "source_measured_logical": 371,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 371,
+        "physical_three_basis": [
+          16384,
+          4224,
+          21795
+        ],
+        "physical_two_basis": [
+          4224,
+          5411
+        ]
+      }
+    },
+    "1087": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 281,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 281,
+        "physical_three_basis": [
+          16384,
+          70784,
+          86185
+        ],
+        "physical_two_basis": [
+          87168,
+          86185
+        ]
+      }
+    },
+    "1088": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 281,
+        "logical_symmetry_word": [
+          1,
+          3
+        ],
+        "actual_measured_logical": 313,
+        "physical_three_basis": [
+          16384,
+          70784,
+          86057
+        ],
+        "physical_two_basis": [
+          87168,
+          86057
+        ]
+      }
+    },
+    "1089": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 324,
+        "logical_symmetry_word": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          2,
+          3,
+          2,
+          4
+        ],
+        "actual_measured_logical": 356,
+        "physical_three_basis": [
+          16384,
+          70784,
+          86292
+        ],
+        "physical_two_basis": [
+          87168,
+          86292
+        ]
+      }
+    },
+    "1090": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 68,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 68,
+        "physical_three_basis": [
+          16384,
+          70784,
+          21908
+        ],
+        "physical_two_basis": [
+          87168,
+          5524
+        ]
+      }
+    },
+    "1091": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 347,
+        "logical_symmetry_word": [
+          1,
+          1,
+          3
+        ],
+        "actual_measured_logical": 376,
+        "physical_three_basis": [
+          16384,
+          70784,
+          86312
+        ],
+        "physical_two_basis": [
+          87168,
+          86312
+        ]
+      }
+    },
+    "1100": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+      "witness": {
+        "source": "six-o319-cascade-e4e77499db8d-intrinsic.json",
+        "source_measured_logical": 136,
+        "logical_symmetry_word": [
+          0,
+          1
+        ],
+        "actual_measured_logical": 328,
+        "physical_three_basis": [
+          20480,
+          1280,
+          89168
+        ],
+        "physical_two_basis": [
+          21760,
+          89168
+        ]
+      }
+    },
+    "1101": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 624,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 624,
+        "physical_three_basis": [
+          16384,
+          70784,
+          89376
+        ],
+        "physical_two_basis": [
+          87168,
+          89376
+        ]
+      }
+    },
+    "1102": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 612,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 612,
+        "physical_three_basis": [
+          16384,
+          70784,
+          23828
+        ],
+        "physical_two_basis": [
+          87168,
+          23828
+        ]
+      }
+    },
+    "1105": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 627,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 627,
+        "physical_three_basis": [
+          16384,
+          5248,
+          23843
+        ],
+        "physical_two_basis": [
+          5248,
+          7459
+        ]
+      }
+    },
+    "1106": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 529,
+        "logical_symmetry_word": [
+          1,
+          2,
+          3
+        ],
+        "actual_measured_logical": 1321,
+        "physical_three_basis": [
+          16384,
+          70784,
+          94217
+        ],
+        "physical_two_basis": [
+          87168,
+          94217
+        ]
+      }
+    },
+    "1107": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+      "witness": {
+        "source": "six-o118-cascade-bd9a52173335-intrinsic.json",
+        "source_measured_logical": 612,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 612,
+        "physical_three_basis": [
+          16384,
+          5248,
+          89364
+        ],
+        "physical_two_basis": [
+          5248,
+          72980
+        ]
+      }
+    },
+    "1108": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 517,
+        "logical_symmetry_word": [
+          3,
+          2,
+          4
+        ],
+        "actual_measured_logical": 1317,
+        "physical_three_basis": [
+          16384,
+          70784,
+          94229
+        ],
+        "physical_two_basis": [
+          87168,
+          94229
+        ]
+      }
+    },
+    "1113": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 1537,
+        "logical_symmetry_word": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "actual_measured_logical": 1569,
+        "physical_three_basis": [
+          16384,
+          70784,
+          97281
+        ],
+        "physical_two_basis": [
+          87168,
+          97281
+        ]
+      }
+    },
+    "1114": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 2569,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2569,
+        "physical_three_basis": [
+          16384,
+          70784,
+          122009
+        ],
+        "physical_two_basis": [
+          87168,
+          122009
+        ]
+      }
+    },
+    "1116": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 1541,
+        "logical_symmetry_word": [
+          4
+        ],
+        "actual_measured_logical": 1573,
+        "physical_three_basis": [
+          16384,
+          70784,
+          31765
+        ],
+        "physical_two_basis": [
+          87168,
+          31765
+        ]
+      }
+    },
+    "1118": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 1545,
+        "logical_symmetry_word": [
+          1,
+          3,
+          4
+        ],
+        "actual_measured_logical": 1577,
+        "physical_three_basis": [
+          16384,
+          70784,
+          97289
+        ],
+        "physical_two_basis": [
+          87168,
+          97289
+        ]
+      }
+    },
+    "1119": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 2561,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 2561,
+        "physical_three_basis": [
+          16384,
+          70784,
+          122001
+        ],
+        "physical_two_basis": [
+          87168,
+          122001
+        ]
+      }
+    },
+    "1121": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 1549,
+        "logical_symmetry_word": [
+          1,
+          4
+        ],
+        "actual_measured_logical": 1581,
+        "physical_three_basis": [
+          16384,
+          70784,
+          31773
+        ],
+        "physical_two_basis": [
+          87168,
+          31773
+        ]
+      }
+    },
+    "1139": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 71,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 71,
+        "physical_three_basis": [
+          16384,
+          70784,
+          21911
+        ],
+        "physical_two_basis": [
+          87168,
+          5527
+        ]
+      }
+    },
+    "1140": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 344,
+        "logical_symmetry_word": [
+          1,
+          1,
+          3
+        ],
+        "actual_measured_logical": 379,
+        "physical_three_basis": [
+          16384,
+          70784,
+          86315
+        ],
+        "physical_two_basis": [
+          87168,
+          86315
+        ]
+      }
+    },
+    "1141": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 103,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 103,
+        "physical_three_basis": [
+          16384,
+          70784,
+          21783
+        ],
+        "physical_two_basis": [
+          87168,
+          5399
+        ]
+      }
+    },
+    "1144": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 627,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 627,
+        "physical_three_basis": [
+          16384,
+          70784,
+          89379
+        ],
+        "physical_two_basis": [
+          87168,
+          89379
+        ]
+      }
+    },
+    "1145": {
+      "method": "five-qubit child, signed physical lift checked",
+      "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+      "witness": {
+        "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+        "source_measured_logical": 615,
+        "logical_symmetry_word": [],
+        "actual_measured_logical": 615,
+        "physical_three_basis": [
+          16384,
+          70784,
+          23831
+        ],
+        "physical_two_basis": [
+          87168,
+          23831
+        ]
+      }
+    }
+  },
+  "source_modes": {
+    "five-qubit child, signed physical lift checked": 148,
+    "explicit Clifford child": 4,
+    "five-qubit incidence": 3,
+    "existing certified six-qubit rank": 6
+  },
+  "schmidt_cover": [
+    {
+      "entanglement": 0,
+      "raw": [
+        0,
+        1080,
+        36720,
+        8,
+        8,
+        8
+      ],
+      "seconds": 0.036
+    },
+    {
+      "entanglement": 1,
+      "raw": [
+        1,
+        1260,
+        91800,
+        5732,
+        5732,
+        1792,
+        896,
+        896
+      ],
+      "seconds": 0.084
+    },
+    {
+      "entanglement": 2,
+      "raw": [
+        2,
+        126,
+        21420,
+        12598,
+        12598,
+        73974,
+        59152,
+        19088,
+        0,
+        0
+      ],
+      "seconds": 0.055
+    },
+    {
+      "entanglement": 3,
+      "raw": [
+        3,
+        1,
+        510,
+        126,
+        126,
+        1022,
+        41016,
+        92928,
+        52736,
+        0,
+        0,
+        0
+      ],
+      "seconds": 0.091
+    }
+  ],
+  "seconds": 7.445
+}

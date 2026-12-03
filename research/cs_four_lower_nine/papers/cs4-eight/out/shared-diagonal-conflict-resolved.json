@@ -1,0 +1,491 @@
+{
+  "records": [
+    {
+      "schedule_id": -2,
+      "orbit": {
+        "key": [
+          18,
+          15,
+          16,
+          3
+        ],
+        "generators": [
+          5248,
+          10569
+        ],
+        "negative_bits": [
+          1,
+          1
+        ],
+        "signed_physical_two_check_codes": 387072,
+        "known_product_six_kills_two": true
+      },
+      "known_upper_control": true,
+      "input_good_rank_three_codes": 295849,
+      "certified_rank_five": false,
+      "exact_at_most_four": {
+        "signed_generators_twice_unsigned_plus_sign": [
+          [
+            16,
+            65,
+            128,
+            256,
+            1024
+          ],
+          [
+            56,
+            81,
+            136,
+            791,
+            1308
+          ],
+          [
+            41,
+            88,
+            136,
+            539,
+            1311
+          ],
+          [
+            2,
+            5,
+            9,
+            17,
+            32
+          ]
+        ],
+        "unnormalized_canonical_column_coefficients": [
+          "1 + I",
+          "-1 + I",
+          "-1 - I",
+          "4"
+        ]
+      },
+      "result": "MODULAR_CANDIDATE [16,65,128,256,1024,] [56,81,136,791,1308,] [41,88,136,539,1311,] [2,5,9,17,32,]",
+      "surviving_possible_rays": 972,
+      "all_rays_scanned": 2423520,
+      "by_cardinality": 2376423,
+      "by_subspace": 46125,
+      "seconds": 1.016,
+      "binary_input_sha256": "902c90a3e8d96bb1cde3d9d61cb04361cdcbf3d3ac234a0c2f30cb2ea38e404f"
+    },
+    {
+      "schedule_id": -1,
+      "orbit": {
+        "key": [
+          18,
+          14,
+          15,
+          3
+        ],
+        "generators": [
+          5248,
+          10529
+        ],
+        "negative_bits": [
+          1,
+          1
+        ],
+        "signed_physical_two_check_codes": 387072,
+        "known_product_six_kills_two": true
+      },
+      "known_upper_control": true,
+      "input_good_rank_three_codes": 295849,
+      "certified_rank_five": false,
+      "exact_at_most_four": {
+        "signed_generators_twice_unsigned_plus_sign": [
+          [
+            33,
+            68,
+            147,
+            256,
+            517
+          ],
+          [
+            56,
+            77,
+            138,
+            782,
+            1294
+          ],
+          [
+            24,
+            77,
+            162,
+            778,
+            1061
+          ],
+          [
+            3,
+            5,
+            8,
+            16,
+            32
+          ]
+        ],
+        "unnormalized_canonical_column_coefficients": [
+          "1 - I",
+          "-1 + I",
+          "-1 - I",
+          "4"
+        ]
+      },
+      "result": "MODULAR_CANDIDATE [33,68,147,256,517,] [56,77,138,782,1294,] [24,77,162,778,1061,] [3,5,8,16,32,]",
+      "surviving_possible_rays": 973,
+      "all_rays_scanned": 2423520,
+      "by_cardinality": 2376423,
+      "by_subspace": 46124,
+      "seconds": 1.495,
+      "binary_input_sha256": "e57cae541c7add109986fe808bd0a3f4acb31f49e25c858a39283aca4a1da653"
+    },
+    {
+      "schedule_id": 64,
+      "orbit": {
+        "key": [
+          7,
+          6,
+          14,
+          1
+        ],
+        "generators": [
+          4105,
+          9344
+        ],
+        "negative_bits": [
+          0,
+          1
+        ],
+        "signed_physical_two_check_codes": 258048,
+        "known_product_six_kills_two": false
+      },
+      "known_upper_control": false,
+      "input_good_rank_three_codes": 315856,
+      "certified_rank_five": false,
+      "exact_at_most_four": {
+        "signed_generators_twice_unsigned_plus_sign": [
+          [
+            97,
+            136,
+            260,
+            513,
+            1026
+          ],
+          [
+            16,
+            33,
+            65,
+            128,
+            256
+          ],
+          [
+            3,
+            5,
+            9,
+            560,
+            1041
+          ],
+          [
+            2,
+            5,
+            9,
+            16,
+            32
+          ]
+        ],
+        "unnormalized_canonical_column_coefficients": [
+          "1 - I",
+          "2",
+          "-2 + 2*I",
+          "4"
+        ]
+      },
+      "result": "MODULAR_CANDIDATE [97,136,260,513,1026,] [16,33,65,128,256,] [3,5,9,560,1041,] [2,5,9,16,32,]",
+      "surviving_possible_rays": 37,
+      "all_rays_scanned": 2423520,
+      "by_cardinality": 2422812,
+      "by_subspace": 671,
+      "seconds": 1.144,
+      "binary_input_sha256": "34394a0f4ccdedbf277959479165245f6a946a9ff06cb7972bb2cf4500368fcc"
+    },
+    {
+      "schedule_id": 66,
+      "orbit": {
+        "key": [
+          7,
+          6,
+          16,
+          1
+        ],
+        "generators": [
+          4105,
+          9408
+        ],
+        "negative_bits": [
+          0,
+          1
+        ],
+        "signed_physical_two_check_codes": 258048,
+        "known_product_six_kills_two": false
+      },
+      "known_upper_control": false,
+      "input_good_rank_three_codes": 315856,
+      "certified_rank_five": false,
+      "exact_at_most_four": {
+        "signed_generators_twice_unsigned_plus_sign": [
+          [
+            96,
+            128,
+            256,
+            512,
+            1059
+          ],
+          [
+            17,
+            33,
+            64,
+            136,
+            260
+          ],
+          [
+            2,
+            5,
+            9,
+            561,
+            1072
+          ],
+          [
+            3,
+            5,
+            9,
+            17,
+            32
+          ]
+        ],
+        "unnormalized_canonical_column_coefficients": [
+          "1 + I",
+          "2*I",
+          "2 - 2*I",
+          "-4"
+        ]
+      },
+      "result": "MODULAR_CANDIDATE [96,128,256,512,1059,] [17,33,64,136,260,] [2,5,9,561,1072,] [3,5,9,17,32,]",
+      "surviving_possible_rays": 37,
+      "all_rays_scanned": 2423520,
+      "by_cardinality": 2422812,
+      "by_subspace": 671,
+      "seconds": 1.134,
+      "binary_input_sha256": "8b6cfa87f69b4f6db76d1493e0106ea50a9ca0971e617436547aee3a3635e994"
+    },
+    {
+      "schedule_id": 74,
+      "orbit": {
+        "key": [
+          7,
+          14,
+          17,
+          1
+        ],
+        "generators": [
+          5121,
+          10464
+        ],
+        "negative_bits": [
+          0,
+          1
+        ],
+        "signed_physical_two_check_codes": 258048,
+        "known_product_six_kills_two": false
+      },
+      "known_upper_control": false,
+      "input_good_rank_three_codes": 330892,
+      "certified_rank_five": false,
+      "exact_at_most_four": {
+        "signed_generators_twice_unsigned_plus_sign": [
+          [
+            66,
+            128,
+            256,
+            512,
+            1024
+          ],
+          [
+            33,
+            83,
+            136,
+            260,
+            514
+          ],
+          [
+            32,
+            67,
+            128,
+            256,
+            529
+          ],
+          [
+            2,
+            5,
+            9,
+            16,
+            32
+          ]
+        ],
+        "unnormalized_canonical_column_coefficients": [
+          "1 + I",
+          "1 + I",
+          "1 + I",
+          "-4*I"
+        ]
+      },
+      "result": "MODULAR_CANDIDATE [66,128,256,512,1024,] [33,83,136,260,514,] [32,67,128,256,529,] [2,5,9,16,32,]",
+      "surviving_possible_rays": 5,
+      "all_rays_scanned": 2423520,
+      "by_cardinality": 2423449,
+      "by_subspace": 66,
+      "seconds": 1.017,
+      "binary_input_sha256": "1f09caa5ba93318171f4a76225b1fae2e20f209f5aa5946d2df0f35b1eeddaa1"
+    },
+    {
+      "schedule_id": 75,
+      "orbit": {
+        "key": [
+          7,
+          15,
+          16,
+          0
+        ],
+        "generators": [
+          5121,
+          10440
+        ],
+        "negative_bits": [
+          0,
+          0
+        ],
+        "signed_physical_two_check_codes": 258048,
+        "known_product_six_kills_two": false
+      },
+      "known_upper_control": false,
+      "input_good_rank_three_codes": 330892,
+      "certified_rank_five": false,
+      "exact_at_most_four": {
+        "signed_generators_twice_unsigned_plus_sign": [
+          [
+            114,
+            128,
+            256,
+            514,
+            1058
+          ],
+          [
+            33,
+            66,
+            136,
+            260,
+            513
+          ],
+          [
+            32,
+            83,
+            128,
+            256,
+            530
+          ],
+          [
+            2,
+            5,
+            9,
+            16,
+            32
+          ]
+        ],
+        "unnormalized_canonical_column_coefficients": [
+          "1 - I",
+          "-1 - I",
+          "1 - I",
+          "4*I"
+        ]
+      },
+      "result": "MODULAR_CANDIDATE [114,128,256,514,1058,] [33,66,136,260,513,] [32,83,128,256,530,] [2,5,9,16,32,]",
+      "surviving_possible_rays": 5,
+      "all_rays_scanned": 2423520,
+      "by_cardinality": 2423449,
+      "by_subspace": 66,
+      "seconds": 0.969,
+      "binary_input_sha256": "aff04b2f561b3bd482240233ecd2a31099bf757c5fbf6aa95e61f3fddd56e15c"
+    },
+    {
+      "schedule_id": 96,
+      "orbit": {
+        "key": [
+          17,
+          15,
+          17,
+          0
+        ],
+        "generators": [
+          5248,
+          10600
+        ],
+        "negative_bits": [
+          0,
+          0
+        ],
+        "signed_physical_two_check_codes": 193536,
+        "known_product_six_kills_two": false
+      },
+      "known_upper_control": false,
+      "input_good_rank_three_codes": 313941,
+      "certified_rank_five": false,
+      "exact_at_most_four": {
+        "signed_generators_twice_unsigned_plus_sign": [
+          [
+            64,
+            136,
+            284,
+            536,
+            1024
+          ],
+          [
+            64,
+            128,
+            256,
+            561,
+            1040
+          ],
+          [
+            9,
+            96,
+            132,
+            544,
+            1043
+          ],
+          [
+            2,
+            4,
+            9,
+            16,
+            32
+          ]
+        ],
+        "unnormalized_canonical_column_coefficients": [
+          "1",
+          "1",
+          "1 + I",
+          "-4*I"
+        ]
+      },
+      "result": "MODULAR_CANDIDATE [64,136,284,536,1024,] [64,128,256,561,1040,] [9,96,132,544,1043,] [2,4,9,16,32,]",
+      "surviving_possible_rays": 138,
+      "all_rays_scanned": 2423520,
+      "by_cardinality": 2419736,
+      "by_subspace": 3646,
+      "seconds": 1.036,
+      "binary_input_sha256": "e9f1af603b67590ec1c9a13c42cf2e27467eb62d0312a69527263dd8d76ffb22"
+    }
+  ],
+  "sources_sha256": {
+    "diagonal-four-cliques-degree": "60d2f57e8a5eebb7368e38018ea9384fdb73408f6df62c44dc8cf8e654272918",
+    "shared_diagonal_conflict_resolve.py": "07124db35373c9c27b976b97551d7a1a9ccd296ec1390826476764dfb7e3b94a"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "d3t0s0": {
+    "complete_anchor_orbits": 321,
+    "raw_dictionary_rays": 293752,
+    "short_support_orbits": 252,
+    "explicit_companions": 8407,
+    "native_decision_nodes": 68509,
+    "six_column_spans": 24240,
+    "hits": 0,
+    "terminal_sha256": "6e86eba6d12d2807fa4314b6c70bf200bef98b24e5bc4271cfd7f826665d7783"
+  },
+  "d4t0s0": {
+    "complete_anchor_orbits": 2741,
+    "raw_dictionary_rays": 30224584,
+    "short_support_orbits": 1448,
+    "explicit_companions": 119688,
+    "native_decision_nodes": 64868,
+    "six_column_spans": 0,
+    "hits": 0,
+    "terminal_sha256": "2e6df3c179c06e97ed3966b547e280593ffbe684b3d78d5109c87ec8899afb54"
+  }
+}

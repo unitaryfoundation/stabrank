@@ -1,0 +1,312 @@
+{
+  "product_sectors": 256,
+  "distinct_admissible_pairs": 2400,
+  "symmetry_orbits": 33,
+  "by_intrinsic_nullity": {
+    "4": 96,
+    "3": 288,
+    "7": 1344,
+    "6": 192,
+    "5": 480
+  },
+  "records": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "orbit_mass": 16,
+      "nullity": 4,
+      "two_term_schmidt_ranks": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "orbit_mass": 16,
+      "nullity": 4,
+      "two_term_schmidt_ranks": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "pair": [
+        0,
+        48
+      ],
+      "orbit_mass": 16,
+      "nullity": 3,
+      "two_term_schmidt_ranks": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "pair": [
+        0,
+        49
+      ],
+      "orbit_mass": 16,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        0,
+        50
+      ],
+      "orbit_mass": 16,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        0,
+        51
+      ],
+      "orbit_mass": 96,
+      "nullity": 3,
+      "two_term_schmidt_ranks": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "pair": [
+        0,
+        52
+      ],
+      "orbit_mass": 96,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        0,
+        53
+      ],
+      "orbit_mass": 96,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        0,
+        54
+      ],
+      "orbit_mass": 144,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        0,
+        55
+      ],
+      "orbit_mass": 144,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        0,
+        56
+      ],
+      "orbit_mass": 144,
+      "nullity": 3,
+      "two_term_schmidt_ranks": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "orbit_mass": 16,
+      "nullity": 4,
+      "two_term_schmidt_ranks": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "pair": [
+        1,
+        48
+      ],
+      "orbit_mass": 16,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        1,
+        49
+      ],
+      "orbit_mass": 16,
+      "nullity": 3,
+      "two_term_schmidt_ranks": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "pair": [
+        1,
+        50
+      ],
+      "orbit_mass": 16,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        1,
+        51
+      ],
+      "orbit_mass": 96,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        1,
+        52
+      ],
+      "orbit_mass": 96,
+      "nullity": 6
+    },
+    {
+      "pair": [
+        1,
+        53
+      ],
+      "orbit_mass": 96,
+      "nullity": 5
+    },
+    {
+      "pair": [
+        1,
+        54
+      ],
+      "orbit_mass": 144,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        1,
+        55
+      ],
+      "orbit_mass": 144,
+      "nullity": 5
+    },
+    {
+      "pair": [
+        1,
+        56
+      ],
+      "orbit_mass": 144,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        2,
+        48
+      ],
+      "orbit_mass": 16,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        2,
+        49
+      ],
+      "orbit_mass": 16,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        2,
+        50
+      ],
+      "orbit_mass": 16,
+      "nullity": 3,
+      "two_term_schmidt_ranks": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "pair": [
+        2,
+        51
+      ],
+      "orbit_mass": 96,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        2,
+        52
+      ],
+      "orbit_mass": 96,
+      "nullity": 5
+    },
+    {
+      "pair": [
+        2,
+        53
+      ],
+      "orbit_mass": 96,
+      "nullity": 6
+    },
+    {
+      "pair": [
+        2,
+        54
+      ],
+      "orbit_mass": 144,
+      "nullity": 5
+    },
+    {
+      "pair": [
+        2,
+        55
+      ],
+      "orbit_mass": 144,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        2,
+        56
+      ],
+      "orbit_mass": 144,
+      "nullity": 7
+    },
+    {
+      "pair": [
+        48,
+        49
+      ],
+      "orbit_mass": 16,
+      "nullity": 4,
+      "two_term_schmidt_ranks": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "pair": [
+        48,
+        50
+      ],
+      "orbit_mass": 16,
+      "nullity": 4,
+      "two_term_schmidt_ranks": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "pair": [
+        49,
+        50
+      ],
+      "orbit_mass": 16,
+      "nullity": 4,
+      "two_term_schmidt_ranks": {
+        "(1, 1)": 1
+      }
+    }
+  ],
+  "entangled_options": 0
+}

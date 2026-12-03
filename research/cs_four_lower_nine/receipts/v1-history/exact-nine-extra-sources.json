@@ -1,0 +1,418 @@
+{
+  "extra_six_qubit_sources": {
+    "539": {
+      "signed_physical_measurements": [
+        20485,
+        2720
+      ],
+      "verified_symmetries": 5,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 325,
+      "sufficient_four_sources": 157,
+      "forbidden_signed": 6870,
+      "forbidden_sha256": "13b904bee14da4ee9f4d55f0e3dc66dfad2550f1f3b256001198c85ada62b2a4",
+      "four_qubit_recomputed": 157,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 102,
+      "six_ray_support_dimensions": [
+        64,
+        7,
+        8,
+        6,
+        11,
+        6,
+        0
+      ],
+      "target_support": 33,
+      "sparse_span": "NO_SPAN 4 1",
+      "seconds": 27.716
+    },
+    "575": {
+      "signed_physical_measurements": [
+        20485,
+        68256
+      ],
+      "verified_symmetries": 5,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 259,
+      "sufficient_four_sources": 127,
+      "forbidden_signed": 6606,
+      "forbidden_sha256": "43b73140db8a827573f867d4723abe142625a436541b0d36c05f8f33e45a42ca",
+      "four_qubit_recomputed": 127,
+      "maximum_four_residue": 22,
+      "remaining_six_rays": 79,
+      "six_ray_support_dimensions": [
+        64,
+        5,
+        3,
+        4,
+        3,
+        0,
+        0
+      ],
+      "target_support": 35,
+      "sparse_span": "NO_SPAN 22 14",
+      "seconds": 21.29
+    },
+    "705": {
+      "signed_physical_measurements": [
+        21505,
+        41348
+      ],
+      "verified_symmetries": 0,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 808,
+      "sufficient_four_sources": 789,
+      "forbidden_signed": 2052,
+      "forbidden_sha256": "e2caa7a685caa4332157c1e0ab3a404cf2bf731c7419c3ec3797d4dc14f8bb86",
+      "four_qubit_recomputed": 789,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 72,
+      "six_ray_support_dimensions": [
+        64,
+        0,
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "target_support": 48,
+      "sparse_span": "NO_SPAN 25 12",
+      "seconds": 268.987
+    },
+    "944": {
+      "signed_physical_measurements": [
+        86016,
+        34128
+      ],
+      "verified_symmetries": 2,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 483,
+      "sufficient_four_sources": 384,
+      "forbidden_signed": 4556,
+      "forbidden_sha256": "7656ed29557c54209a7807dc4619600a29523376ca2989d661f1b690431f808b",
+      "four_qubit_recomputed": 384,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 103,
+      "six_ray_support_dimensions": [
+        64,
+        3,
+        3,
+        1,
+        2,
+        15,
+        15
+      ],
+      "target_support": 64,
+      "sparse_span": "NO_SPAN 819 688",
+      "seconds": 73.268
+    },
+    "977": {
+      "signed_physical_measurements": [
+        86016,
+        99616
+      ],
+      "verified_symmetries": 3,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 476,
+      "sufficient_four_sources": 301,
+      "forbidden_signed": 5600,
+      "forbidden_sha256": "f85340ef34ebfa882e37d9a4e0baa2d25a1bfa8e661c272294d900f9b73be7bf",
+      "four_qubit_recomputed": 301,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 92,
+      "six_ray_support_dimensions": [
+        64,
+        0,
+        0,
+        0,
+        5,
+        11,
+        12
+      ],
+      "target_support": 64,
+      "sparse_span": "NO_SPAN 88 59",
+      "seconds": 53.669
+    },
+    "1061": {
+      "signed_physical_measurements": [
+        86021,
+        68256
+      ],
+      "verified_symmetries": 5,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 329,
+      "sufficient_four_sources": 143,
+      "forbidden_signed": 7100,
+      "forbidden_sha256": "b45a50ed7dce960aebe7efe54bffbad7737a511f23564fdaee556b4dd125f2ab",
+      "four_qubit_recomputed": 143,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 79,
+      "six_ray_support_dimensions": [
+        64,
+        0,
+        8,
+        1,
+        4,
+        2,
+        0
+      ],
+      "target_support": 41,
+      "sparse_span": "NO_SPAN 10 6",
+      "seconds": 21.211
+    },
+    "1138": {
+      "signed_physical_measurements": [
+        87040,
+        65960
+      ],
+      "verified_symmetries": 3,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 399,
+      "sufficient_four_sources": 158,
+      "forbidden_signed": 6978,
+      "forbidden_sha256": "767ba274f99d0ec112ce4d0716b5aa8ebaa03d32e1736e4e24b38cb51d738c0b",
+      "four_qubit_recomputed": 158,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 71,
+      "six_ray_support_dimensions": [
+        64,
+        0,
+        0,
+        2,
+        2,
+        3,
+        0
+      ],
+      "target_support": 38,
+      "sparse_span": "NO_SPAN 4 1",
+      "seconds": 25.979
+    }
+  },
+  "extra_five_qubit_sources": {
+    "six-o106-cascade-24056e2a7fa8-intrinsic.json": {
+      "five_qubit_seeds": 3,
+      "checked_five_qubit_rays": 171
+    },
+    "six-o109-cascade-9a988b9e2229-intrinsic.json": {
+      "five_qubit_seeds": 1,
+      "checked_five_qubit_rays": 80
+    },
+    "six-o118-cascade-bd9a52173335-intrinsic.json": {
+      "five_qubit_seeds": 56,
+      "checked_five_qubit_rays": 3009
+    },
+    "six-o118-cascade-d48c8376621c-intrinsic.json": {
+      "five_qubit_seeds": 40,
+      "checked_five_qubit_rays": 675
+    },
+    "six-o119-cascade-f7d4bc7739d4-intrinsic.json": {
+      "five_qubit_seeds": 1,
+      "checked_five_qubit_rays": 97
+    },
+    "six-o319-cascade-e4e77499db8d-intrinsic.json": {
+      "five_qubit_seeds": 6,
+      "checked_five_qubit_rays": 254
+    }
+  },
+  "five_qubit_graphs": {
+    "o119": {
+      "73": {
+        "signed_codes": 280,
+        "distinct_three_qubit_vectors": 280,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "64": {
+        "signed_codes": 143,
+        "distinct_three_qubit_vectors": 143,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "65": {
+        "signed_codes": 534,
+        "distinct_three_qubit_vectors": 531,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "97": {
+        "signed_codes": 1196,
+        "distinct_three_qubit_vectors": 1186,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      }
+    },
+    "o319": {
+      "4240": {
+        "signed_codes": 921,
+        "distinct_three_qubit_vectors": 912,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "73": {
+        "signed_codes": 178,
+        "distinct_three_qubit_vectors": 176,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "81": {
+        "signed_codes": 529,
+        "distinct_three_qubit_vectors": 527,
+        "confirmed_by_second_prime": 1,
+        "complete_five_cliques": 0
+      },
+      "90": {
+        "signed_codes": 290,
+        "distinct_three_qubit_vectors": 288,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "132": {
+        "signed_codes": 716,
+        "distinct_three_qubit_vectors": 670,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "113": {
+        "signed_codes": 1378,
+        "distinct_three_qubit_vectors": 1364,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "114": {
+        "signed_codes": 1071,
+        "distinct_three_qubit_vectors": 1026,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "4166": {
+        "signed_codes": 1242,
+        "distinct_three_qubit_vectors": 1175,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "88": {
+        "signed_codes": 1148,
+        "distinct_three_qubit_vectors": 1122,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "78": {
+        "signed_codes": 2214,
+        "distinct_three_qubit_vectors": 2179,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      },
+      "82": {
+        "signed_codes": 2123,
+        "distinct_three_qubit_vectors": 2089,
+        "confirmed_by_second_prime": 4,
+        "complete_five_cliques": 0
+      },
+      "74": {
+        "signed_codes": 2807,
+        "distinct_three_qubit_vectors": 2744,
+        "confirmed_by_second_prime": 1,
+        "complete_five_cliques": 0
+      },
+      "86": {
+        "signed_codes": 3422,
+        "distinct_three_qubit_vectors": 3386,
+        "confirmed_by_second_prime": 2,
+        "complete_five_cliques": 0
+      },
+      "4178": {
+        "signed_codes": 5492,
+        "distinct_three_qubit_vectors": 5443,
+        "confirmed_by_second_prime": 4,
+        "complete_five_cliques": 0
+      },
+      "4176": {
+        "signed_codes": 6885,
+        "distinct_three_qubit_vectors": 6722,
+        "confirmed_by_second_prime": 4,
+        "complete_five_cliques": 0
+      },
+      "1454": {
+        "signed_codes": 4311,
+        "distinct_three_qubit_vectors": 4278,
+        "confirmed_by_second_prime": 1,
+        "complete_five_cliques": 0
+      },
+      "1417": {
+        "signed_codes": 4141,
+        "distinct_three_qubit_vectors": 4129,
+        "confirmed_by_second_prime": 1,
+        "complete_five_cliques": 0
+      },
+      "1448": {
+        "signed_codes": 4519,
+        "distinct_three_qubit_vectors": 4480,
+        "confirmed_by_second_prime": 3,
+        "complete_five_cliques": 0
+      },
+      "1450": {
+        "signed_codes": 4455,
+        "distinct_three_qubit_vectors": 4436,
+        "confirmed_by_second_prime": 5,
+        "complete_five_cliques": 0
+      },
+      "1419": {
+        "signed_codes": 4160,
+        "distinct_three_qubit_vectors": 4150,
+        "confirmed_by_second_prime": 3,
+        "complete_five_cliques": 0
+      },
+      "1423": {
+        "signed_codes": 4405,
+        "distinct_three_qubit_vectors": 4390,
+        "confirmed_by_second_prime": 2,
+        "complete_five_cliques": 0
+      },
+      "1473": {
+        "signed_codes": 4254,
+        "distinct_three_qubit_vectors": 4240,
+        "confirmed_by_second_prime": 12,
+        "complete_five_cliques": 0
+      },
+      "1410": {
+        "signed_codes": 4635,
+        "distinct_three_qubit_vectors": 4616,
+        "confirmed_by_second_prime": 7,
+        "complete_five_cliques": 0
+      },
+      "1408": {
+        "signed_codes": 5167,
+        "distinct_three_qubit_vectors": 5125,
+        "confirmed_by_second_prime": 19,
+        "complete_five_cliques": 0
+      },
+      "1447": {
+        "signed_codes": 5076,
+        "distinct_three_qubit_vectors": 5052,
+        "confirmed_by_second_prime": 5,
+        "complete_five_cliques": 0
+      },
+      "1505": {
+        "signed_codes": 4881,
+        "distinct_three_qubit_vectors": 4867,
+        "confirmed_by_second_prime": 4,
+        "complete_five_cliques": 0
+      },
+      "1415": {
+        "signed_codes": 5162,
+        "distinct_three_qubit_vectors": 5131,
+        "confirmed_by_second_prime": 0,
+        "complete_five_cliques": 0
+      }
+    }
+  },
+  "direct_two_plane_orbits": [
+    421,
+    431,
+    457,
+    657,
+    1066
+  ]
+}

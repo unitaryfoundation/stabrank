@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "orbit": "CS",
+  "m": 4,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_cs_four_lower_eight.py",
+    "expect": "CERTIFIED chi(CS^4) >= 8",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Yuchen Liu",
+    "github": [
+      "xiaoxiaoy0819"
+    ],
+    "date": "2026-12-02",
+    "reference": "Uses the exact CS-cube lower bound and executable from unitaryfoundation/stabrank PR #208.",
+    "method": "Pauli postselection, exact Schmidt-code fidelity census, and joint Pauli measurements excluding every possible seven-term prefix.",
+    "compute": {
+      "hardware": "Apple silicon, local CPU",
+      "llm": [
+        {
+          "model": "Codex (GPT-6)",
+          "role": "Developed the reductions, candidate searches and exact verification programs under the project owner's direction."
+        }
+      ]
+    }
+  },
+  "notes": "Offline standalone replay of the existing three-copy proof followed by the unrestricted seven-term exclusion. See research/cs_four_lower_eight/README.md for the implications and full-checkout instructions."
+}

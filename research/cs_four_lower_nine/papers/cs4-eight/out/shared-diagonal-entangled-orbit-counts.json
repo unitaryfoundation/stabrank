@@ -1,0 +1,12 @@
+{
+  "initial_rewrite_representatives": 28,
+  "CCZ_affine_symmetries": 1344,
+  "physically_induced_subgroup": 64,
+  "left_cosets": 21,
+  "expanded_coset_candidates": 588,
+  "physical_orbits": 30,
+  "by_subsum_orbit": {
+    "54": 15,
+    "55": 15
+  }
+}

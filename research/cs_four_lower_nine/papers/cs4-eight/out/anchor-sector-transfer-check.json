@@ -1,0 +1,17 @@
+{
+  "independent_signed_coverage": 130584,
+  "remaining_nonidentity": 486,
+  "sectors": {
+    "d3t0s0": {
+      "transferred_rank_five_rows": 1646,
+      "signed_diagonal_orbit": 216,
+      "all_signed_quotient_inputs": 131072
+    },
+    "d4t0s0": {
+      "transferred_rank_five_rows": 1261,
+      "signed_diagonal_orbit": 162,
+      "all_signed_quotient_inputs": 131072
+    }
+  },
+  "distinct_measured_four_qubit_target_vectors": 2763
+}

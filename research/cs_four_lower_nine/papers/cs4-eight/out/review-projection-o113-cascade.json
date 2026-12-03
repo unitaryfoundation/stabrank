@@ -1,0 +1,919 @@
+{
+  "physical_id": 113,
+  "primary_stage": "six-o113-cascade-018175392856-intrinsic",
+  "independent_physical_chart": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175
+  ],
+  "primary_generator_anti": [
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "all_four_qubit_representative_amplitudes_checked": 3763,
+  "physical_code_count": 5585580,
+  "all_five_signed_frames": 64,
+  "independently_certified_five": [
+    {
+      "positive": 3156,
+      "signed_logical_projections": 2000,
+      "subgroup_counts": [
+        1,
+        46,
+        115,
+        45,
+        2,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 64,
+      "signed_logical_projections": 1997,
+      "subgroup_counts": [
+        1,
+        49,
+        159,
+        74,
+        4,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 3392,
+      "signed_logical_projections": 1996,
+      "subgroup_counts": [
+        1,
+        50,
+        158,
+        46,
+        1,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 1088,
+      "signed_logical_projections": 1991,
+      "subgroup_counts": [
+        1,
+        55,
+        173,
+        100,
+        8,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 1344,
+      "signed_logical_projections": 1984,
+      "subgroup_counts": [
+        1,
+        62,
+        275,
+        185,
+        14,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 3136,
+      "signed_logical_projections": 1984,
+      "subgroup_counts": [
+        1,
+        62,
+        232,
+        158,
+        12,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 3140,
+      "signed_logical_projections": 1984,
+      "subgroup_counts": [
+        1,
+        62,
+        119,
+        17,
+        0,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 2112,
+      "signed_logical_projections": 1983,
+      "subgroup_counts": [
+        1,
+        63,
+        168,
+        62,
+        4,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 2368,
+      "signed_logical_projections": 1980,
+      "subgroup_counts": [
+        1,
+        66,
+        418,
+        460,
+        57,
+        1
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 3408,
+      "signed_logical_projections": 1980,
+      "subgroup_counts": [
+        1,
+        66,
+        294,
+        206,
+        17,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 3152,
+      "signed_logical_projections": 1973,
+      "subgroup_counts": [
+        1,
+        73,
+        271,
+        165,
+        12,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 320,
+      "signed_logical_projections": 1972,
+      "subgroup_counts": [
+        1,
+        74,
+        271,
+        93,
+        3,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 1092,
+      "signed_logical_projections": 1967,
+      "subgroup_counts": [
+        1,
+        79,
+        437,
+        444,
+        42,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 2116,
+      "signed_logical_projections": 1966,
+      "subgroup_counts": [
+        1,
+        80,
+        287,
+        150,
+        10,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 100,
+      "signed_logical_projections": 1961,
+      "subgroup_counts": [
+        1,
+        85,
+        514,
+        316,
+        19,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 116,
+      "signed_logical_projections": 1960,
+      "subgroup_counts": [
+        1,
+        86,
+        574,
+        414,
+        30,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 352,
+      "signed_logical_projections": 1955,
+      "subgroup_counts": [
+        1,
+        91,
+        597,
+        481,
+        69,
+        2
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 368,
+      "signed_logical_projections": 1955,
+      "subgroup_counts": [
+        1,
+        91,
+        599,
+        596,
+        93,
+        2
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 2371,
+      "signed_logical_projections": 1950,
+      "subgroup_counts": [
+        1,
+        96,
+        600,
+        974,
+        284,
+        8
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 339,
+      "signed_logical_projections": 1947,
+      "subgroup_counts": [
+        1,
+        99,
+        755,
+        617,
+        84,
+        2
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 3395,
+      "signed_logical_projections": 1943,
+      "subgroup_counts": [
+        1,
+        103,
+        530,
+        537,
+        89,
+        2
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 68,
+      "signed_logical_projections": 1941,
+      "subgroup_counts": [
+        1,
+        105,
+        600,
+        469,
+        48,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 84,
+      "signed_logical_projections": 1941,
+      "subgroup_counts": [
+        1,
+        105,
+        746,
+        617,
+        56,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 2115,
+      "signed_logical_projections": 1941,
+      "subgroup_counts": [
+        1,
+        105,
+        618,
+        880,
+        220,
+        8
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 1347,
+      "signed_logical_projections": 1937,
+      "subgroup_counts": [
+        1,
+        109,
+        535,
+        402,
+        46,
+        1
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 3089,
+      "signed_logical_projections": 1936,
+      "subgroup_counts": [
+        1,
+        110,
+        528,
+        460,
+        64,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 3073,
+      "signed_logical_projections": 1934,
+      "subgroup_counts": [
+        1,
+        112,
+        533,
+        461,
+        64,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 336,
+      "signed_logical_projections": 1933,
+      "subgroup_counts": [
+        1,
+        113,
+        1096,
+        1318,
+        228,
+        6
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 112,
+      "signed_logical_projections": 1928,
+      "subgroup_counts": [
+        1,
+        118,
+        766,
+        820,
+        160,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 2049,
+      "signed_logical_projections": 1920,
+      "subgroup_counts": [
+        1,
+        126,
+        792,
+        966,
+        160,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 96,
+      "signed_logical_projections": 1902,
+      "subgroup_counts": [
+        1,
+        144,
+        1035,
+        854,
+        96,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 371,
+      "signed_logical_projections": 1898,
+      "subgroup_counts": [
+        1,
+        148,
+        1559,
+        2102,
+        391,
+        9
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 80,
+      "signed_logical_projections": 1892,
+      "subgroup_counts": [
+        1,
+        154,
+        1690,
+        2200,
+        384,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 1029,
+      "signed_logical_projections": 1888,
+      "subgroup_counts": [
+        1,
+        158,
+        1160,
+        936,
+        80,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 355,
+      "signed_logical_projections": 1881,
+      "subgroup_counts": [
+        1,
+        165,
+        1596,
+        1860,
+        327,
+        6
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 3139,
+      "signed_logical_projections": 1881,
+      "subgroup_counts": [
+        1,
+        165,
+        991,
+        1159,
+        376,
+        16
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 2053,
+      "signed_logical_projections": 1872,
+      "subgroup_counts": [
+        1,
+        174,
+        1368,
+        1076,
+        88,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 3077,
+      "signed_logical_projections": 1864,
+      "subgroup_counts": [
+        1,
+        182,
+        1400,
+        1024,
+        100,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 3093,
+      "signed_logical_projections": 1864,
+      "subgroup_counts": [
+        1,
+        182,
+        1432,
+        1028,
+        92,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 1025,
+      "signed_logical_projections": 1862,
+      "subgroup_counts": [
+        1,
+        184,
+        1375,
+        1197,
+        172,
+        0
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 0 0"
+    },
+    {
+      "positive": 323,
+      "signed_logical_projections": 1804,
+      "subgroup_counts": [
+        1,
+        242,
+        2706,
+        3638,
+        898,
+        42
+      ],
+      "alternative_prime_12289": "no-five 0 0 5 192 3655"
+    },
+    {
+      "positive": 83,
+      "signed_logical_projections": 1791,
+      "subgroup_counts": [
+        1,
+        255,
+        3363,
+        4161,
+        868,
+        20
+      ],
+      "alternative_prime_12289": "no-five 0 0 4 76 883"
+    },
+    {
+      "positive": 1024,
+      "signed_logical_projections": 1752,
+      "subgroup_counts": [
+        1,
+        294,
+        3408,
+        4644,
+        1544,
+        96
+      ],
+      "alternative_prime_12289": "no-five 0 0 320 29043 1331917"
+    },
+    {
+      "positive": 2048,
+      "signed_logical_projections": 1752,
+      "subgroup_counts": [
+        1,
+        294,
+        3408,
+        4644,
+        1544,
+        96
+      ],
+      "alternative_prime_12289": "no-five 0 0 320 29043 1331973"
+    },
+    {
+      "positive": 3072,
+      "signed_logical_projections": 1752,
+      "subgroup_counts": [
+        1,
+        294,
+        3408,
+        4644,
+        1544,
+        96
+      ],
+      "alternative_prime_12289": "no-five 0 0 320 29043 1332059"
+    },
+    {
+      "positive": 3088,
+      "signed_logical_projections": 1752,
+      "subgroup_counts": [
+        1,
+        294,
+        3408,
+        4644,
+        1544,
+        96
+      ],
+      "alternative_prime_12289": "no-five 0 0 320 29043 1332164"
+    },
+    {
+      "positive": 48,
+      "signed_logical_projections": 1728,
+      "subgroup_counts": [
+        1,
+        318,
+        3660,
+        4672,
+        1544,
+        96
+      ],
+      "alternative_prime_12289": "no-five 0 0 320 29043 1331856"
+    },
+    {
+      "positive": 1091,
+      "signed_logical_projections": 1728,
+      "subgroup_counts": [
+        1,
+        318,
+        3000,
+        2505,
+        470,
+        16
+      ],
+      "alternative_prime_12289": "no-five 0 0 0 6 104"
+    },
+    {
+      "positive": 2064,
+      "signed_logical_projections": 1728,
+      "subgroup_counts": [
+        1,
+        318,
+        3660,
+        4672,
+        1544,
+        96
+      ],
+      "alternative_prime_12289": "no-five 0 0 320 29043 1332011"
+    }
+  ],
+  "individual_rays_reconstructed": 717,
+  "allowed_six_subgroups": [
+    1,
+    203,
+    2837,
+    10608,
+    9176,
+    1520,
+    32
+  ],
+  "final_ban_sha256": "ef499fadec176c52b6f9f6aafbd727f5a412456a5f4343e9d3f4d71b4b212d79",
+  "final_pair_count": 496,
+  "distinct_available_pair_masks": 178,
+  "cover_four_qubit_checks": [
+    {
+      "positive": [
+        1,
+        2
+      ],
+      "killed_ray_mask": "0xffffff00",
+      "new_pairs": 276
+    },
+    {
+      "positive": [
+        1,
+        4098
+      ],
+      "killed_ray_mask": "0xffff00ff",
+      "new_pairs": 156
+    },
+    {
+      "positive": [
+        2,
+        4097
+      ],
+      "killed_ray_mask": "0xff00ffff",
+      "new_pairs": 64
+    }
+  ],
+  "complex_two_qubit_factor": [
+    [
+      4,
+      0
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "support_cover": {
+    "allowed_rays_by_low_four_computational_bits": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        14,
+        2
+      ],
+      [
+        15,
+        2
+      ]
+    ],
+    "nonzero_target_sectors": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "alternative_checker_controls": [
+    [
+      4,
+      1,
+      "candidate 0"
+    ],
+    [
+      4,
+      2,
+      "candidate 0 1"
+    ],
+    [
+      4,
+      3,
+      "candidate 0 1 2"
+    ],
+    [
+      4,
+      4,
+      "candidate 0 1 2 3"
+    ],
+    [
+      4,
+      5,
+      "no-four 0 0 0 0"
+    ],
+    [
+      5,
+      1,
+      "candidate 0"
+    ],
+    [
+      5,
+      2,
+      "candidate 0 1"
+    ],
+    [
+      5,
+      3,
+      "candidate 0 1 2"
+    ],
+    [
+      5,
+      4,
+      "candidate 0 1 2 3"
+    ],
+    [
+      5,
+      5,
+      "candidate 0 1 2 3 4"
+    ],
+    [
+      5,
+      6,
+      "no-five 0 0 0 0 0"
+    ]
+  ]
+}

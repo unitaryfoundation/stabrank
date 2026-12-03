@@ -1,0 +1,251 @@
+{
+  "initial_open_two_anchor_cells": [
+    38,
+    61,
+    78,
+    181,
+    182,
+    183,
+    189,
+    190,
+    191,
+    206,
+    213,
+    215,
+    635,
+    640,
+    641,
+    646,
+    651,
+    652,
+    656,
+    660,
+    1421,
+    1422,
+    1425,
+    1430,
+    1431,
+    1433,
+    1448,
+    1455,
+    1457
+  ],
+  "orientation_audit": {
+    "canonical_physical_diagonal_three_qubit_unsigned": [
+      0,
+      1,
+      6,
+      7,
+      50,
+      51,
+      52,
+      53
+    ],
+    "physical_canonical_a": 6,
+    "canonical_orbit_size": 7,
+    "local_diagonal_orbit_members": [
+      [
+        0,
+        1,
+        2,
+        3,
+        36,
+        37,
+        38,
+        39
+      ],
+      [
+        0,
+        1,
+        4,
+        5,
+        18,
+        19,
+        22,
+        23
+      ],
+      [
+        0,
+        1,
+        6,
+        7,
+        50,
+        51,
+        52,
+        53
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        9,
+        11,
+        13,
+        15
+      ],
+      [
+        0,
+        2,
+        5,
+        7,
+        41,
+        43,
+        44,
+        46
+      ],
+      [
+        0,
+        3,
+        4,
+        7,
+        25,
+        26,
+        29,
+        30
+      ],
+      [
+        0,
+        3,
+        5,
+        6,
+        57,
+        58,
+        60,
+        63
+      ]
+    ]
+  },
+  "records": {
+    "38": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "61": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "78": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "181": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "182": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "183": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "189": {
+      "status": "filtered_third_pool",
+      "fixed_orientation_mask": 127,
+      "all_signed_pair_and_triple_neighbors": 524,
+      "possible_after_physical_equations": 408
+    },
+    "190": {
+      "status": "filtered_third_pool",
+      "fixed_orientation_mask": 127,
+      "all_signed_pair_and_triple_neighbors": 1473,
+      "possible_after_physical_equations": 1368
+    },
+    "191": {
+      "status": "filtered_third_pool",
+      "fixed_orientation_mask": 127,
+      "all_signed_pair_and_triple_neighbors": 28718,
+      "possible_after_physical_equations": 25863
+    },
+    "206": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "213": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "215": {
+      "status": "filtered_third_pool",
+      "fixed_orientation_mask": 127,
+      "all_signed_pair_and_triple_neighbors": 1334,
+      "possible_after_physical_equations": 1328
+    },
+    "635": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "640": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "641": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "646": {
+      "status": "filtered_third_pool",
+      "fixed_orientation_mask": 127,
+      "all_signed_pair_and_triple_neighbors": 1473,
+      "possible_after_physical_equations": 1368
+    },
+    "651": {
+      "status": "filtered_third_pool",
+      "fixed_orientation_mask": 127,
+      "all_signed_pair_and_triple_neighbors": 1473,
+      "possible_after_physical_equations": 1368
+    },
+    "652": {
+      "status": "filtered_third_pool",
+      "fixed_orientation_mask": 127,
+      "all_signed_pair_and_triple_neighbors": 2362,
+      "possible_after_physical_equations": 2208
+    },
+    "656": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "660": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "1421": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "1422": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "1425": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "1430": {
+      "status": "filtered_third_pool",
+      "fixed_orientation_mask": 127,
+      "all_signed_pair_and_triple_neighbors": 524,
+      "possible_after_physical_equations": 408
+    },
+    "1431": {
+      "status": "filtered_third_pool",
+      "fixed_orientation_mask": 127,
+      "all_signed_pair_and_triple_neighbors": 1473,
+      "possible_after_physical_equations": 1368
+    },
+    "1433": {
+      "status": "filtered_third_pool",
+      "fixed_orientation_mask": 127,
+      "all_signed_pair_and_triple_neighbors": 28718,
+      "possible_after_physical_equations": 25863
+    },
+    "1448": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "1455": {
+      "status": "no_physical_diagonal_orientation"
+    },
+    "1457": {
+      "status": "filtered_third_pool",
+      "fixed_orientation_mask": 127,
+      "all_signed_pair_and_triple_neighbors": 1334,
+      "possible_after_physical_equations": 1328
+    }
+  },
+  "filtered_raw_sha256": "72ae0411d1fc2b2350681e02621a45cdf2042632ac82dbf2b5715ab3f6b69656",
+  "sources_sha256": {
+    "shared-diagonal-fixed-two-v2.json": "2550a7b15b9daf5f4923cd6dd4351ad71be89c681eff2999511a408fe447733f",
+    "shared-diagonal-two-anchors-v2.json": "a30847ef0bd21faf96b1f9b6d2979fc78b6bdd2958156d38ce866500ce8ce9c9",
+    "shared-diagonal-ray-cover.npz": "02aaa3e6932f5e1a4df09ac85ef33d2a7caadbb1e1cf2478cb0f67d22008b0c2",
+    "certified-v3.bin": "fefb062d83b8ceccefa324023b281e77e8a07269cb9fca969f2a3c11ccef796e",
+    "triple-v3.bin": "7bcaf15b6814227299e0b12da6f27bf943e926a540dc193fc5519707f0b25e47",
+    "diagonal-nondiagonal-two": "db2b6e8ce869363ed7b484b69ee5815701ce2e1fa0678dc259bab3193bbf2704",
+    "shared_diagonal_physical_frontier.py": "c7a54f9f9f96fd272a8733d733b8a70ac1d6460acb14406aa5134502c0690b99"
+  }
+}

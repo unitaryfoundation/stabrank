@@ -1,0 +1,44 @@
+[
+  {
+    "weight": 1,
+    "rank_at_least_four_projection_count": 162600,
+    "input_code_sha256": "d16fa1fc5c7a266d2e383bda115fc661949f8c73718c1f93c35fc4d0616346ec",
+    "nonzero_target_coordinates": 32,
+    "rays_surviving_by_affine_support_dimension": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "weight": 2,
+    "rank_at_least_four_projection_count": 96674,
+    "input_code_sha256": "46833cc6c85a83b0f65a3feda7f447808d025565f08f2a7de6d26c65fc0d9674",
+    "nonzero_target_coordinates": 28,
+    "rays_surviving_by_affine_support_dimension": [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "weight": 3,
+    "rank_at_least_four_projection_count": 69286,
+    "input_code_sha256": "da82e31818861f0fed32889ef8cd01de85ea802b4b20ba454a33fe98a6e81fd0",
+    "nonzero_target_coordinates": 26,
+    "rays_surviving_by_affine_support_dimension": [
+      32,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

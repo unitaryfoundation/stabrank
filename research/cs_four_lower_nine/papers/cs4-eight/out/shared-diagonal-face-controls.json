@@ -1,0 +1,22 @@
+{
+  "seed": 624867,
+  "independent_two_qubit_dictionary_membership_and_126_projections": 110,
+  "planted_three_qubit_two_stabilizer_inputs": 55,
+  "random_negative_cube_examples": 55,
+  "planted_global_phase_and_character_options": [
+    0,
+    4,
+    0,
+    32,
+    0,
+    65,
+    1,
+    17,
+    4,
+    0,
+    4,
+    0
+  ],
+  "complete_seven_dimensional_search_recovered_planted": true,
+  "planted_batch_endpoint_count": 1
+}

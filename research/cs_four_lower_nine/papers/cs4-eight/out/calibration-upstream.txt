@@ -1,0 +1,13 @@
+PASS  CS-m2-lower-3.json  chi(|CS>^2) >= 3
+      tier=verified  certificate script asserted: CERTIFIED chi(CS^2) >= 3, by an argument declared exact throughout (no floating-point margin)
+PASS  CS-m2-upper-3.json  chi(|CS>^2) <= 3
+      tier=verified  3 stabilizer terms reproduce |CS>^{ot 2}, checked symbolically
+      implied gamma <= 0.7925
+PASS  CS-m3-upper-6.json  chi(|CS>^3) <= 6
+      tier=verified  6 stabilizer terms reproduce |CS>^{ot 3}, checked symbolically
+      implied gamma <= 0.8617
+PASS  CS-m4-upper-9.json  chi(|CS>^4) <= 9
+      tier=verified  9 stabilizer terms reproduce |CS>^{ot 4}, checked symbolically
+      implied gamma <= 0.7925
+PASS  CS-m3-lower-6.json  chi(|CS>^3) >= 6
+      tier=verified  certificate script asserted: CERTIFIED chi(CS^3) >= 6, by an argument declared exact throughout (no floating-point margin)

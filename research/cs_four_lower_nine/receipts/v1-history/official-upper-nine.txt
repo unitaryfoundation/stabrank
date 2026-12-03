@@ -1,0 +1,4 @@
+f705ca44a5cf5f73d588df9973a4eacf26a1f69b 00b79695e126ada61f973c23dfa19f01ca278697485292d673f653e773d147fa bounds/CS-m4-upper-9.json
+PASS  CS-m4-upper-9.json  chi(|CS>^4) <= 9
+      tier=verified  9 stabilizer terms reproduce |CS>^{ot 4}, checked symbolically
+      implied gamma <= 0.7925

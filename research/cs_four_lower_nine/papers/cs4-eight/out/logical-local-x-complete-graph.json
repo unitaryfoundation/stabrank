@@ -1,0 +1,25 @@
+{
+  "physical_rays": 6336,
+  "rank_five_double_projections": 76338,
+  "survivors_by_support_dimension": [
+    0,
+    9,
+    81,
+    351,
+    1053,
+    1944,
+    2106,
+    792
+  ],
+  "largest_degree": 17,
+  "cliques_by_size_including_empty": [
+    1,
+    6336,
+    39168,
+    0,
+    0,
+    0,
+    0
+  ],
+  "six_clique_examples": []
+}

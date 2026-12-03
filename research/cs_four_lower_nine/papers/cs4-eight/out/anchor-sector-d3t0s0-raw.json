@@ -1,0 +1,17 @@
+{
+  "case": "d3t0s0",
+  "native_affine_flat_count": 387987,
+  "native_affine_flat_orbits": 512,
+  "allowed_ray_count_by_native_dimension": [
+    128,
+    2176,
+    24096,
+    69744,
+    94184,
+    79744,
+    13440,
+    10240
+  ],
+  "allowed_ray_count": 293752,
+  "sha256_result": "6639bb6d96d4e68f64a3410f70375ea183739db779863f3d85e491010d2bcb0d"
+}

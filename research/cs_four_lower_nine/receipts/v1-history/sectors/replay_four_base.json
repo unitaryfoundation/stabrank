@@ -1,0 +1,18 @@
+{
+  "tables": {
+    "complete_two_qubit_hyperplanes": 1500,
+    "signed_four_to_two_codes": 21420,
+    "signed_four_to_three_codes": 510,
+    "three_qubit_stabilizer_rays": 1080,
+    "four_qubit_stabilizer_rays": 36720
+  },
+  "batch": {
+    "physical_case": "six-o116",
+    "full_seed_count": 16780,
+    "start": 810,
+    "end_exclusive": 822,
+    "verified": 12,
+    "with_second_projection_filter": 0
+  },
+  "seconds": 9.698
+}

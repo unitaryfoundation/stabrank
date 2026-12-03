@@ -1,0 +1,211 @@
+{
+  "scope": "p=3,q=4 six-term product branches only, through target CCZ affine symmetries",
+  "pool_orbits": 17,
+  "records": [
+    {
+      "pool": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        830,
+        911
+      ],
+      "categories": {
+        "short_branch": 187,
+        "minimum_triples_incompatible": 28
+      },
+      "surviving": []
+    },
+    {
+      "pool": [
+        0,
+        12,
+        846,
+        911
+      ],
+      "categories": {},
+      "surviving": []
+    },
+    {
+      "pool": [
+        0,
+        120,
+        141,
+        153,
+        895,
+        903,
+        911,
+        919
+      ],
+      "categories": {
+        "short_branch": 187,
+        "minimum_triples_incompatible": 28
+      },
+      "surviving": []
+    },
+    {
+      "pool": [
+        0,
+        121,
+        140,
+        911
+      ],
+      "categories": {},
+      "surviving": []
+    },
+    {
+      "pool": [
+        0,
+        122,
+        143,
+        838,
+        911
+      ],
+      "categories": {
+        "short_branch": 14,
+        "minimum_triples_incompatible": 1
+      },
+      "surviving": []
+    },
+    {
+      "pool": [
+        0,
+        123,
+        142,
+        911
+      ],
+      "categories": {},
+      "surviving": []
+    },
+    {
+      "pool": [
+        0,
+        126,
+        139,
+        854,
+        911
+      ],
+      "categories": {
+        "short_branch": 14,
+        "minimum_triples_incompatible": 1
+      },
+      "surviving": []
+    },
+    {
+      "pool": [
+        0,
+        155,
+        911,
+        918
+      ],
+      "categories": {},
+      "surviving": []
+    },
+    {
+      "pool": [
+        8,
+        12,
+        120,
+        122,
+        124,
+        126,
+        153
+      ],
+      "categories": {},
+      "surviving": []
+    },
+    {
+      "pool": [
+        8,
+        13,
+        596,
+        645
+      ],
+      "categories": {},
+      "surviving": []
+    },
+    {
+      "pool": [
+        9,
+        120,
+        143,
+        153
+      ],
+      "categories": {},
+      "surviving": []
+    },
+    {
+      "pool": [
+        120,
+        153,
+        184,
+        217,
+        253,
+        284
+      ],
+      "categories": {
+        "short_branch": 56,
+        "minimum_triples_incompatible": 5
+      },
+      "surviving": []
+    },
+    {
+      "pool": [
+        120,
+        153,
+        185,
+        285
+      ],
+      "categories": {},
+      "surviving": []
+    },
+    {
+      "pool": [
+        120,
+        153,
+        186,
+        219,
+        255,
+        286
+      ],
+      "categories": {
+        "short_branch": 58,
+        "minimum_triples_incompatible": 3
+      },
+      "surviving": []
+    },
+    {
+      "pool": [
+        120,
+        153,
+        187,
+        287
+      ],
+      "categories": {},
+      "surviving": []
+    },
+    {
+      "pool": [
+        120,
+        153,
+        600,
+        673
+      ],
+      "categories": {},
+      "surviving": []
+    },
+    {
+      "pool": [
+        120,
+        153,
+        602,
+        675
+      ],
+      "categories": {},
+      "surviving": []
+    }
+  ]
+}

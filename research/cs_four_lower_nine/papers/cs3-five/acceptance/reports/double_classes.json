@@ -1,0 +1,117 @@
+{
+  "four_qubit_stabilizer_rays": 36720,
+  "symmetry_orbits": 126,
+  "two_copy_three_term_decompositions": 16,
+  "incidences_of_rays_with_spans_by_number_of_stabilizers": {
+    "3": 48
+  },
+  "participating_anchor_orbits": 3,
+  "participating_rays": 48,
+  "participating_product_rays": 48,
+  "possible_coefficient_alignments": [],
+  "records": [
+    {
+      "anchor": 0,
+      "orbit_size": 16,
+      "schmidt_rank": 1,
+      "group_terms": [
+        {
+          "stabilizer_ids": [
+            0,
+            36689,
+            25776
+          ],
+          "decompositions": [
+            {
+              "terms": [
+                0,
+                36689,
+                25776
+              ],
+              "coefficients": [
+                "2",
+                "-1/2 + I/2",
+                "-1/2 - I/2"
+              ]
+            }
+          ]
+        }
+      ],
+      "anchor_coefficients": [
+        "2"
+      ],
+      "coefficient_ratios": [
+        "1"
+      ]
+    },
+    {
+      "anchor": 20336,
+      "orbit_size": 16,
+      "schmidt_rank": 1,
+      "group_terms": [
+        {
+          "stabilizer_ids": [
+            20336,
+            20369,
+            15
+          ],
+          "decompositions": [
+            {
+              "terms": [
+                20336,
+                20369,
+                15
+              ],
+              "coefficients": [
+                "1/2 + I/2",
+                "1/2 - I/2",
+                "-2"
+              ]
+            }
+          ]
+        }
+      ],
+      "anchor_coefficients": [
+        "1/2 + I/2"
+      ],
+      "coefficient_ratios": [
+        "1"
+      ]
+    },
+    {
+      "anchor": 20369,
+      "orbit_size": 16,
+      "schmidt_rank": 1,
+      "group_terms": [
+        {
+          "stabilizer_ids": [
+            20369,
+            20336,
+            15
+          ],
+          "decompositions": [
+            {
+              "terms": [
+                20369,
+                20336,
+                15
+              ],
+              "coefficients": [
+                "1/2 - I/2",
+                "1/2 + I/2",
+                "-2"
+              ]
+            }
+          ]
+        }
+      ],
+      "anchor_coefficients": [
+        "1/2 - I/2"
+      ],
+      "coefficient_ratios": [
+        "1"
+      ]
+    }
+  ],
+  "seconds": 3.102
+}

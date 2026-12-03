@@ -1,0 +1,89 @@
+{
+  "command": ".venv/bin/python research/problems/cs4-eight/code/exact_nine_controls.py",
+  "checker": [
+    {
+      "path": "research/problems/cs4-eight/code/exact_nine_controls.py",
+      "sha256": "275542f271fd1f3a46cdde0436d023b9adb2197d1415b74b3b4a27f289f23ea4"
+    },
+    {
+      "path": "research/problems/cs4-eight/code/seven_sparse_end.py",
+      "sha256": "e80b83d0d1e605b67e52a15c38406abbf515ea60b6be6c2d28dc0c409a2a580e"
+    },
+    {
+      "path": "research/problems/cs4-eight/code/anchor_global_interfaces.py",
+      "sha256": "1bfe4bc62bb741b8215125b058573e0d2388fd426133ce3091da7630e90a9866"
+    },
+    {
+      "path": "research/problems/cs4-eight/release_candidate/verify_nine.py",
+      "sha256": "e10e99874adeb2140c43d3104b64720cc3376becedd9bbef30d46a436508f347"
+    },
+    {
+      "path": "research/problems/cs4-eight/release_candidate/leaf_batches.py",
+      "sha256": "48afe09b0489d7d918f23e79a2fde630a3066b6600ddd30fca66c6fec7eb448c"
+    },
+    {
+      "path": "research/problems/cs4-eight/release_candidate/sector_sources.py",
+      "sha256": "8fbd218ed9d5b198146f0713acbc25eb06ec5cafad1b7804ac9b9e86959c4f8f"
+    }
+  ],
+  "cases": [
+    {
+      "kind": "positive",
+      "name": "Nine Gaussian product terms reproduce all original amplitudes",
+      "expected": 256,
+      "observed": 256
+    },
+    {
+      "kind": "negative",
+      "name": "Dropping the ninth tensor-product term changes physical coordinate 255",
+      "expected": [
+        255
+      ],
+      "observed": [
+        255
+      ]
+    },
+    {
+      "kind": "positive",
+      "name": "Known six-column span with a nonreal Gaussian coefficient",
+      "expected": [
+        6,
+        false
+      ],
+      "observed": [
+        6,
+        false
+      ]
+    },
+    {
+      "kind": "negative",
+      "name": "Outside the same six-column span after adding one new coordinate",
+      "expected": [
+        6,
+        true
+      ],
+      "observed": [
+        6,
+        true
+      ]
+    },
+    {
+      "kind": "positive",
+      "name": "Canonical quotient dimension bound for all characters and intersection subspaces in the control",
+      "expected": 1600,
+      "observed": 1600
+    },
+    {
+      "kind": "positive",
+      "name": "All four-qubit batches are bound to their original amplitudes and partition",
+      "expected": 224,
+      "observed": 224
+    },
+    {
+      "kind": "negative",
+      "name": "A one-byte-corrupted batch is rejected by the production verifier",
+      "expected": "modified archive batch d3t0s0-05.json",
+      "observed": "modified archive batch d3t0s0-05.json"
+    }
+  ]
+}

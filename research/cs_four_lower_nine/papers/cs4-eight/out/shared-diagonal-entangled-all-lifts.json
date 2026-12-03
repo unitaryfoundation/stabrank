@@ -1,0 +1,904 @@
+[
+  {
+    "sample": 0,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ],
+    "tested": [
+      24051712,
+      104352912,
+      5084800,
+      97680,
+      0,
+      0
+    ],
+    "passed": [
+      1982584,
+      92870,
+      1630,
+      0,
+      0,
+      0
+    ],
+    "grid_sha256": "e16706cd6c5f4e80e04deda4172a2e9f08ded006bcacbdb9c5235453f93804c3"
+  },
+  {
+    "sample": 1,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ]
+  },
+  {
+    "sample": 2,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ]
+  },
+  {
+    "sample": 3,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ],
+    "tested": [
+      24051712,
+      160406800,
+      8245280,
+      434096,
+      0,
+      0
+    ],
+    "passed": [
+      3407690,
+      162015,
+      7372,
+      0,
+      0,
+      0
+    ],
+    "grid_sha256": "a8fc2e9753b4ddf681e78173e64b935c438ad61b76ff46f4e729863ae1e239a8"
+  },
+  {
+    "sample": 4,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ]
+  },
+  {
+    "sample": 5,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ]
+  },
+  {
+    "sample": 6,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      166028128,
+      44567344,
+      66640,
+      256,
+      0
+    ],
+    "passed": [
+      3165181,
+      838177,
+      1135,
+      4,
+      0,
+      0
+    ],
+    "grid_sha256": "1a4163f275e1364a310e4b4ab6f95b9ecd7514dd4a0d64666035bb3680a52267"
+  },
+  {
+    "sample": 7,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      132439888,
+      43674880,
+      575792,
+      0,
+      0
+    ],
+    "passed": [
+      2660005,
+      750710,
+      10202,
+      0,
+      0,
+      0
+    ],
+    "grid_sha256": "1705cde8bef028d21d6e4fa2bb0c64a45c30e93838f871aebdfaf1b21501d4d8"
+  },
+  {
+    "sample": 8,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      272453760,
+      147802272,
+      238800,
+      256,
+      0
+    ],
+    "passed": [
+      5229401,
+      2656807,
+      4463,
+      4,
+      0,
+      0
+    ],
+    "grid_sha256": "95dbdfb817f9c5d6409bbf2be4f30a7cee63ab11221a19ab4a02e6fab98260f6"
+  },
+  {
+    "sample": 9,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      208669760,
+      71571792,
+      425248,
+      0,
+      0
+    ],
+    "passed": [
+      4001480,
+      1340495,
+      7493,
+      0,
+      0,
+      0
+    ],
+    "grid_sha256": "80c9fa0b3add1e675c21460f00f14c5d065b3bd6df375d40af5b6499e682b830"
+  },
+  {
+    "sample": 10,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      308034240,
+      7761472,
+      240720,
+      0,
+      0
+    ],
+    "passed": [
+      5943950,
+      134366,
+      4008,
+      0,
+      0,
+      0
+    ],
+    "grid_sha256": "4a109ff12ec8373e92805472d45f094338b60a43eed587be288aedf0db399399"
+  },
+  {
+    "sample": 11,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      301073904,
+      79661088,
+      682176,
+      0,
+      0
+    ],
+    "passed": [
+      5835428,
+      1426411,
+      10890,
+      0,
+      0,
+      0
+    ],
+    "grid_sha256": "af37a5597b87e888b825c083c8c0c306c3046625a7d498401537605d9980b327"
+  },
+  {
+    "sample": 12,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ]
+  },
+  {
+    "sample": 13,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ]
+  },
+  {
+    "sample": 14,
+    "original_orbit": 54,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ]
+  },
+  {
+    "sample": 15,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ],
+    "tested": [
+      24051712,
+      227613440,
+      138740192,
+      62592,
+      352,
+      0
+    ],
+    "passed": [
+      4346105,
+      2333108,
+      1087,
+      6,
+      0,
+      0
+    ],
+    "grid_sha256": "4ca505890d261b5c808ae26078e3467aa764fc8113fe7f85392170f629999099"
+  },
+  {
+    "sample": 16,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ]
+  },
+  {
+    "sample": 17,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ]
+  },
+  {
+    "sample": 18,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ],
+    "tested": [
+      24051712,
+      123643552,
+      39494240,
+      32496,
+      0,
+      0
+    ],
+    "passed": [
+      2343690,
+      640245,
+      532,
+      0,
+      0,
+      0
+    ],
+    "grid_sha256": "caff9f9518c5dd49bda22bd4fcf4cd87ace160a4ca0ed904928b238530623c05"
+  },
+  {
+    "sample": 19,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ]
+  },
+  {
+    "sample": 20,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      8
+    ]
+  },
+  {
+    "sample": 21,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      283596032,
+      123399120,
+      2277280,
+      2528,
+      0
+    ],
+    "passed": [
+      5684832,
+      2298499,
+      41180,
+      41,
+      0,
+      0
+    ],
+    "grid_sha256": "dff1862c5c0ef07981a9f4bbfb9f456b526985526583be20570117b022227a9e"
+  },
+  {
+    "sample": 22,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      409698464,
+      238619248,
+      15360,
+      0,
+      0
+    ],
+    "passed": [
+      8202654,
+      4229339,
+      258,
+      0,
+      0,
+      0
+    ],
+    "grid_sha256": "cfb22efa7b960d78b185cb0fff354e9d047f58aecf44396a104516ff8df14f98"
+  },
+  {
+    "sample": 23,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      141823856,
+      55038240,
+      143984,
+      0,
+      0
+    ],
+    "passed": [
+      2884384,
+      989415,
+      2460,
+      0,
+      0,
+      0
+    ],
+    "grid_sha256": "bacecd496bbf30a7949b87bc011acbb383f03782caec5b8e5e68a3b66bdefe20"
+  },
+  {
+    "sample": 24,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      339138352,
+      83929968,
+      572880,
+      128,
+      0
+    ],
+    "passed": [
+      6875751,
+      1867843,
+      9214,
+      2,
+      0,
+      0
+    ],
+    "grid_sha256": "89dc3184cac24359d97c0b598ad611cf245354668aeddc7a18d79352e6665b14"
+  },
+  {
+    "sample": 25,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      201187728,
+      13154016,
+      205328,
+      0,
+      0
+    ],
+    "passed": [
+      3866218,
+      254966,
+      3406,
+      0,
+      0,
+      0
+    ],
+    "grid_sha256": "eea7a79382d974f5c07f5f30b10f0743e641fb8c327b1c2af13f41eb59ad9e9d"
+  },
+  {
+    "sample": 26,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "passes",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ],
+    "tested": [
+      24051712,
+      167632144,
+      53693104,
+      102864,
+      0,
+      0
+    ],
+    "passed": [
+      3185901,
+      945670,
+      1769,
+      0,
+      0,
+      0
+    ],
+    "grid_sha256": "46af4978d5f29ee3a62a3adb4ec023e75215b654e9035e6adcfdc29ae816a1a5"
+  },
+  {
+    "sample": 27,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ]
+  },
+  {
+    "sample": 28,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ]
+  },
+  {
+    "sample": 29,
+    "original_orbit": 55,
+    "Schmidt_ranks": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "pretest": "first_four_physical_qubit_checks",
+    "pretest_witness": [
+      8,
+      8,
+      8,
+      8,
+      4,
+      4
+    ]
+  }
+]

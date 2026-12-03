@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1",
+  "orbit": "CS",
+  "m": 4,
+  "direction": "lower",
+  "rank": 9,
+  "certificate": {
+    "script": "verify_challenge/cert_cs_four_lower_nine_attested.py",
+    "expect": "CERTIFIED chi(CS^4) >= 9",
+    "budget_s": 3600,
+    "attested": {
+      "batches": "research/cs_four_lower_nine/batches.json",
+      "recomputed": 6,
+      "compute_hours": 4.23913,
+      "hardware": "Local Apple Silicon arm64, macOS, CPU-only; Apple Clang 21",
+      "note": "Four-qubit subsectors are measured directly on the eight-qubit target. A second partition covers all maximal first-ray orbits in the three- and four-copy pure-Z branches. The script verifies all hashes, the physical amplitudes and partition boundaries. With seed 20261202 it recomputes 2 of 224 four-qubit batches and 2 in each of the 6- and 43-batch ray-orbit partitions. All other proof branches and every stored two-copy diagonal modular hit are rechecked. Run verify_nine.py --mode full to regenerate all 273 batches. Offline CPU hours cover one complete pass through both recorded partitions, not the total research and reproduction cost. Revision 2 freshly decides all 2,915 additional direct groups in both attested and full modes, with 2,762 terminal calls and 153 empty dictionaries. The historical compute_hours refers to the 273 recorded batches. Release-specific wall and CPU measurements accompany the revision."
+    }
+  },
+  "provenance": {
+    "author": "Yuchen Liu",
+    "github": [
+      "xiaoxiaoy0819"
+    ],
+    "date": "2026-12-02",
+    "reference": "Revision 2. See research/cs_four_lower_nine/README.md and papers/cs4-eight/out/exact-nine-proof.md. Three-copy v2 is embedded.",
+    "method": "Pauli postselection, a Gram obstruction, signed physical-lift conditions and exhaustive stabilizer/complex-span certificates.",
+    "compute": {
+      "hardware": "Local Apple Silicon arm64, macOS, CPU-only; Apple Clang 21",
+      "cpu_hours": 4.23913,
+      "llm": [
+        {
+          "model": "Codex (GPT-6)",
+          "role": "Developed the mathematical argument, exact enumeration and independently implemented checks. A separate internal agent audited proof interfaces."
+        }
+      ]
+    }
+  },
+  "notes": "Together with the existing nine-term tensor-square witness this fixes the exact rank at nine. The lower bound includes unrestricted complex coefficients and arbitrary eight-qubit stabilizer rays. The four-copy result preserves the known asymptotic upper exponent log2(3)/2. A local platform gate does not constitute external review."
+}

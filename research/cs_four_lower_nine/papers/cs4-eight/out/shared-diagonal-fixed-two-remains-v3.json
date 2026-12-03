@@ -1,0 +1,23 @@
+{
+  "all_fixed_pair_orbits": 2549,
+  "processed": 11,
+  "counts": {
+    "exact_clique_search": 9,
+    "skipped_by_size": 2
+  },
+  "sum_modular_hits": 0,
+  "not_closed_indices": [
+    191,
+    1433
+  ],
+  "sources_sha256": {
+    "shared-diagonal-two-anchors-v2.json": "a30847ef0bd21faf96b1f9b6d2979fc78b6bdd2958156d38ce866500ce8ce9c9",
+    "shared-diagonal-ray-cover.npz": "02aaa3e6932f5e1a4df09ac85ef33d2a7caadbb1e1cf2478cb0f67d22008b0c2",
+    "v3-physical-third.jsonl": "72ae0411d1fc2b2350681e02621a45cdf2042632ac82dbf2b5715ab3f6b69656",
+    "certified-v3.bin": "fefb062d83b8ceccefa324023b281e77e8a07269cb9fca969f2a3c11ccef796e",
+    "triple-v3.bin": "7bcaf15b6814227299e0b12da6f27bf943e926a540dc193fc5519707f0b25e47",
+    "diagonal-triple-stream": "3f4282232330d73bc9a9f57949fcd4a8073b597f232fd43792a271695e7a21aa",
+    "diagonal-sparse-cliques-two": "65eb2bb1a718a09e0dfbb71f58dba6746bc2be3256bb8ce5588c70fb2a575749",
+    "shared_diagonal_fixed_two_solve.py": "bc3f17f5947b9ed937504830e42638f5eaa58b17560c9fae7ff50e6aa38c7a70"
+  }
+}

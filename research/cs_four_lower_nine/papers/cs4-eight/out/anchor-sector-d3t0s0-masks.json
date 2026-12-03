@@ -1,0 +1,19 @@
+{
+  "case": "d3t0s0",
+  "projected_labels": 32766,
+  "physical_two_check_classes_in_sector": 64,
+  "forbidden_signed_single_labels": 10344,
+  "forbidden_signed_shared_labels": 32552,
+  "directly_checked_native_pauli_scores": 32768,
+  "positive_physical_rank_six_classes": [
+    75,
+    106,
+    108,
+    307,
+    310,
+    589,
+    592,
+    788,
+    790
+  ]
+}

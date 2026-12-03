@@ -1,0 +1,50 @@
+{
+  "ban_sha256": "08fc4610ce27828f19fb6afb5213ad4348380f3c9547d5f671ed15f3d4231470",
+  "forbidden": 7975,
+  "allowed_nonidentity": 215,
+  "canonical_signed_isotropic_subgroups_by_dimension": [
+    1,
+    215,
+    2453,
+    5300,
+    1752,
+    64,
+    0
+  ],
+  "controls": {
+    "all-1": [
+      1,
+      6
+    ],
+    "all-2": [
+      1,
+      30,
+      60
+    ],
+    "all-3": [
+      1,
+      126,
+      1260,
+      1080
+    ],
+    "planted": [
+      1,
+      63,
+      651,
+      1395,
+      651,
+      63,
+      1
+    ],
+    "planted-minus-one": [
+      1,
+      62,
+      620,
+      1240,
+      496,
+      32,
+      0
+    ]
+  },
+  "runtime_seconds": 0.231
+}

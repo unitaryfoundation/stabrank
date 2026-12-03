@@ -1,0 +1,16 @@
+{
+  "completed": 4,
+  "discovered_entangled_orbits": 4,
+  "unprocessed": 0,
+  "minimal_depth_counts": {
+    "1": 4
+  },
+  "processed_Schmidt_multisets": {
+    "[1, 1, 1, 1, 1, 2]": 2,
+    "[1, 1, 1, 1, 2, 2]": 2
+  },
+  "processed_local_nullity_at_most_one_subsums": 0,
+  "closed_through_all_two_ray_moves": true,
+  "checkpoint_sha256": "76ecf489f6352a4226ee11ba8e21b4839def1fbf678abbf79742956abee41c81",
+  "metadata_sha256": "67bfd2b2084c93235fcf41b51b5817c84ee4685ca806fccfea817a9bd8f38f25"
+}

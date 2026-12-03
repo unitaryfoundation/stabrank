@@ -1,0 +1,126 @@
+{
+  "physical_measurement": 66816,
+  "low_four_coordinates": [
+    0,
+    1,
+    2,
+    3,
+    8,
+    9,
+    10,
+    11
+  ],
+  "prime": 12289,
+  "imag": 1479,
+  "direct_pair_comparisons": 582660,
+  "zero_exterior_squares": 1,
+  "unique_secant": [
+    6,
+    297
+  ],
+  "coefficients": [
+    "(2-0j)",
+    "(1-1j)"
+  ],
+  "flats": 380,
+  "flat_sizes": {
+    "7": 6,
+    "5": 12,
+    "4": 336,
+    "6": 18,
+    "8": 8
+  },
+  "connected_full_rank_three_six_multisets": 2998,
+  "contraction_census": {
+    "two_or_fewer": 2764,
+    "five_or_more_in_triple_span": 234
+  },
+  "full_four_qubit_dictionary": 36720,
+  "short_right_planes_and_all_their_rays": [
+    [
+      0,
+      20421,
+      29039
+    ],
+    [
+      1,
+      20675,
+      28769
+    ],
+    [
+      15,
+      20336,
+      28784
+    ],
+    [
+      2,
+      20684,
+      28772
+    ],
+    [
+      4,
+      20623,
+      28581
+    ],
+    [
+      8,
+      20671,
+      28725
+    ],
+    [
+      3,
+      20416,
+      29024
+    ],
+    [
+      6,
+      20356,
+      28844
+    ],
+    [
+      12,
+      20341,
+      28799
+    ],
+    [
+      7,
+      20608,
+      28576
+    ],
+    [
+      5,
+      20353,
+      28835
+    ],
+    [
+      13,
+      20595,
+      28529
+    ],
+    [
+      9,
+      20401,
+      28979
+    ],
+    [
+      11,
+      20656,
+      28720
+    ],
+    [
+      14,
+      20604,
+      28532
+    ],
+    [
+      10,
+      20404,
+      28988
+    ]
+  ],
+  "pair_span_ranks": {
+    "5": 120
+  },
+  "lifts_eliminated_if_product": 256,
+  "seconds": 7.541
+}

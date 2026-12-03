@@ -1,0 +1,349 @@
+{
+  "claim": "Reproduction of the two-copy pure-Z shared-Pauli exclusion for four CS copies",
+  "artifact_sha256": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2",
+  "runner_sha256": "0006edd36f8a336b99dbbcd5867c0574a1413d231c1de4dc929f8b8d80d78a4b",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]",
+  "numpy": "2.5.5",
+  "sympy": "1.14.0",
+  "cxx": [
+    "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "Target: arm64-apple-darwin25.5.0"
+  ],
+  "experiment": "Moved the archive, manifest and driver outside the research working tree. Separate, initially empty directories were used for each calculation.",
+  "recorded_at_utc": "2026-12-02T21:49:29.340959+00:00",
+  "completed_modes": {
+    "quick": {
+      "audit_stages": [
+        {
+          "stage": "archive",
+          "sha256": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2",
+          "members": 3265
+        },
+        {
+          "stage": "exact_targets_and_terminal_rows",
+          "complex_gaussian_identities": 930,
+          "lift_directions_per_candidate": 7,
+          "final_cells": 48,
+          "final_quads": 4302,
+          "independently_verified_inconsistent_row_sets": 12906,
+          "fields": [
+            65537,
+            524309
+          ]
+        },
+        {
+          "stage": "three_qubit_descendant_proofs",
+          "complete": false,
+          "checked": {
+            "4": 12,
+            "3": 12
+          }
+        },
+        {
+          "stage": "completed_mode",
+          "mode": "quick"
+        }
+      ],
+      "seconds": 7.983
+    },
+    "rank-sample": {
+      "audit_stages": [
+        {
+          "stage": "archive",
+          "sha256": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2",
+          "members": 3265
+        },
+        {
+          "stage": "three_qubit_descendant_proofs",
+          "complete": false,
+          "checked": {
+            "4": 12,
+            "3": 12
+          }
+        },
+        {
+          "stage": "rank_five_from_raw_projectors",
+          "counts": {
+            "single": 1,
+            "clique": 1,
+            "mass": 1
+          },
+          "complete": false,
+          "shard": null
+        },
+        {
+          "stage": "completed_mode",
+          "mode": "rank-sample"
+        }
+      ],
+      "seconds": 23.645
+    },
+    "single": {
+      "audit_stages": [
+        {
+          "stage": "archive",
+          "sha256": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2",
+          "members": 3265
+        },
+        {
+          "stage": "local_seeds_for_780_single_bans",
+          "local_states_checked": 1080,
+          "rank_six_five_qubit_targets": [
+            "gamma theta CS",
+            "second mixed control",
+            "eta CS CS"
+          ],
+          "five_qubit_rays_per_target": 2423520
+        },
+        {
+          "stage": "completed_mode",
+          "mode": "single"
+        }
+      ],
+      "seconds": 64.624
+    },
+    "cover": {
+      "audit_stages": [
+        {
+          "stage": "archive",
+          "sha256": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2",
+          "members": 3265
+        },
+        {
+          "stage": "all_seven_qubit_stabilizers",
+          "rays": 81284860800,
+          "covering_representatives": 319253,
+          "single_filter_representatives": 28531
+        },
+        {
+          "stage": "completed_mode",
+          "mode": "cover"
+        }
+      ],
+      "seconds": 15.668
+    },
+    "terminal": {
+      "audit_stages": [
+        {
+          "stage": "archive",
+          "sha256": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2",
+          "members": 3265
+        },
+        {
+          "stage": "complete_signed_code_tables",
+          "checks_per_table": 89451180,
+          "orbits": {
+            "pair-v2": [
+              137,
+              89451180
+            ],
+            "triple-v1": [
+              869,
+              89451180
+            ],
+            "pair-v3": [
+              186,
+              89451180
+            ],
+            "triple-v3": [
+              908,
+              89451180
+            ],
+            "quadruple-v1": [
+              1163,
+              89451180
+            ]
+          }
+        },
+        {
+          "stage": "independent_terminal_planes",
+          "initial_thirds_per_pair": 25863,
+          "field": 65521,
+          "physical_fourth_character_used": false,
+          "total_remaining": 0
+        },
+        {
+          "stage": "completed_mode",
+          "mode": "terminal"
+        }
+      ],
+      "seconds": 26.458
+    },
+    "search": {
+      "audit_stages": [
+        {
+          "stage": "archive",
+          "sha256": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2",
+          "members": 3265
+        },
+        {
+          "stage": "complete_signed_code_tables",
+          "checks_per_table": 89451180,
+          "orbits": {
+            "pair-v2": [
+              137,
+              89451180
+            ],
+            "triple-v1": [
+              869,
+              89451180
+            ],
+            "pair-v3": [
+              186,
+              89451180
+            ],
+            "triple-v3": [
+              908,
+              89451180
+            ],
+            "quadruple-v1": [
+              1163,
+              89451180
+            ]
+          }
+        },
+        {
+          "stage": "search_from_frozen_rank_keys",
+          "nonbasis_anchor_classes": 28531,
+          "largest_firsts": 94,
+          "second_rays": 224323,
+          "second_orbits": 2549,
+          "complex_decompositions_that_fail_lift": 930,
+          "terminal_third_orbits": 48
+        },
+        {
+          "stage": "completed_mode",
+          "mode": "search"
+        }
+      ],
+      "seconds": 234.563
+    }
+  },
+  "complete_rank_shards": [
+    {
+      "audit_stages": [
+        {
+          "stage": "archive",
+          "sha256": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2",
+          "members": 3265
+        },
+        {
+          "stage": "three_qubit_descendant_proofs",
+          "complete": true,
+          "checked": {
+            "4": 722,
+            "3": 255
+          }
+        },
+        {
+          "stage": "rank_five_from_raw_projectors",
+          "counts": {
+            "single": 5,
+            "clique": 3,
+            "mass": 55
+          },
+          "complete": false,
+          "shard": [
+            0,
+            3
+          ]
+        },
+        {
+          "stage": "completed_mode",
+          "mode": "rank-all"
+        }
+      ],
+      "seconds": 325.012
+    },
+    {
+      "audit_stages": [
+        {
+          "stage": "archive",
+          "sha256": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2",
+          "members": 3265
+        },
+        {
+          "stage": "three_qubit_descendant_proofs",
+          "complete": true,
+          "checked": {
+            "4": 722,
+            "3": 255
+          }
+        },
+        {
+          "stage": "rank_five_from_raw_projectors",
+          "counts": {
+            "single": 5,
+            "clique": 2,
+            "mass": 55
+          },
+          "complete": false,
+          "shard": [
+            1,
+            3
+          ]
+        },
+        {
+          "stage": "completed_mode",
+          "mode": "rank-all"
+        }
+      ],
+      "seconds": 323.156
+    },
+    {
+      "audit_stages": [
+        {
+          "stage": "archive",
+          "sha256": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2",
+          "members": 3265
+        },
+        {
+          "stage": "three_qubit_descendant_proofs",
+          "complete": true,
+          "checked": {
+            "4": 722,
+            "3": 255
+          }
+        },
+        {
+          "stage": "rank_five_from_raw_projectors",
+          "counts": {
+            "single": 4,
+            "clique": 2,
+            "mass": 55
+          },
+          "complete": false,
+          "shard": [
+            2,
+            3
+          ]
+        },
+        {
+          "stage": "completed_mode",
+          "mode": "rank-all"
+        }
+      ],
+      "seconds": 332.206
+    }
+  ],
+  "auxiliary_two_copy_classification": {
+    "complete_four_qubit_dictionary": 36720,
+    "number_of_three_term_supports": 16,
+    "participants": 48,
+    "product_participants": 48,
+    "all_non_timing_reference_fields_match": true
+  },
+  "rank_five_whole_catalog": {
+    "complete": true,
+    "source_file": "RANK-FIVE-REPLAY.json",
+    "sha256": "2feb9a98faa1ec35a5a314e4d474f18891457e64a2a48c0909dbfffd88aaa880",
+    "certified_five_qubit_targets": 186,
+    "method_counts": {
+      "clique": 7,
+      "mass": 165,
+      "single": 14
+    }
+  },
+  "verification_scope": "All dependency layers of the two-copy diagonal branch were actually recomputed using separate clean work directories, with the mathematical CS-cube and pure-Z-sharing premises as specified in README.md. All 186 rank-five orbits are bound to individual fresh receipts. The distinct modes were run separately, not in one invocation of --mode full."
+}

@@ -1,0 +1,7 @@
+{
+  "pairs": 2891,
+  "common_logical_pauli_excluded": 0,
+  "no_third": 2891,
+  "minimum_global_third_cut": 210,
+  "surviving_three_term_prefixes": 0
+}

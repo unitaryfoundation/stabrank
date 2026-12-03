@@ -1,0 +1,21 @@
+{
+  "modular_six_term_tests_that_passed": 2346,
+  "all_128_complex_amplitude_checks": 2346,
+  "identification_counts": {
+    "product": 1920,
+    "known_entangled_1": 74,
+    "known_entangled_3": 110,
+    "known_entangled_0": 97,
+    "known_entangled_2": 145
+  },
+  "Schmidt_multisets": {
+    "[np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1)]": 900,
+    "[np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(2), np.int64(2)]": 184,
+    "[np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), 1]": 1020,
+    "[np.int64(1), np.int64(1), np.int64(1), np.int64(1), 1, np.int64(2)]": 242
+  },
+  "new_entangled_orbits": 0,
+  "known_orbit_archive_sha256": "76ecf489f6352a4226ee11ba8e21b4839def1fbf678abbf79742956abee41c81",
+  "new_representatives_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "source_sha256": "a4163f58428564cc4c423722a65314e19c40743ae6222338cbd02a708f735d06"
+}

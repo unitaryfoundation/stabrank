@@ -1,0 +1,59 @@
+{
+  "d3t0s0": {
+    "physical_diagonal_weight": 3,
+    "eligible_signed_ray_count": 293752,
+    "maximal_orbits": 321,
+    "terminal_histogram": {
+      "all clique spans excluded": 42,
+      "outside full modular span": 27,
+      "native support below 128/6": 252
+    },
+    "largest_complete_neighbor_list": 1332,
+    "explicit_companions": 8407,
+    "checked_prime_primary": 65537,
+    "checked_prime_independent": 786433,
+    "orbit_table_sha256": "e6fde681afc9abe94b89c7e3c56115e763573eb9a30f0ee72c5ee1fb3ecfbde3",
+    "terminal_file": "diagonal-d3t0s0-terminal-orbits.jsonl",
+    "terminal_sha256": "19f5766dd67882f25ff3d651c8ccc09694277a43725a2e617d1c61af2dc773d4",
+    "source_hashes": {
+      "diagonal-partners-d3t0s0-2e876690a7fc-e1ad3f6061f2-c20000-from12.tsv": "245660277915a852df9be2971f336252613b3c346b76cc2c38bf19b69e213203",
+      "diagonal-partners-d3t0s0-2e876690a7fc-e1ad3f6061f2-c20000-from75.tsv": "795824ca0fe26f0a5302066477f204da4c248f6aa022a938fc705186297d84d2",
+      "diagonal-partners-d3t0s0-2e876690a7fc-e1ad3f6061f2-c320-from0.tsv": "7bc20c97900e0d1ab133e9800ada7dba39c21011180723acccc33abee574d8f8",
+      "diagonal-partners-d3t0s0-2e876690a7fc-e1ad3f6061f2-c20000-from12-end5000000-affine.jsonl": "1b6bc67794c64ee06ff3ee88978e2e448d4a29124994f50e62e29f20c2e7d9eb",
+      "diagonal-partners-d3t0s0-2e876690a7fc-e1ad3f6061f2-c20000-from75-end100000.jsonl": "0905ededc0d4f0b70bf0695a778f391db8967b5d4f8e26f06e84c9f5dd92b08f",
+      "diagonal-partners-d3t0s0-2e876690a7fc-e1ad3f6061f2-c20000-from75-end5000000-affine.jsonl": "6d3c2c9b1ad1f9ea151a073762a30583facad1e4bff99209536d880427ccc445",
+      "diagonal-partners-d3t0s0-2e876690a7fc-e1ad3f6061f2-c320-from0-end100000.jsonl": "1b6ac3559378b296711b94b7c7a776c73ec03b0e6d512d32ca98a50bcdada7ac"
+    }
+  },
+  "d4t0s0": {
+    "physical_diagonal_weight": 4,
+    "eligible_signed_ray_count": 30224584,
+    "maximal_orbits": 2741,
+    "terminal_histogram": {
+      "all clique spans excluded": 823,
+      "outside full modular span": 470,
+      "native support below 128/6": 1448
+    },
+    "largest_complete_neighbor_list": 864,
+    "explicit_companions": 119688,
+    "checked_prime_primary": 65537,
+    "checked_prime_independent": 786433,
+    "orbit_table_sha256": "a2b809fe600f7e9d5b3261cdedca5c121891895d2888269fc75aaa7c33d4b178",
+    "terminal_file": "diagonal-d4t0s0-terminal-orbits.jsonl",
+    "terminal_sha256": "bdcb7573e2a5d47a53c031309fd52256f0e8c045b6ddc6a0fc27dff1657a09ce",
+    "source_hashes": {
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c20000-from14.tsv": "2ba8f885bda00a8c358b105fab2bd133dcd9b97143ee1b625487abd72e6ae5b9",
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c20000-from274.tsv": "881ad3fc54a31386b0a7446198e3d39cbe145acd36902afb1331029b8a88c596",
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c20000-from347.tsv": "09543eb2da7c7708027ee5907b046204689babc3967e8de4c32abefecff0176a",
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c320-from0.tsv": "0383708a728123973e6f3c9c5c7d56e5a3dc81ab455f9e8f4962399c9b5c6385",
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c320-from1900.tsv": "441ea13d0d9ae53106b70e611c5e3f4ed23247a8496edee2a13f5b76d23b2841",
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c320-from950.tsv": "7d30c6098aabb47f29ec8b04276069c9f7852395d408c2c1ffb7c9834e61ab6b",
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c20000-from14-end100000.jsonl": "d162c4cccc90eae7abcbdb428f55f1ee6405ff0c4291330d87a425a0d1d0210e",
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c20000-from274-end100000.jsonl": "407dc32205719b3a497ac3c7d2b0f5c4eb61ab3ac2db830ac53aa7daeeef043f",
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c20000-from347-end100000.jsonl": "a19204509baa3649cc42bdc7db79901ae32c32045dc80156c926d52eb71349a3",
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c320-from0-end100000.jsonl": "ce0c26e566b3dad306e177dea3fcdc005810e1943dd42665d99a827901ba3012",
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c320-from1900-end100000.jsonl": "f0a3cff3935b06bbc14a434f4843721d70b5b09f9702bffeb1297e6e54a5cb23",
+      "diagonal-partners-d4t0s0-42be83753ac5-3fddf280bebc-c320-from950-end100000.jsonl": "090353b5aa029571a5d0c0275ba15a0ea2b3a585007e118b20768c55fa62033f"
+    }
+  }
+}

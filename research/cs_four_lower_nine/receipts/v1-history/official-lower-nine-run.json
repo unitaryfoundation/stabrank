@@ -1,0 +1,17 @@
+{
+  "upstream_revision": "f705ca44a5cf5f73d588df9973a4eacf26a1f69b",
+  "wall_seconds": 1521.911,
+  "cpu_seconds": 5889.416,
+  "tier": "attested",
+  "files": {
+    "bounds/CS-m4-lower-9.json": "023170b9fce9e43d2241a0f4fab1e490b1d6615f281cc1b5e330551722366e3d",
+    "verify_challenge/cert_cs_four_lower_nine_attested.py": "49738a370bddd03e54b9280e71d02e9cd181b8eccdd46f234ccc2e71d455b01b",
+    "research/cs_four_lower_nine/verify_nine.py": "e10e99874adeb2140c43d3104b64720cc3376becedd9bbef30d46a436508f347",
+    "research/cs_four_lower_nine/sector_sources.py": "8fbd218ed9d5b198146f0713acbc25eb06ec5cafad1b7804ac9b9e86959c4f8f",
+    "research/cs_four_lower_nine/leaf_batches.py": "48afe09b0489d7d918f23e79a2fde630a3066b6600ddd30fca66c6fec7eb448c",
+    "research/cs_four_lower_nine/batches.json": "2843da295f4c83fbab65946678a3bfa5958006510a47ed01e970fafd005a330b",
+    "research/cs_four_lower_nine/assets/sources.json": "3089c2977f15031712eb4e8d9a7dfb07a041d54a6ad811ce7c850d52b80e31df",
+    "research/cs_four_lower_nine/dd/inputs.zip": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2",
+    "verify_challenge/stabrank_verify.py": "1063681a337ec396b29ac943ac3ad76c25660442bae98d7eaf9c967cf2847e1b"
+  }
+}

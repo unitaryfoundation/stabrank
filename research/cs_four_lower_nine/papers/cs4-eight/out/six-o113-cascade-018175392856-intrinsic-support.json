@@ -1,0 +1,17 @@
+{
+  "stage": "six-o113-cascade-018175392856-intrinsic",
+  "physical_case": "six-o113",
+  "complete_dictionary_by_affine_support_dimension": [
+    32,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "target_nonzero_coordinates": 48,
+  "capacity_of_six_distinct_columns": 6,
+  "rank_at_least_seven": true,
+  "dictionary_evidence": "six-o113-cascade-018175392856-intrinsic-graph.json"
+}

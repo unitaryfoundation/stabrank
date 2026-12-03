@@ -1,0 +1,15 @@
+{
+  "case": "d4t0s0",
+  "complete_maximal_census": 2741,
+  "directly_short_anchors": 1448,
+  "checked_anchors": 1293,
+  "checked_explicit_partners": 119688,
+  "nodes": 111541,
+  "clique_spans": 0,
+  "early_rows_incompatible": 2881,
+  "modular_hits": 0,
+  "prime": 786433,
+  "imaginary": 100025,
+  "sha256_relation": "3fddf280bebc6010c55547e520ccb0ac8a237e75a3cf397931648c528edc60d5",
+  "sha256_result": "8c8364d6b01663eed72fd0071af8a89caf62c450bda3d8359d146abf0253d683"
+}

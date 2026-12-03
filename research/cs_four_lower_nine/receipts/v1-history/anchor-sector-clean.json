@@ -1,0 +1,179 @@
+{
+  "copied_files": [
+    {
+      "path": "code/anchor_cut_gram_check.py",
+      "sha256": "3b7d7fe5efe4e1bf524c8c093f4eebdf06d76493d61732d889f033478fb52257"
+    },
+    {
+      "path": "code/anchor_global_interfaces.py",
+      "sha256": "1bfe4bc62bb741b8215125b058573e0d2388fd426133ce3091da7630e90a9866"
+    },
+    {
+      "path": "code/anchor_sector_conflicts.cpp",
+      "sha256": "90a24558bcc7572aa9cb2063f1ead25e7caac752186964a2d7786d21c9d2cf8f"
+    },
+    {
+      "path": "code/anchor_sector_conflicts.py",
+      "sha256": "a14760bd6d9cf778f85dd51c34681b535e8fe478fe0633e9faa9f9046c63b755"
+    },
+    {
+      "path": "code/anchor_sector_end.cpp",
+      "sha256": "51d230e673bb042e372afeb0a003accf1c151bbd843f21e4c1579ea4fdbdc48a"
+    },
+    {
+      "path": "code/anchor_sector_end.py",
+      "sha256": "811cf63c7dc4fde3e0e48b786d3f141100e5d45205552c58981da6c29c48e754"
+    },
+    {
+      "path": "code/anchor_sector_masks.py",
+      "sha256": "c939b7f5f3d45f8ecfe24329f5f8ae664cb7f5ac09b4de85840b2dbb14f827fc"
+    },
+    {
+      "path": "code/anchor_sector_orbit_mass.cpp",
+      "sha256": "411f6bd192e3b89d03ada2ebf4105b6654359c14ffc083297031ae08f2643aa8"
+    },
+    {
+      "path": "code/anchor_sector_partners.cpp",
+      "sha256": "a8b389b28d6ce00a78bb4b5b39d76db2302cc2f8f79fe78de7be29d64a5e91d5"
+    },
+    {
+      "path": "code/anchor_sector_raw.cpp",
+      "sha256": "4f237d8902f74cfa3939d45c18ecfb8f5bc230ca468388423f520d734de9a433"
+    },
+    {
+      "path": "code/anchor_sector_replay.cpp",
+      "sha256": "5b46fa4ec23dc4ea880c19c0e0b8a761cd9bd6836ff57798f58ddaedee237dd0"
+    },
+    {
+      "path": "code/anchor_sector_replay.py",
+      "sha256": "325a58b7173546ebd8d7c7951c259aff7e0651988e68be25c0571a117d9566d6"
+    },
+    {
+      "path": "code/anchor_sector_transfers.py",
+      "sha256": "53df17deada64934525f54c2a611566366a8dc8920921f63e6a8b71e83aa7573"
+    },
+    {
+      "path": "out/anchor-sector-d3t0s0-conflicts.json",
+      "sha256": "40a0d9c61b242f74308dcca87811c7158f024853e0e7ed117dac3303740256d7"
+    },
+    {
+      "path": "out/anchor-sector-d3t0s0-masks.json",
+      "sha256": "f687c19836e6ef711ca2d5db5648d96230a04482ab5937c0d928d993bd9f68a4"
+    },
+    {
+      "path": "out/anchor-sector-d3t0s0-mass.json",
+      "sha256": "3076029ffb72e1b9194e55e315e4412080b0fd4eb67802e79572dc8bab60c5b7"
+    },
+    {
+      "path": "out/anchor-sector-d3t0s0-raw.json",
+      "sha256": "8e9a99adb0a45ae108597fcc57e40c726c951768aad7050e66e71da04c437a30"
+    },
+    {
+      "path": "out/anchor-sector-d4t0s0-conflicts.json",
+      "sha256": "76fb2611f7cd26323b6cf5cde7598dc364e465272d72262e58ae5a8ceab35732"
+    },
+    {
+      "path": "out/anchor-sector-d4t0s0-masks.json",
+      "sha256": "06bd004628a32ac43ba3207e1da01a6178d475f6977ce2f7f5b7499964878a96"
+    },
+    {
+      "path": "out/anchor-sector-d4t0s0-mass.json",
+      "sha256": "6c527c464b00a5fa51090f15ff280eba9fac0f4a7d6011cd9b93fb2266a8ec46"
+    },
+    {
+      "path": "out/anchor-sector-d4t0s0-raw.json",
+      "sha256": "e3ab19dffd5a94fa2867a85a3ae884093abff7e781a6204b25a7c7bcf3407db4"
+    },
+    {
+      "path": "out/diagonal-d3t0s0-direct-four-leaves.npz",
+      "sha256": "e6d803c9f887abdae04c0b6f58bba0c68c7eda4a695e6ac860a0bb85333d3481"
+    },
+    {
+      "path": "out/diagonal-d3t0s0-ray-orbits-2e876690a7fc.tsv",
+      "sha256": "e6fde681afc9abe94b89c7e3c56115e763573eb9a30f0ee72c5ee1fb3ecfbde3"
+    },
+    {
+      "path": "out/diagonal-d3t0s0-terminal-orbits.jsonl",
+      "sha256": "19f5766dd67882f25ff3d651c8ccc09694277a43725a2e617d1c61af2dc773d4"
+    },
+    {
+      "path": "out/diagonal-d4t0s0-direct-four-leaves.npz",
+      "sha256": "c79a7a8f7f370ba22cc11255fdc20c363872ecb7fa95d0a95f7ea5e11672ea8e"
+    },
+    {
+      "path": "out/diagonal-d4t0s0-ray-orbits-42be83753ac5.tsv",
+      "sha256": "a2b809fe600f7e9d5b3261cdedca5c121891895d2888269fc75aaa7c33d4b178"
+    },
+    {
+      "path": "out/diagonal-d4t0s0-terminal-orbits.jsonl",
+      "sha256": "bdcb7573e2a5d47a53c031309fd52256f0e8c045b6ddc6a0fc27dff1657a09ce"
+    },
+    {
+      "path": "out/diagonal-leaves-rechecked-d3t0s0-6d9be6584c42.jsonl",
+      "sha256": "681a7b61a8251cfa85d35fadc17bb5c175a1b3e82f02d0287f1ccf6afda1ea2a"
+    },
+    {
+      "path": "out/diagonal-leaves-rechecked-d4t0s0-f9f62f216a53.jsonl",
+      "sha256": "4cb149dd20d4c9c936fe96125842f40efb66850acf3a32857242d6e2de34386e"
+    },
+    {
+      "path": "out/physical-two-code-census.json",
+      "sha256": "bb9f8c49b8bf5d011803cbe7bc849792c648f6a73c651fb6edf9891b672cc562"
+    },
+    {
+      "path": "out/review-projection-physical-rank-at-most-four.json",
+      "sha256": "1d4f241f516a0b53892a9d55863f23dc1c1aafb5746035e2909bff07d3c4ec76"
+    },
+    {
+      "path": "out/seven-full-symmetry-d3t0s0.bin",
+      "sha256": "b6df06e412c6aee2374bd446bbb6e61d5dc693d6d6bfd96d23c0665d2bf46e91"
+    },
+    {
+      "path": "out/seven-full-symmetry-d3t0s0.json",
+      "sha256": "821e729ae93b95f641fcd2f4003e751f255129ba5751248f004d897fd94a73b4"
+    },
+    {
+      "path": "out/seven-full-symmetry-d4t0s0.bin",
+      "sha256": "3e0a0381a21ba0e368753ecfb46a5c8bb27099b6d38a815880d3cca3fc59bb5e"
+    },
+    {
+      "path": "out/seven-full-symmetry-d4t0s0.json",
+      "sha256": "db0d2d81da5c9e7d201647c978482d266164703f1d2b7aef2172ec12bedda573"
+    },
+    {
+      "path": "out/seven-real-d3t0s0-2e876690a7fcc7.json",
+      "sha256": "4f49252a2cff7a5ede783c3c7dccbc98d56b02ba9a5a2210c8bcaf861dc70eff"
+    },
+    {
+      "path": "out/seven-real-d4t0s0-42be83753ac5c6.json",
+      "sha256": "bf443754efdeb7764fe4663f5d0e394b54a5a332157b2c4666fb634e9cae3b93"
+    },
+    {
+      "path": "out/seven-sector-d3t0s0.npz",
+      "sha256": "9e615dd7f94e84cdf40fa225b9c21f17aec5d1efb1fac7a22f44c8a7bd491ff2"
+    },
+    {
+      "path": "out/seven-sector-d4t0s0.npz",
+      "sha256": "2e5b4df028998384c49e8705bcf41b747d01761f036b52b0a86bd94d45d2181a"
+    },
+    {
+      "path": "out/shared-diagonal-terminal-witnesses.json",
+      "sha256": "f5721cb4a51cc62d26c717f168c58c392216986689d25fc5c3834c46f705aa37"
+    },
+    {
+      "path": "release_candidate/dd/inputs.zip",
+      "sha256": "f81c5b215300d74e3c6ef4c947460bbc1a629b1fbdaf1e1b267a11db858592f2"
+    }
+  ],
+  "empty_external_scratch": true,
+  "seven_qubit_signed_ray_counts": [
+    293752,
+    30224584
+  ],
+  "terminal_modular_hits": [
+    0,
+    0
+  ],
+  "direct_gaussian_obstructions": 12906,
+  "elapsed_seconds": 143.957
+}

@@ -1,0 +1,157 @@
+{
+  "registered_files": 409,
+  "transfer_provenance": {
+    "source_occurrences": {
+      "five-qubit child, signed physical lift checked": 730,
+      "explicit Clifford child": 9,
+      "five-qubit incidence": 11,
+      "existing certified six-qubit rank": 22
+    },
+    "distinct_signed_transfers": 516,
+    "distinct_32_amplitude_clifford_transfers": 9,
+    "direct_incidence_orbits": 30
+  },
+  "seven": {
+    "d1t2s0": {
+      "physical_signed_check": 5121,
+      "forbidden": 25858,
+      "allowed_rays_by_schmidt": [
+        16,
+        384,
+        0,
+        0
+      ],
+      "checked_distinct_pairs": 79800,
+      "surviving_pairs": 0
+    },
+    "d1t3s0": {
+      "physical_signed_check": 21505,
+      "forbidden": 11013,
+      "allowed_rays_by_schmidt": [
+        0,
+        0,
+        96,
+        0
+      ],
+      "checked_distinct_pairs": 4560,
+      "surviving_pairs": 0
+    },
+    "d0t4s0": {
+      "physical_signed_check": 21760,
+      "forbidden": 19411,
+      "allowed_rays_by_schmidt": [
+        1,
+        32,
+        0,
+        0
+      ],
+      "checked_distinct_pairs": 528,
+      "surviving_pairs": 0
+    },
+    "d0t4s1": {
+      "physical_signed_check": 87296,
+      "forbidden": 14094,
+      "allowed_rays_by_schmidt": [
+        128,
+        2048,
+        0,
+        0
+      ],
+      "checked_distinct_pairs": 2366400,
+      "surviving_pairs": 0
+    },
+    "d2t2s0": {
+      "physical_signed_check": 20485,
+      "forbidden": 14526,
+      "allowed_rays_by_schmidt": [
+        8,
+        896,
+        0,
+        0
+      ],
+      "checked_distinct_pairs": 408156,
+      "surviving_pairs": 0
+    }
+  },
+  "six": {
+    "110": {
+      "stage": "six-o110-cascade-d4ce02ec0e80-intrinsic",
+      "positive_five_qubit_sources": 46,
+      "signed_bans": 7587,
+      "remaining_rays": 0,
+      "target_nonzero": 64,
+      "support_histogram": {}
+    },
+    "113": {
+      "stage": "six-o113-cascade-018175392856-intrinsic",
+      "positive_five_qubit_sources": 49,
+      "signed_bans": 7987,
+      "remaining_rays": 32,
+      "target_nonzero": 48,
+      "support_histogram": {
+        "1": 32
+      }
+    },
+    "116": {
+      "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+      "positive_five_qubit_sources": 77,
+      "signed_bans": 4358,
+      "remaining_rays": 2180,
+      "target_nonzero": 56,
+      "support_histogram": {
+        "1": 64,
+        "2": 1060,
+        "4": 396,
+        "8": 364,
+        "16": 200,
+        "32": 48,
+        "64": 48
+      },
+      "four_seeds": 16780,
+      "expanded_four_seeds": 3791942,
+      "edges": 14280,
+      "triangles": 0
+    },
+    "124": {
+      "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+      "positive_five_qubit_sources": 49,
+      "signed_bans": 7500,
+      "remaining_rays": 64,
+      "target_nonzero": 64,
+      "support_histogram": {
+        "1": 64
+      }
+    },
+    "125": {
+      "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+      "positive_five_qubit_sources": 34,
+      "signed_bans": 7492,
+      "remaining_rays": 200,
+      "target_nonzero": 64,
+      "support_histogram": {
+        "1": 64,
+        "2": 128,
+        "8": 8
+      }
+    },
+    "126": {
+      "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+      "positive_five_qubit_sources": 69,
+      "signed_bans": 7975,
+      "remaining_rays": 0,
+      "target_nonzero": 64,
+      "support_histogram": {}
+    },
+    "135": {
+      "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+      "positive_five_qubit_sources": 133,
+      "signed_bans": 7920,
+      "remaining_rays": 64,
+      "target_nonzero": 48,
+      "support_histogram": {
+        "1": 64
+      }
+    }
+  },
+  "seconds": 27.149
+}

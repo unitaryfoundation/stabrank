@@ -1,0 +1,492 @@
+{
+  "four_mode": "cover",
+  "local_clifford_ids_verified_by_parent": [
+    43,
+    208,
+    211,
+    767,
+    820
+  ],
+  "six": {
+    "133": {
+      "signed_physical_measurements": [
+        16384,
+        69760
+      ],
+      "verified_symmetries": 3,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 478,
+      "sufficient_four_sources": 53,
+      "forbidden_signed": 7748,
+      "forbidden_sha256": "71eddc901a1761ea7b06e1a084b4a4f22104fe8331837ed1e1ed3b0c7afd3289",
+      "four_qubit_recomputed": 53,
+      "maximum_four_residue": 18,
+      "remaining_six_rays": 64,
+      "six_ray_support_dimensions": [
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_support": 48,
+      "maximum_combined_support": 5,
+      "seconds": 5.95
+    },
+    "139": {
+      "signed_physical_measurements": [
+        16384,
+        102400
+      ],
+      "verified_symmetries": 3,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 331,
+      "sufficient_four_sources": 44,
+      "forbidden_signed": 7532,
+      "forbidden_sha256": "db2d68d89b3f7a197d7eacad5ef09387deba63c44c2f82b1e786e026c73b07e3",
+      "four_qubit_recomputed": 44,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 64,
+      "six_ray_support_dimensions": [
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_support": 64,
+      "maximum_combined_support": 5,
+      "seconds": 6.007
+    },
+    "361": {
+      "signed_physical_measurements": [
+        20480,
+        41040
+      ],
+      "verified_symmetries": 3,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 470,
+      "sufficient_four_sources": 54,
+      "forbidden_signed": 7737,
+      "forbidden_sha256": "224849063ffd62d576dfbd91b56edcea26d5aebc8f978d3e95b7d37139b6b78d",
+      "four_qubit_recomputed": 54,
+      "maximum_four_residue": 25,
+      "remaining_six_rays": 64,
+      "six_ray_support_dimensions": [
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_support": 48,
+      "maximum_combined_support": 5,
+      "seconds": 6.031
+    },
+    "384": {
+      "signed_physical_measurements": [
+        20480,
+        66816
+      ],
+      "verified_symmetries": 5,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 257,
+      "sufficient_four_sources": 150,
+      "forbidden_signed": 5910,
+      "forbidden_sha256": "a3a96daee17501bf7fd363c50dd80baa77d77db952ad4f519519daa3f505b932",
+      "four_qubit_recomputed": 150,
+      "maximum_four_residue": 28,
+      "remaining_six_rays": 142,
+      "six_ray_support_dimensions": [
+        64,
+        11,
+        9,
+        18,
+        20,
+        20,
+        0
+      ],
+      "target_support": 35,
+      "sparse_span": "NO_SPAN 1925 1752",
+      "seconds": 22.265
+    },
+    "394": {
+      "signed_physical_measurements": [
+        20480,
+        99328
+      ],
+      "verified_symmetries": 3,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 631,
+      "sufficient_four_sources": 246,
+      "forbidden_signed": 7000,
+      "forbidden_sha256": "9c75df6ea1a6670a5ae088ab243f352235c8d37cc5ca6bfefce77af11c70de88",
+      "four_qubit_recomputed": 246,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 64,
+      "six_ray_support_dimensions": [
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_support": 64,
+      "maximum_combined_support": 5,
+      "seconds": 31.861
+    },
+    "842": {
+      "signed_physical_measurements": [
+        81936,
+        36928
+      ],
+      "verified_symmetries": 3,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 312,
+      "sufficient_four_sources": 48,
+      "forbidden_signed": 7587,
+      "forbidden_sha256": "69f03124ca5298a90da4a38bfada579ec9746c90052793a2109982b18c25eb1e",
+      "four_qubit_recomputed": 48,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 64,
+      "six_ray_support_dimensions": [
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_support": 64,
+      "maximum_combined_support": 5,
+      "seconds": 5.19
+    },
+    "848": {
+      "signed_physical_measurements": [
+        81936,
+        40960
+      ],
+      "verified_symmetries": 3,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 315,
+      "sufficient_four_sources": 51,
+      "forbidden_signed": 7612,
+      "forbidden_sha256": "e2f256b65ee03c5ada86b9f7a39e9356bd7a4459dce95b3628fd3650847adb17",
+      "four_qubit_recomputed": 51,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 64,
+      "six_ray_support_dimensions": [
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_support": 64,
+      "maximum_combined_support": 5,
+      "seconds": 6.199
+    },
+    "914": {
+      "signed_physical_measurements": [
+        86016,
+        16389
+      ],
+      "verified_symmetries": 5,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 233,
+      "sufficient_four_sources": 95,
+      "forbidden_signed": 5477,
+      "forbidden_sha256": "4468fd7edcf6f7cbc1a6694b4097c0efeee38adc3c978a0bb09410ef5c6d028c",
+      "four_qubit_recomputed": 95,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 300,
+      "six_ray_support_dimensions": [
+        64,
+        64,
+        46,
+        30,
+        96,
+        0,
+        0
+      ],
+      "target_support": 32,
+      "graph": {
+        "positive_three_qubit_codes": 80,
+        "distinct_projective_amplitudes": 80,
+        "expanded_codes": 8176,
+        "edges": 565,
+        "maximal_cliques": {
+          "1": 184,
+          "2": 454,
+          "3": 48,
+          "4": 1
+        }
+      },
+      "seconds": 17.252
+    },
+    "926": {
+      "signed_physical_measurements": [
+        86016,
+        17569
+      ],
+      "verified_symmetries": 6,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 268,
+      "sufficient_four_sources": 120,
+      "forbidden_signed": 5669,
+      "forbidden_sha256": "b6f0bc42ce6dac50a17fa7e497d7f6743c1acd851739c4a5713f8c4f4d728deb",
+      "four_qubit_recomputed": 120,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 158,
+      "six_ray_support_dimensions": [
+        64,
+        8,
+        24,
+        26,
+        28,
+        8,
+        0
+      ],
+      "target_support": 40,
+      "graph": {
+        "positive_three_qubit_codes": 106,
+        "distinct_projective_amplitudes": 106,
+        "expanded_codes": 5936,
+        "edges": 286,
+        "maximal_cliques": {
+          "1": 54,
+          "2": 218,
+          "3": 64
+        }
+      },
+      "seconds": 18.441
+    },
+    "930": {
+      "signed_physical_measurements": [
+        86016,
+        17824
+      ],
+      "verified_symmetries": 4,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 276,
+      "sufficient_four_sources": 164,
+      "forbidden_signed": 4951,
+      "forbidden_sha256": "6b786a66f88622c0678610da2fe15d903552fefd6aa6fe86834ab67f03a50735",
+      "four_qubit_recomputed": 164,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 293,
+      "six_ray_support_dimensions": [
+        64,
+        1,
+        8,
+        52,
+        82,
+        78,
+        8
+      ],
+      "target_support": 40,
+      "graph": {
+        "positive_three_qubit_codes": 743,
+        "distinct_projective_amplitudes": 742,
+        "expanded_codes": 743,
+        "edges": 1914,
+        "maximal_cliques": {
+          "1": 29,
+          "2": 1331,
+          "3": 342
+        }
+      },
+      "seconds": 32.328
+    },
+    "941": {
+      "signed_physical_measurements": [
+        86016,
+        33873
+      ],
+      "verified_symmetries": 3,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 280,
+      "sufficient_four_sources": 255,
+      "forbidden_signed": 3168,
+      "forbidden_sha256": "15cd86742454cc5b69c9371861d59c9d50d486300a3cf9bb7eb4a89278361c48",
+      "four_qubit_recomputed": 255,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 668,
+      "six_ray_support_dimensions": [
+        64,
+        9,
+        36,
+        111,
+        219,
+        153,
+        76
+      ],
+      "target_support": 64,
+      "graph": {
+        "positive_three_qubit_codes": 1789,
+        "distinct_projective_amplitudes": 1788,
+        "expanded_codes": 1789,
+        "edges": 1466,
+        "maximal_cliques": {
+          "1": 401,
+          "2": 1407,
+          "3": 27
+        }
+      },
+      "seconds": 65.016
+    },
+    "950": {
+      "signed_physical_measurements": [
+        86016,
+        41093
+      ],
+      "verified_symmetries": 4,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 354,
+      "sufficient_four_sources": 142,
+      "forbidden_signed": 5941,
+      "forbidden_sha256": "b6e32c1230a5c3e0f37e5492fbfcddcf7f8a636515431a3515dfcf8e0c3d7ae1",
+      "four_qubit_recomputed": 142,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 112,
+      "six_ray_support_dimensions": [
+        64,
+        32,
+        2,
+        2,
+        4,
+        8,
+        0
+      ],
+      "target_support": 48,
+      "sparse_span": "NO_SPAN 83 58",
+      "seconds": 19.045
+    },
+    "958": {
+      "signed_physical_measurements": [
+        86016,
+        42113
+      ],
+      "verified_symmetries": 4,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 317,
+      "sufficient_four_sources": 227,
+      "forbidden_signed": 4610,
+      "forbidden_sha256": "806c2f559fd79c50aaa0d47df0750a4e1dab9c39154eb1989a72a19a5ce47cb9",
+      "four_qubit_recomputed": 227,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 104,
+      "six_ray_support_dimensions": [
+        64,
+        0,
+        2,
+        2,
+        2,
+        14,
+        20
+      ],
+      "target_support": 40,
+      "sparse_span": "NO_SPAN 204 162",
+      "seconds": 30.381
+    },
+    "963": {
+      "signed_physical_measurements": [
+        86016,
+        42368
+      ],
+      "verified_symmetries": 2,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 327,
+      "sufficient_four_sources": 285,
+      "forbidden_signed": 3448,
+      "forbidden_sha256": "dc6fc69e09c6aa3589958535d30a8da1b1aa2c70dbe7ec31c32ebf5003d427d0",
+      "four_qubit_recomputed": 285,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 284,
+      "six_ray_support_dimensions": [
+        64,
+        2,
+        2,
+        13,
+        48,
+        86,
+        69
+      ],
+      "target_support": 40,
+      "graph": {
+        "positive_three_qubit_codes": 460,
+        "distinct_projective_amplitudes": 460,
+        "expanded_codes": 3520,
+        "edges": 807,
+        "maximal_cliques": {
+          "1": 85,
+          "2": 705,
+          "3": 53
+        }
+      },
+      "seconds": 50.458
+    },
+    "978": {
+      "signed_physical_measurements": [
+        86016,
+        99664
+      ],
+      "verified_symmetries": 2,
+      "antiunitary_symmetries": 0,
+      "original_four_sources": 183,
+      "sufficient_four_sources": 171,
+      "forbidden_signed": 2220,
+      "forbidden_sha256": "df2c45217fa7449dfa544f9103e48e68dd618c38ebbeed1d694788e062f2c15b",
+      "four_qubit_recomputed": 171,
+      "maximum_four_residue": 24,
+      "remaining_six_rays": 3868,
+      "six_ray_support_dimensions": [
+        64,
+        49,
+        159,
+        301,
+        820,
+        1425,
+        1050
+      ],
+      "target_support": 64,
+      "graph": {
+        "positive_three_qubit_codes": 1866,
+        "distinct_projective_amplitudes": 1865,
+        "expanded_codes": 14218,
+        "edges": 2160,
+        "maximal_cliques": {
+          "1": 2948,
+          "2": 2051,
+          "3": 61
+        }
+      },
+      "seconds": 100.903
+    }
+  },
+  "checked_base_dictionary": {
+    "complete_two_qubit_hyperplanes": 1500,
+    "signed_four_to_two_codes": 21420,
+    "signed_four_to_three_codes": 510,
+    "three_qubit_stabilizer_rays": 1080,
+    "four_qubit_stabilizer_rays": 36720
+  },
+  "controls": {
+    "unrestricted_two_qubit_dictionary": 60,
+    "planted_five_term_span": "MODULAR_CANDIDATE 4 1 0 1 2 3 4",
+    "six_independent_coordinates": "NO_SPAN 4 1",
+    "three_checker_accepts_basis_ray": true
+  },
+  "seconds": 164.483
+}

@@ -1,0 +1,25 @@
+{
+  "fixed_pair_indices": [
+    191,
+    1433
+  ],
+  "third_orbits_processed": 48,
+  "statuses": {
+    "no_fourth_nonbasis": 12,
+    "exact_clique_search": 36
+  },
+  "not_closed": [],
+  "all_modular_six_term_hits": 0,
+  "sources_sha256": {
+    "shared-diagonal-two-anchors-v2.json": "a30847ef0bd21faf96b1f9b6d2979fc78b6bdd2958156d38ce866500ce8ce9c9",
+    "shared-diagonal-ray-cover.npz": "02aaa3e6932f5e1a4df09ac85ef33d2a7caadbb1e1cf2478cb0f67d22008b0c2",
+    "shared-diagonal-fixed-two-remains-v3.json": "057a755e80dc76bb2d0e8b435fe81b9b0f58e86196b0876f27c8bb8b87193255",
+    "v3-physical-third.jsonl": "72ae0411d1fc2b2350681e02621a45cdf2042632ac82dbf2b5715ab3f6b69656",
+    "certified-v3.bin": "fefb062d83b8ceccefa324023b281e77e8a07269cb9fca969f2a3c11ccef796e",
+    "triple-v3.bin": "7bcaf15b6814227299e0b12da6f27bf943e926a540dc193fc5519707f0b25e47",
+    "quadruple-v1.bin": "122dffac87033fd8c57a62a5fd3a6348eed4f977b0fab0ba67686c8001e997bb",
+    "diagonal-triple-stream-three": "5efe749142637da5cab14e6dfbec0d9ca26c8e01054618297d230b0164eec7a5",
+    "diagonal-sparse-cliques-three": "669f0ffb63df505ee44e16a4a7edca6f05afbf7c632dfec5e299b908ff9a78c5",
+    "shared_diagonal_fixed_three.py": "8753f7ffa31060a096a5f5b6ef4ac3d13a4e252656645e9f1179a7735311f195"
+  }
+}

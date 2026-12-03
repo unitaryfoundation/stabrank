@@ -1,0 +1,266 @@
+{
+  "u0": "i^(x(y+z))",
+  "u1": "i^(xy+(1-x)z)",
+  "bit_order": "x low, y middle, z high",
+  "local_pairs": [
+    {
+      "rays": [
+        89,
+        1078
+      ],
+      "coefficients": [
+        "1 - I",
+        "I"
+      ],
+      "control_Z_eigenbits": [
+        0,
+        null
+      ]
+    },
+    {
+      "rays": [
+        91,
+        736
+      ],
+      "coefficients": [
+        "1 + I",
+        "-I"
+      ],
+      "control_Z_eigenbits": [
+        0,
+        null
+      ]
+    },
+    {
+      "rays": [
+        93,
+        958
+      ],
+      "coefficients": [
+        "1 + I",
+        "1"
+      ],
+      "control_Z_eigenbits": [
+        1,
+        null
+      ]
+    },
+    {
+      "rays": [
+        95,
+        696
+      ],
+      "coefficients": [
+        "1 - I",
+        "1"
+      ],
+      "control_Z_eigenbits": [
+        1,
+        null
+      ]
+    },
+    {
+      "rays": [
+        97,
+        626
+      ],
+      "coefficients": [
+        "1 - I",
+        "1"
+      ],
+      "control_Z_eigenbits": [
+        0,
+        null
+      ]
+    },
+    {
+      "rays": [
+        99,
+        676
+      ],
+      "coefficients": [
+        "1 + I",
+        "1"
+      ],
+      "control_Z_eigenbits": [
+        0,
+        null
+      ]
+    },
+    {
+      "rays": [
+        101,
+        572
+      ],
+      "coefficients": [
+        "1 + I",
+        "1"
+      ],
+      "control_Z_eigenbits": [
+        1,
+        null
+      ]
+    },
+    {
+      "rays": [
+        103,
+        570
+      ],
+      "coefficients": [
+        "-1 + I",
+        "1"
+      ],
+      "control_Z_eigenbits": [
+        1,
+        null
+      ]
+    },
+    {
+      "rays": [
+        249,
+        288
+      ],
+      "coefficients": [
+        "1",
+        "1"
+      ],
+      "control_Z_eigenbits": [
+        null,
+        null
+      ]
+    },
+    {
+      "rays": [
+        312,
+        354
+      ],
+      "coefficients": [
+        "1",
+        "1"
+      ],
+      "control_Z_eigenbits": [
+        0,
+        1
+      ]
+    },
+    {
+      "rays": [
+        515,
+        537
+      ],
+      "coefficients": [
+        "1",
+        "1"
+      ],
+      "control_Z_eigenbits": [
+        null,
+        null
+      ]
+    },
+    {
+      "rays": [
+        580,
+        594
+      ],
+      "coefficients": [
+        "1/2 - I/2",
+        "1/2 + I/2"
+      ],
+      "control_Z_eigenbits": [
+        null,
+        null
+      ]
+    },
+    {
+      "rays": [
+        602,
+        668
+      ],
+      "coefficients": [
+        "1/2 - I/2",
+        "1/2 + I/2"
+      ],
+      "control_Z_eigenbits": [
+        null,
+        null
+      ]
+    },
+    {
+      "rays": [
+        704,
+        982
+      ],
+      "coefficients": [
+        "1/2 - I/2",
+        "1/2 + I/2"
+      ],
+      "control_Z_eigenbits": [
+        null,
+        null
+      ]
+    },
+    {
+      "rays": [
+        728,
+        1054
+      ],
+      "coefficients": [
+        "1/2 - I/2",
+        "1/2 + I/2"
+      ],
+      "control_Z_eigenbits": [
+        null,
+        null
+      ]
+    }
+  ],
+  "three_qubit_quotient_line_counts": {
+    "1": 1050,
+    "2": 15
+  },
+  "sector_local_unsigned_orbits": [
+    23,
+    23
+  ],
+  "sector_local_unsigned_orbit_intersection": 0,
+  "minimum_double_triples": 16,
+  "number_of_token_types": 1518,
+  "branch_decompositions_before_Pauli_identification": 57600,
+  "sector_0_distinct_token_multisets_3_slices": 54000,
+  "sector_0_distinct_token_multisets_2_slices": 3840,
+  "sector_1_distinct_token_multisets_3_slices": 54000,
+  "sector_1_distinct_token_multisets_2_slices": 3840,
+  "paired_minimum_sectors": {
+    "6": {
+      "sector_0_submultisets": 57600,
+      "sector_1_submultisets": 57600,
+      "common": 0
+    },
+    "5": {
+      "sector_0_submultisets": 270000,
+      "sector_1_submultisets": 270000,
+      "common": 0
+    },
+    "4": {
+      "sector_0_submultisets": 438480,
+      "sector_1_submultisets": 438480,
+      "common": 0
+    },
+    "3": {
+      "sector_0_submultisets": 270992,
+      "sector_1_submultisets": 270992,
+      "common": 0
+    },
+    "2": {
+      "sector_0_submultisets": 40287,
+      "sector_1_submultisets": 40287,
+      "common": 0
+    },
+    "1": {
+      "sector_0_submultisets": 759,
+      "sector_1_submultisets": 759,
+      "common": 0
+    }
+  },
+  "maximum_matches": null
+}

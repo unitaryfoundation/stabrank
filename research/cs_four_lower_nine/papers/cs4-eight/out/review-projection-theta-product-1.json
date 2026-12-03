@@ -1,0 +1,22 @@
+{
+  "bloch": "0,3/5,4/5",
+  "two_copy_projectors": 9936,
+  "physical_generators": [
+    65541,
+    512,
+    1280
+  ],
+  "id": 1,
+  "generators": [
+    65541,
+    512,
+    1280
+  ],
+  "physical_four_copy_codes": 59616,
+  "file": "review-projection-local-theta-1.npz",
+  "good_five_to_three_representatives": 517,
+  "all_five_to_three_representatives": 807,
+  "physical_good_five_to_three": 273204,
+  "complete_check": "processed 4023 firsts, nonempty 12 edges 22 skipped 0 final leaves 0",
+  "returncode": 0
+}

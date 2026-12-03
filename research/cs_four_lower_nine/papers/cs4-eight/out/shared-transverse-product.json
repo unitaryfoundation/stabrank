@@ -1,0 +1,62 @@
+{
+  "physical_measured": 66816,
+  "three_qubit_core": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "three_qubit_rays": 1080,
+  "local_pair": [
+    6,
+    297
+  ],
+  "complex_coefficients": [
+    "2",
+    "1 - I"
+  ],
+  "minimal_right_triples": 16,
+  "right_pair_span_dimension_five": 120,
+  "left_three_flat_count": 380,
+  "size_distribution": {
+    "7": 6,
+    "5": 12,
+    "4": 336,
+    "6": 18,
+    "8": 8
+  },
+  "product_bridges_blocked_for_local_dimension_two_or_right_dimension_three": true,
+  "rank_three_four_categories": {
+    "too_few_right_terms": 2764,
+    "five_in_same_minimal_plane": 234
+  },
+  "surviving_three_four": []
+}

@@ -1,0 +1,1368 @@
+{
+  "orbit_command": "orbits 6488 physical signed codes 5585580 selected 5289396",
+  "single_symmetry_classes": 88,
+  "tested_classes": [
+    {
+      "measured": 2112,
+      "orbit": 48,
+      "signed_five_measurements": 2015,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2400,
+      "orbit": 288,
+      "signed_five_measurements": 2015,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2144,
+      "orbit": 48,
+      "signed_five_measurements": 2014,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2368,
+      "orbit": 288,
+      "signed_five_measurements": 2013,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 336,
+      "orbit": 288,
+      "signed_five_measurements": 2005,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1363,
+      "orbit": 288,
+      "signed_five_measurements": 2003,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 64,
+      "orbit": 24,
+      "signed_five_measurements": 2002,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2164,
+      "orbit": 288,
+      "signed_five_measurements": 2002,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2116,
+      "orbit": 288,
+      "signed_five_measurements": 2001,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2148,
+      "orbit": 288,
+      "signed_five_measurements": 2000,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2416,
+      "orbit": 288,
+      "signed_five_measurements": 1999,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2132,
+      "orbit": 288,
+      "signed_five_measurements": 1998,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 80,
+      "orbit": 48,
+      "signed_five_measurements": 1997,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2384,
+      "orbit": 288,
+      "signed_five_measurements": 1995,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1107,
+      "orbit": 48,
+      "signed_five_measurements": 1994,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1360,
+      "orbit": 288,
+      "signed_five_measurements": 1991,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2387,
+      "orbit": 288,
+      "signed_five_measurements": 1988,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 339,
+      "orbit": 288,
+      "signed_five_measurements": 1986,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 320,
+      "orbit": 144,
+      "signed_five_measurements": 1984,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2160,
+      "orbit": 48,
+      "signed_five_measurements": 1984,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1108,
+      "orbit": 288,
+      "signed_five_measurements": 1980,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 84,
+      "orbit": 288,
+      "signed_five_measurements": 1976,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2128,
+      "orbit": 48,
+      "signed_five_measurements": 1970,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2403,
+      "orbit": 288,
+      "signed_five_measurements": 1969,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2131,
+      "orbit": 48,
+      "signed_five_measurements": 1968,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2371,
+      "orbit": 288,
+      "signed_five_measurements": 1966,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1104,
+      "orbit": 48,
+      "signed_five_measurements": 1963,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1344,
+      "orbit": 144,
+      "signed_five_measurements": 1959,
+      "dictionary": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 2,
+      "five_span": ""
+    },
+    {
+      "measured": 2065,
+      "orbit": 24,
+      "signed_five_measurements": 1958,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2049,
+      "orbit": 24,
+      "signed_five_measurements": 1952,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2081,
+      "orbit": 24,
+      "signed_five_measurements": 1950,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1092,
+      "orbit": 144,
+      "signed_five_measurements": 1947,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2419,
+      "orbit": 288,
+      "signed_five_measurements": 1945,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2069,
+      "orbit": 36,
+      "signed_five_measurements": 1944,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2085,
+      "orbit": 36,
+      "signed_five_measurements": 1944,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2097,
+      "orbit": 24,
+      "signed_five_measurements": 1944,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 68,
+      "orbit": 144,
+      "signed_five_measurements": 1942,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1376,
+      "orbit": 144,
+      "signed_five_measurements": 1940,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2053,
+      "orbit": 36,
+      "signed_five_measurements": 1936,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 83,
+      "orbit": 48,
+      "signed_five_measurements": 1933,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1041,
+      "orbit": 24,
+      "signed_five_measurements": 1930,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2101,
+      "orbit": 36,
+      "signed_five_measurements": 1928,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1124,
+      "orbit": 144,
+      "signed_five_measurements": 1927,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 352,
+      "orbit": 144,
+      "signed_five_measurements": 1917,
+      "dictionary": [
+        0,
+        1,
+        0,
+        4,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 5,
+      "five_span": ""
+    },
+    {
+      "measured": 100,
+      "orbit": 144,
+      "signed_five_measurements": 1907,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1088,
+      "orbit": 24,
+      "signed_five_measurements": 1902,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 2163,
+      "orbit": 48,
+      "signed_five_measurements": 1902,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1120,
+      "orbit": 24,
+      "signed_five_measurements": 1900,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 96,
+      "orbit": 24,
+      "signed_five_measurements": 1892,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 1045,
+      "orbit": 36,
+      "signed_five_measurements": 1880,
+      "dictionary": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 0,
+      "five_span": ""
+    },
+    {
+      "measured": 355,
+      "orbit": 144,
+      "signed_five_measurements": 1869,
+      "dictionary": [
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 3,
+      "five_span": ""
+    },
+    {
+      "measured": 1379,
+      "orbit": 144,
+      "signed_five_measurements": 1852,
+      "dictionary": [
+        8,
+        1,
+        0,
+        5,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 12,
+      "five_span": ""
+    },
+    {
+      "measured": 2115,
+      "orbit": 48,
+      "signed_five_measurements": 1827,
+      "dictionary": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 4,
+      "five_span": ""
+    },
+    {
+      "measured": 2147,
+      "orbit": 48,
+      "signed_five_measurements": 1803,
+      "dictionary": [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 8,
+      "five_span": ""
+    },
+    {
+      "measured": 99,
+      "orbit": 24,
+      "signed_five_measurements": 1772,
+      "dictionary": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 4,
+      "five_span": ""
+    },
+    {
+      "measured": 1347,
+      "orbit": 144,
+      "signed_five_measurements": 1761,
+      "dictionary": [
+        8,
+        1,
+        1,
+        4,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 12,
+      "five_span": ""
+    },
+    {
+      "measured": 1040,
+      "orbit": 2,
+      "signed_five_measurements": 1752,
+      "dictionary": [
+        32,
+        64,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 96 96/0 4560/0 142880/320 3321960/29040 61124064/1304020"
+    },
+    {
+      "measured": 1056,
+      "orbit": 1,
+      "signed_five_measurements": 1752,
+      "dictionary": [
+        32,
+        64,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 96 96/0 4560/0 142880/320 3321960/29040 61124064/1304087"
+    },
+    {
+      "measured": 1072,
+      "orbit": 2,
+      "signed_five_measurements": 1752,
+      "dictionary": [
+        32,
+        64,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 96 96/0 4560/0 142880/320 3321960/29040 61124064/1304097"
+    },
+    {
+      "measured": 2048,
+      "orbit": 2,
+      "signed_five_measurements": 1752,
+      "dictionary": [
+        32,
+        64,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 96 96/0 4560/0 142880/320 3321960/29040 61124064/1304085"
+    },
+    {
+      "measured": 2064,
+      "orbit": 2,
+      "signed_five_measurements": 1752,
+      "dictionary": [
+        32,
+        64,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 96 96/0 4560/0 142880/320 3321960/29040 61124064/1304156"
+    },
+    {
+      "measured": 2080,
+      "orbit": 2,
+      "signed_five_measurements": 1752,
+      "dictionary": [
+        32,
+        64,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 96 96/0 4560/0 142880/320 3321960/29040 61124064/1304084"
+    },
+    {
+      "measured": 2096,
+      "orbit": 2,
+      "signed_five_measurements": 1752,
+      "dictionary": [
+        32,
+        64,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 96 96/0 4560/0 142880/320 3321960/29040 61124064/1304110"
+    },
+    {
+      "measured": 6160,
+      "orbit": 2,
+      "signed_five_measurements": 1752,
+      "dictionary": [
+        32,
+        64,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 96 96/0 4560/0 142880/320 3321960/29040 61124064/1304136"
+    },
+    {
+      "measured": 16,
+      "orbit": 2,
+      "signed_five_measurements": 1728,
+      "dictionary": [
+        32,
+        64,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 96 96/0 4560/0 142880/320 3321960/29040 61124064/1304101"
+    },
+    {
+      "measured": 1029,
+      "orbit": 18,
+      "signed_five_measurements": 1728,
+      "dictionary": [
+        0,
+        64,
+        70,
+        16,
+        0,
+        0
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": 32,
+      "five_span": ""
+    },
+    {
+      "measured": 3088,
+      "orbit": 2,
+      "signed_five_measurements": 1728,
+      "dictionary": [
+        32,
+        64,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 96 96/0 4560/0 142880/320 3321960/29040 61124064/1304084"
+    },
+    {
+      "measured": 323,
+      "orbit": 144,
+      "signed_five_measurements": 1714,
+      "dictionary": [
+        4,
+        2,
+        0,
+        33,
+        67,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 106 106/0 5565/0 192920/323 4967690/32549 101340876/1625587"
+    },
+    {
+      "measured": 1057,
+      "orbit": 12,
+      "signed_five_measurements": 1714,
+      "dictionary": [
+        0,
+        40,
+        22,
+        8,
+        0,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 70 70/0 2415/0 54740/110 916895/7779 12103014/275251"
+    },
+    {
+      "measured": 1061,
+      "orbit": 18,
+      "signed_five_measurements": 1696,
+      "dictionary": [
+        0,
+        32,
+        76,
+        32,
+        0,
+        0
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": 32,
+      "five_span": ""
+    },
+    {
+      "measured": 1025,
+      "orbit": 12,
+      "signed_five_measurements": 1606,
+      "dictionary": [
+        0,
+        12,
+        28,
+        40,
+        40,
+        0
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": 12,
+      "five_span": "MODULAR_CANDIDATE 0 5 51 89 113"
+    },
+    {
+      "measured": 1123,
+      "orbit": 24,
+      "signed_five_measurements": 1582,
+      "dictionary": [
+        8,
+        22,
+        36,
+        46,
+        8,
+        0
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": 12,
+      "five_span": "MODULAR_CANDIDATE 0 30 75 99 115"
+    },
+    {
+      "measured": 17,
+      "orbit": 24,
+      "signed_five_measurements": 1428,
+      "dictionary": [
+        0,
+        32,
+        32,
+        0,
+        64,
+        16
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": 32,
+      "five_span": ""
+    },
+    {
+      "measured": 21,
+      "orbit": 36,
+      "signed_five_measurements": 1400,
+      "dictionary": [
+        0,
+        32,
+        4,
+        18,
+        40,
+        0
+      ],
+      "complex_lower_six": true,
+      "modular_span_dimension": 32,
+      "five_span": "NO_FIVE_TERM_SPAN 94 94/0 4371/0 134044/4 3049501/368 54891018/17575"
+    },
+    {
+      "measured": 1091,
+      "orbit": 24,
+      "signed_five_measurements": 1167,
+      "dictionary": [
+        16,
+        20,
+        62,
+        100,
+        144,
+        32
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": null,
+      "five_span": ""
+    },
+    {
+      "measured": 1,
+      "orbit": 12,
+      "signed_five_measurements": 1025,
+      "dictionary": [
+        0,
+        16,
+        480,
+        4480,
+        15360,
+        16384
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": null,
+      "five_span": ""
+    },
+    {
+      "measured": 67,
+      "orbit": 24,
+      "signed_five_measurements": 1025,
+      "dictionary": [
+        16,
+        480,
+        4480,
+        15360,
+        16384,
+        0
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": null,
+      "five_span": ""
+    },
+    {
+      "measured": 33,
+      "orbit": 12,
+      "signed_five_measurements": 756,
+      "dictionary": [
+        0,
+        80,
+        664,
+        2254,
+        2664,
+        672
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": null,
+      "five_span": ""
+    },
+    {
+      "measured": 37,
+      "orbit": 18,
+      "signed_five_measurements": 560,
+      "dictionary": [
+        0,
+        128,
+        472,
+        2636,
+        3360,
+        1280
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": null,
+      "five_span": ""
+    },
+    {
+      "measured": 5,
+      "orbit": 18,
+      "signed_five_measurements": 308,
+      "dictionary": [
+        0,
+        224,
+        2984,
+        16912,
+        42448,
+        38016
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": null,
+      "five_span": ""
+    },
+    {
+      "measured": 48,
+      "orbit": 2,
+      "signed_five_measurements": 96,
+      "dictionary": [
+        32,
+        1264,
+        15220,
+        91544,
+        248032,
+        232448
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": null,
+      "five_span": ""
+    },
+    {
+      "measured": 1024,
+      "orbit": 1,
+      "signed_five_measurements": 96,
+      "dictionary": [
+        32,
+        1264,
+        15220,
+        91544,
+        248032,
+        232448
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": null,
+      "five_span": ""
+    },
+    {
+      "measured": 4128,
+      "orbit": 1,
+      "signed_five_measurements": 96,
+      "dictionary": [
+        32,
+        1264,
+        15220,
+        91544,
+        248032,
+        232448
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": null,
+      "five_span": ""
+    },
+    {
+      "measured": 6144,
+      "orbit": 2,
+      "signed_five_measurements": 96,
+      "dictionary": [
+        32,
+        1264,
+        15220,
+        91544,
+        248032,
+        232448
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": null,
+      "five_span": ""
+    },
+    {
+      "measured": 6176,
+      "orbit": 2,
+      "signed_five_measurements": 96,
+      "dictionary": [
+        32,
+        1264,
+        15220,
+        91544,
+        248032,
+        232448
+      ],
+      "complex_lower_six": false,
+      "modular_span_dimension": null,
+      "five_span": ""
+    }
+  ],
+  "six_qubit_forbidden": 7975,
+  "four_ids": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic-ids.txt"
+}

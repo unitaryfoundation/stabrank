@@ -1,0 +1,4 @@
+OK    CS-m4-lower-9.json
+      note: attested: the certificate must re-run the declared number of batches from scratch and only hash the rest; say in notes what completeness rests on
+
+1 of 1 valid

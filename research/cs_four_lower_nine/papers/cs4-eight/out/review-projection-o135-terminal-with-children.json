@@ -1,0 +1,1818 @@
+{
+  "physical_signed_generators": [
+    16384,
+    70784
+  ],
+  "physical_group": [
+    0,
+    16384,
+    70784,
+    87168
+  ],
+  "physical_selected_coordinates": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175
+  ],
+  "source": "six-o135-cascade-6858b87452a8-intrinsic.json",
+  "source_positive_representatives": 133,
+  "verified_clifford_or_anti": [
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "signed_forbidden": 7920,
+  "sha256_signed_forbidden": "06116b7c51dbdbd267adc7ae7ed7c2faea905c3fe751cfa47206cffcaa70e516",
+  "exhaustive_rref_level_counts": [
+    1,
+    270,
+    3478,
+    11536,
+    10438,
+    2016,
+    64
+  ],
+  "remaining_supports": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "nonzero_target_support": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    60,
+    61,
+    62,
+    63
+  ],
+  "rank_at_least_seven": true,
+  "four_rank_five_planes": [
+    20807,
+    4990423
+  ],
+  "rechecked_five_children": [
+    {
+      "physical_logical_positive": 548,
+      "complete_fiveq_subgroups": [
+        1,
+        58,
+        109,
+        16,
+        0,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 3616,
+      "complete_fiveq_subgroups": [
+        1,
+        64,
+        212,
+        129,
+        16,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 3663,
+      "complete_fiveq_subgroups": [
+        1,
+        66,
+        189,
+        54,
+        2,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 576,
+      "complete_fiveq_subgroups": [
+        1,
+        74,
+        194,
+        81,
+        3,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 2371,
+      "complete_fiveq_subgroups": [
+        1,
+        74,
+        208,
+        77,
+        3,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 2584,
+      "complete_fiveq_subgroups": [
+        1,
+        76,
+        281,
+        159,
+        12,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 2596,
+      "complete_fiveq_subgroups": [
+        1,
+        76,
+        232,
+        104,
+        8,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 2576,
+      "complete_fiveq_subgroups": [
+        1,
+        77,
+        189,
+        33,
+        0,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 64,
+      "complete_fiveq_subgroups": [
+        1,
+        79,
+        247,
+        77,
+        4,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 2620,
+      "complete_fiveq_subgroups": [
+        1,
+        79,
+        166,
+        25,
+        0,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 2308,
+      "complete_fiveq_subgroups": [
+        1,
+        83,
+        262,
+        115,
+        8,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 612,
+      "complete_fiveq_subgroups": [
+        1,
+        84,
+        383,
+        307,
+        25,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 2635,
+      "complete_fiveq_subgroups": [
+        1,
+        85,
+        401,
+        350,
+        25,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 1288,
+      "complete_fiveq_subgroups": [
+        1,
+        88,
+        262,
+        109,
+        8,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 2639,
+      "complete_fiveq_subgroups": [
+        1,
+        90,
+        310,
+        136,
+        9,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 580,
+      "complete_fiveq_subgroups": [
+        1,
+        97,
+        537,
+        677,
+        125,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 2627,
+      "complete_fiveq_subgroups": [
+        1,
+        97,
+        383,
+        275,
+        19,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 100,
+      "complete_fiveq_subgroups": [
+        1,
+        98,
+        640,
+        695,
+        101,
+        1
+      ],
+      "finite_check": "outside full mod12289 span of rank 1"
+    },
+    {
+      "physical_logical_positive": 512,
+      "complete_fiveq_subgroups": [
+        1,
+        100,
+        295,
+        86,
+        4,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 2647,
+      "complete_fiveq_subgroups": [
+        1,
+        105,
+        349,
+        180,
+        15,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 2115,
+      "complete_fiveq_subgroups": [
+        1,
+        106,
+        477,
+        420,
+        67,
+        1
+      ],
+      "finite_check": "outside full mod12289 span of rank 1"
+    },
+    {
+      "physical_logical_positive": 1608,
+      "complete_fiveq_subgroups": [
+        1,
+        107,
+        427,
+        327,
+        39,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 3648,
+      "complete_fiveq_subgroups": [
+        1,
+        107,
+        437,
+        298,
+        18,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 627,
+      "complete_fiveq_subgroups": [
+        1,
+        113,
+        450,
+        264,
+        27,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 3651,
+      "complete_fiveq_subgroups": [
+        1,
+        114,
+        589,
+        681,
+        125,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 2123,
+      "complete_fiveq_subgroups": [
+        1,
+        115,
+        503,
+        398,
+        66,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 595,
+      "complete_fiveq_subgroups": [
+        1,
+        117,
+        580,
+        604,
+        101,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 1615,
+      "complete_fiveq_subgroups": [
+        1,
+        118,
+        494,
+        348,
+        40,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 1604,
+      "complete_fiveq_subgroups": [
+        1,
+        121,
+        574,
+        330,
+        29,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 611,
+      "complete_fiveq_subgroups": [
+        1,
+        123,
+        762,
+        1264,
+        497,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 2"
+    },
+    {
+      "physical_logical_positive": 3585,
+      "complete_fiveq_subgroups": [
+        1,
+        124,
+        695,
+        996,
+        285,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 549,
+      "complete_fiveq_subgroups": [
+        1,
+        125,
+        689,
+        982,
+        284,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 2628,
+      "complete_fiveq_subgroups": [
+        1,
+        125,
+        667,
+        873,
+        214,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 517,
+      "complete_fiveq_subgroups": [
+        1,
+        127,
+        643,
+        689,
+        125,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 328,
+      "complete_fiveq_subgroups": [
+        1,
+        129,
+        707,
+        498,
+        50,
+        1
+      ],
+      "finite_check": "outside full mod12289 span of rank 1"
+    },
+    {
+      "physical_logical_positive": 1320,
+      "complete_fiveq_subgroups": [
+        1,
+        129,
+        709,
+        715,
+        134,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 1600,
+      "complete_fiveq_subgroups": [
+        1,
+        133,
+        758,
+        744,
+        100,
+        1
+      ],
+      "finite_check": "outside full mod12289 span of rank 1"
+    },
+    {
+      "physical_logical_positive": 1544,
+      "complete_fiveq_subgroups": [
+        1,
+        140,
+        793,
+        633,
+        118,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 1580,
+      "complete_fiveq_subgroups": [
+        1,
+        140,
+        793,
+        633,
+        118,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 68,
+      "complete_fiveq_subgroups": [
+        1,
+        143,
+        967,
+        1224,
+        279,
+        6
+      ],
+      "finite_check": "outside full mod12289 span of rank 6"
+    },
+    {
+      "physical_logical_positive": 545,
+      "complete_fiveq_subgroups": [
+        1,
+        143,
+        786,
+        902,
+        214,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 2072,
+      "complete_fiveq_subgroups": [
+        1,
+        143,
+        840,
+        1140,
+        376,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 2564,
+      "complete_fiveq_subgroups": [
+        1,
+        144,
+        683,
+        325,
+        24,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 583,
+      "complete_fiveq_subgroups": [
+        1,
+        145,
+        714,
+        782,
+        166,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 3597,
+      "complete_fiveq_subgroups": [
+        1,
+        145,
+        876,
+        1148,
+        376,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 2569,
+      "complete_fiveq_subgroups": [
+        1,
+        147,
+        823,
+        907,
+        215,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 2379,
+      "complete_fiveq_subgroups": [
+        1,
+        148,
+        756,
+        646,
+        102,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 2376,
+      "complete_fiveq_subgroups": [
+        1,
+        151,
+        824,
+        1020,
+        286,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 2655,
+      "complete_fiveq_subgroups": [
+        1,
+        151,
+        914,
+        784,
+        108,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 75,
+      "complete_fiveq_subgroups": [
+        1,
+        157,
+        1105,
+        1114,
+        154,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 107,
+      "complete_fiveq_subgroups": [
+        1,
+        158,
+        1004,
+        893,
+        122,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 339,
+      "complete_fiveq_subgroups": [
+        1,
+        158,
+        1136,
+        1509,
+        509,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 2"
+    },
+    {
+      "physical_logical_positive": 561,
+      "complete_fiveq_subgroups": [
+        1,
+        159,
+        865,
+        830,
+        168,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 2561,
+      "complete_fiveq_subgroups": [
+        1,
+        159,
+        747,
+        552,
+        81,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 324,
+      "complete_fiveq_subgroups": [
+        1,
+        160,
+        806,
+        790,
+        166,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 516,
+      "complete_fiveq_subgroups": [
+        1,
+        160,
+        874,
+        733,
+        134,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 592,
+      "complete_fiveq_subgroups": [
+        1,
+        163,
+        919,
+        1036,
+        285,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 2060,
+      "complete_fiveq_subgroups": [
+        1,
+        164,
+        847,
+        387,
+        32,
+        0
+      ],
+      "finite_check": "empty dictionary"
+    },
+    {
+      "physical_logical_positive": 96,
+      "complete_fiveq_subgroups": [
+        1,
+        165,
+        1596,
+        1860,
+        327,
+        6
+      ],
+      "finite_check": "outside full mod12289 span of rank 6"
+    },
+    {
+      "physical_logical_positive": 532,
+      "complete_fiveq_subgroups": [
+        1,
+        165,
+        991,
+        1159,
+        376,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 608,
+      "complete_fiveq_subgroups": [
+        1,
+        165,
+        934,
+        862,
+        171,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 2057,
+      "complete_fiveq_subgroups": [
+        1,
+        165,
+        975,
+        1064,
+        286,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 513,
+      "complete_fiveq_subgroups": [
+        1,
+        166,
+        1052,
+        1361,
+        501,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 5"
+    },
+    {
+      "physical_logical_positive": 2624,
+      "complete_fiveq_subgroups": [
+        1,
+        168,
+        901,
+        1132,
+        376,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 529,
+      "complete_fiveq_subgroups": [
+        1,
+        170,
+        1077,
+        989,
+        172,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 2049,
+      "complete_fiveq_subgroups": [
+        1,
+        171,
+        1070,
+        1188,
+        376,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 261,
+      "complete_fiveq_subgroups": [
+        1,
+        172,
+        1055,
+        1320,
+        496,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 0"
+    },
+    {
+      "physical_logical_positive": 1545,
+      "complete_fiveq_subgroups": [
+        1,
+        173,
+        1165,
+        1318,
+        387,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 3592,
+      "complete_fiveq_subgroups": [
+        1,
+        175,
+        1188,
+        1485,
+        512,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 2"
+    },
+    {
+      "physical_logical_positive": 1549,
+      "complete_fiveq_subgroups": [
+        1,
+        178,
+        1129,
+        1377,
+        500,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 3"
+    },
+    {
+      "physical_logical_positive": 1280,
+      "complete_fiveq_subgroups": [
+        1,
+        182,
+        1186,
+        1121,
+        230,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 1537,
+      "complete_fiveq_subgroups": [
+        1,
+        182,
+        1440,
+        1993,
+        618,
+        35
+      ],
+      "finite_check": "no-five 0 0 3 96 1531"
+    },
+    {
+      "physical_logical_positive": 2573,
+      "complete_fiveq_subgroups": [
+        1,
+        182,
+        1215,
+        1408,
+        400,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 2313,
+      "complete_fiveq_subgroups": [
+        1,
+        187,
+        1101,
+        1089,
+        285,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 2565,
+      "complete_fiveq_subgroups": [
+        1,
+        191,
+        1187,
+        1029,
+        218,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 3584,
+      "complete_fiveq_subgroups": [
+        1,
+        192,
+        1206,
+        1045,
+        222,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 1540,
+      "complete_fiveq_subgroups": [
+        1,
+        194,
+        1564,
+        1224,
+        190,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 71,
+      "complete_fiveq_subgroups": [
+        1,
+        195,
+        1433,
+        1597,
+        323,
+        7
+      ],
+      "finite_check": "outside full mod12289 span of rank 7"
+    },
+    {
+      "physical_logical_positive": 615,
+      "complete_fiveq_subgroups": [
+        1,
+        197,
+        1152,
+        1066,
+        285,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 2305,
+      "complete_fiveq_subgroups": [
+        1,
+        199,
+        1202,
+        1125,
+        288,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 2644,
+      "complete_fiveq_subgroups": [
+        1,
+        200,
+        1105,
+        874,
+        165,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 91,
+      "complete_fiveq_subgroups": [
+        1,
+        202,
+        1770,
+        2077,
+        573,
+        33
+      ],
+      "finite_check": "no-five 0 0 0 0 28"
+    },
+    {
+      "physical_logical_positive": 264,
+      "complete_fiveq_subgroups": [
+        1,
+        203,
+        2521,
+        2882,
+        372,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 2589,
+      "complete_fiveq_subgroups": [
+        1,
+        203,
+        1610,
+        1785,
+        531,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 2"
+    },
+    {
+      "physical_logical_positive": 256,
+      "complete_fiveq_subgroups": [
+        1,
+        204,
+        1691,
+        1381,
+        214,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 2631,
+      "complete_fiveq_subgroups": [
+        1,
+        204,
+        1260,
+        1161,
+        290,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 260,
+      "complete_fiveq_subgroups": [
+        1,
+        207,
+        1545,
+        1579,
+        512,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 5"
+    },
+    {
+      "physical_logical_positive": 2312,
+      "complete_fiveq_subgroups": [
+        1,
+        209,
+        1314,
+        918,
+        148,
+        4
+      ],
+      "finite_check": "outside full mod12289 span of rank 4"
+    },
+    {
+      "physical_logical_positive": 2581,
+      "complete_fiveq_subgroups": [
+        1,
+        209,
+        1214,
+        731,
+        86,
+        2
+      ],
+      "finite_check": "outside full mod12289 span of rank 2"
+    },
+    {
+      "physical_logical_positive": 2112,
+      "complete_fiveq_subgroups": [
+        1,
+        211,
+        1298,
+        1188,
+        296,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 273,
+      "complete_fiveq_subgroups": [
+        1,
+        214,
+        1856,
+        2402,
+        533,
+        14
+      ],
+      "finite_check": "outside full mod12289 span of rank 10"
+    },
+    {
+      "physical_logical_positive": 1541,
+      "complete_fiveq_subgroups": [
+        1,
+        214,
+        1806,
+        2364,
+        667,
+        36
+      ],
+      "finite_check": "no-five 0 0 3 100 1714"
+    },
+    {
+      "physical_logical_positive": 344,
+      "complete_fiveq_subgroups": [
+        1,
+        215,
+        1675,
+        2098,
+        590,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 0"
+    },
+    {
+      "physical_logical_positive": 320,
+      "complete_fiveq_subgroups": [
+        1,
+        216,
+        1602,
+        1705,
+        413,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 347,
+      "complete_fiveq_subgroups": [
+        1,
+        218,
+        1670,
+        1916,
+        550,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 5"
+    },
+    {
+      "physical_logical_positive": 2632,
+      "complete_fiveq_subgroups": [
+        1,
+        221,
+        1355,
+        1116,
+        285,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 2120,
+      "complete_fiveq_subgroups": [
+        1,
+        223,
+        1428,
+        1188,
+        290,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 1611,
+      "complete_fiveq_subgroups": [
+        1,
+        236,
+        1557,
+        1276,
+        379,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 2652,
+      "complete_fiveq_subgroups": [
+        1,
+        245,
+        1860,
+        1559,
+        324,
+        8
+      ],
+      "finite_check": "outside full mod12289 span of rank 8"
+    },
+    {
+      "physical_logical_positive": 624,
+      "complete_fiveq_subgroups": [
+        1,
+        247,
+        1722,
+        1505,
+        501,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 5"
+    },
+    {
+      "physical_logical_positive": 528,
+      "complete_fiveq_subgroups": [
+        1,
+        252,
+        2273,
+        2273,
+        572,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 3"
+    },
+    {
+      "physical_logical_positive": 296,
+      "complete_fiveq_subgroups": [
+        1,
+        255,
+        3363,
+        4161,
+        868,
+        20
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 2324,
+      "complete_fiveq_subgroups": [
+        1,
+        261,
+        2226,
+        2724,
+        992,
+        64
+      ],
+      "finite_check": "no-five 0 0 64 3918 126547"
+    },
+    {
+      "physical_logical_positive": 257,
+      "complete_fiveq_subgroups": [
+        1,
+        263,
+        2787,
+        3587,
+        864,
+        28
+      ],
+      "finite_check": "outside full mod12289 span of rank 19"
+    },
+    {
+      "physical_logical_positive": 281,
+      "complete_fiveq_subgroups": [
+        1,
+        263,
+        2963,
+        3740,
+        794,
+        24
+      ],
+      "finite_check": "outside full mod12289 span of rank 18"
+    },
+    {
+      "physical_logical_positive": 3660,
+      "complete_fiveq_subgroups": [
+        1,
+        267,
+        1954,
+        1446,
+        384,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 1612,
+      "complete_fiveq_subgroups": [
+        1,
+        270,
+        2035,
+        1548,
+        386,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 2612,
+      "complete_fiveq_subgroups": [
+        1,
+        272,
+        2887,
+        3495,
+        800,
+        28
+      ],
+      "finite_check": "no-five 0 0 0 6 185"
+    },
+    {
+      "physical_logical_positive": 1536,
+      "complete_fiveq_subgroups": [
+        1,
+        283,
+        3299,
+        3115,
+        524,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 12"
+    },
+    {
+      "physical_logical_positive": 1548,
+      "complete_fiveq_subgroups": [
+        1,
+        288,
+        2939,
+        2686,
+        596,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 1"
+    },
+    {
+      "physical_logical_positive": 1576,
+      "complete_fiveq_subgroups": [
+        1,
+        288,
+        2939,
+        2686,
+        596,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 4"
+    },
+    {
+      "physical_logical_positive": 72,
+      "complete_fiveq_subgroups": [
+        1,
+        301,
+        2934,
+        3740,
+        830,
+        25
+      ],
+      "finite_check": "outside full mod12289 span of rank 19"
+    },
+    {
+      "physical_logical_positive": 1603,
+      "complete_fiveq_subgroups": [
+        1,
+        311,
+        2817,
+        2403,
+        514,
+        18
+      ],
+      "finite_check": "outside full mod12289 span of rank 17"
+    },
+    {
+      "physical_logical_positive": 544,
+      "complete_fiveq_subgroups": [
+        1,
+        318,
+        3000,
+        2505,
+        470,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 12"
+    },
+    {
+      "physical_logical_positive": 88,
+      "complete_fiveq_subgroups": [
+        1,
+        320,
+        4243,
+        6241,
+        1664,
+        69
+      ],
+      "finite_check": "no-five 0 0 22 1595 60009"
+    },
+    {
+      "physical_logical_positive": 2368,
+      "complete_fiveq_subgroups": [
+        1,
+        328,
+        2938,
+        2047,
+        525,
+        32
+      ],
+      "finite_check": "no-five 0 0 0 0 3"
+    },
+    {
+      "physical_logical_positive": 2560,
+      "complete_fiveq_subgroups": [
+        1,
+        333,
+        3586,
+        3864,
+        1042,
+        48
+      ],
+      "finite_check": "no-five 0 0 8 366 8329"
+    },
+    {
+      "physical_logical_positive": 2580,
+      "complete_fiveq_subgroups": [
+        1,
+        333,
+        3216,
+        2424,
+        466,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 336,
+      "complete_fiveq_subgroups": [
+        1,
+        344,
+        3767,
+        3273,
+        723,
+        37
+      ],
+      "finite_check": "no-five 0 0 2 68 1184"
+    },
+    {
+      "physical_logical_positive": 99,
+      "complete_fiveq_subgroups": [
+        1,
+        350,
+        4500,
+        5865,
+        1512,
+        76
+      ],
+      "finite_check": "no-five 0 0 66 4799 174594"
+    },
+    {
+      "physical_logical_positive": 104,
+      "complete_fiveq_subgroups": [
+        1,
+        374,
+        3996,
+        3764,
+        686,
+        16
+      ],
+      "finite_check": "no-five 0 0 1 13 78"
+    },
+    {
+      "physical_logical_positive": 103,
+      "complete_fiveq_subgroups": [
+        1,
+        378,
+        4706,
+        4644,
+        1059,
+        47
+      ],
+      "finite_check": "no-five 0 0 9 404 9280"
+    },
+    {
+      "physical_logical_positive": 2056,
+      "complete_fiveq_subgroups": [
+        1,
+        382,
+        4624,
+        4707,
+        1046,
+        48
+      ],
+      "finite_check": "no-five 0 0 0 12 737"
+    },
+    {
+      "physical_logical_positive": 2604,
+      "complete_fiveq_subgroups": [
+        1,
+        437,
+        5866,
+        3967,
+        558,
+        16
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 579,
+      "complete_fiveq_subgroups": [
+        1,
+        454,
+        6316,
+        5384,
+        1014,
+        46
+      ],
+      "finite_check": "no-five 0 0 2 87 1981"
+    },
+    {
+      "physical_logical_positive": 1607,
+      "complete_fiveq_subgroups": [
+        1,
+        458,
+        6584,
+        5746,
+        1066,
+        43
+      ],
+      "finite_check": "no-five 0 0 5 204 4148"
+    },
+    {
+      "physical_logical_positive": 2568,
+      "complete_fiveq_subgroups": [
+        1,
+        468,
+        9060,
+        12379,
+        2592,
+        86
+      ],
+      "finite_check": "outside full mod12289 span of rank 16"
+    },
+    {
+      "physical_logical_positive": 312,
+      "complete_fiveq_subgroups": [
+        1,
+        472,
+        8353,
+        11344,
+        2166,
+        52
+      ],
+      "finite_check": "no-five 0 0 0 37 2314"
+    },
+    {
+      "physical_logical_positive": 2048,
+      "complete_fiveq_subgroups": [
+        1,
+        513,
+        8833,
+        8185,
+        1240,
+        48
+      ],
+      "finite_check": "no-five 0 0 0 12 704"
+    },
+    {
+      "physical_logical_positive": 323,
+      "complete_fiveq_subgroups": [
+        1,
+        579,
+        12041,
+        16086,
+        3371,
+        108
+      ],
+      "finite_check": "no-five 0 0 47 5396 323524"
+    },
+    {
+      "physical_logical_positive": 2636,
+      "complete_fiveq_subgroups": [
+        1,
+        615,
+        12361,
+        10146,
+        1206,
+        42
+      ],
+      "finite_check": "no-five 0 0 0 0 138"
+    },
+    {
+      "physical_logical_positive": 560,
+      "complete_fiveq_subgroups": [
+        1,
+        684,
+        16323,
+        18974,
+        3162,
+        116
+      ],
+      "finite_check": "no-five 0 0 48 6162 403513"
+    },
+    {
+      "physical_logical_positive": 564,
+      "complete_fiveq_subgroups": [
+        1,
+        684,
+        16323,
+        18974,
+        3162,
+        116
+      ],
+      "finite_check": "no-five 0 0 48 6152 402417"
+    }
+  ],
+  "seconds": 5.352
+}

@@ -1,0 +1,11 @@
+{
+  "sha256": "31352e88d18675bdde1870974669d3a62686d56f7bdedc5c112ac88f2928f7be",
+  "independent_triples": 33300,
+  "hyperplanes": 1500,
+  "maximum_normal_coefficient": 5,
+  "exact_four_to_two_projector_charts": 21420,
+  "distinct_four_qubit_rays": 36720,
+  "maximum_target_component": 12,
+  "signed_dot_absolute_bound": 184320,
+  "runtime_seconds": 3.061
+}

@@ -1,0 +1,20 @@
+{
+  "modular_six_term_tests_that_passed": 930,
+  "all_128_complex_amplitude_checks": 930,
+  "identification_counts": {
+    "product": 398,
+    "known_entangled_0": 128,
+    "known_entangled_1": 96,
+    "known_entangled_2": 176,
+    "known_entangled_3": 132
+  },
+  "Schmidt_multisets": {
+    "[1, 1, 1, 1, 1, 1]": 398,
+    "[1, 1, 1, 1, 1, 2]": 304,
+    "[1, 1, 1, 1, 2, 2]": 228
+  },
+  "new_entangled_orbits": 0,
+  "known_orbit_archive_sha256": "76ecf489f6352a4226ee11ba8e21b4839def1fbf678abbf79742956abee41c81",
+  "new_representatives_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "source_sha256": "248513e3cb0967677cf9e10be95a9a5b7112a731e25dbbb71f4580155130c6b6"
+}

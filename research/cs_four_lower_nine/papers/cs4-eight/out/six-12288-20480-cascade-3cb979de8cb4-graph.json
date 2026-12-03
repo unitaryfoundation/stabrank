@@ -1,0 +1,42 @@
+{
+  "cascade": "six-12288-20480-cascade-3cb979de8cb4",
+  "six_qubit_dictionary": 315057600,
+  "by_support": [
+    16,
+    1184,
+    56,
+    1008,
+    192,
+    1312,
+    992
+  ],
+  "vertices": 4760,
+  "graphs": {
+    "four_qubit_descendants_only": {
+      "cliques_by_size": [
+        1,
+        4760,
+        28720,
+        38160,
+        8448,
+        0,
+        0
+      ],
+      "six_examples": [],
+      "max_degree": 1648
+    },
+    "four_qubit_descendants_and_single_paulis": {
+      "cliques_by_size": [
+        1,
+        4760,
+        18880,
+        2576,
+        0,
+        0,
+        0
+      ],
+      "six_examples": [],
+      "max_degree": 1104
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "mode": "ceiling",
+  "forbidden_classes": [
+    "DDT*",
+    "I0T-",
+    "IDT*",
+    "ITT-",
+    "R00-",
+    "R0T-",
+    "Y00*",
+    "Y0D*",
+    "YDD*"
+  ],
+  "forbidden_signed_labels": 2916,
+  "retained_rows": 885,
+  "corresponding_physical_rays": 62225952,
+  "cover_sha256": "02aaa3e6932f5e1a4df09ac85ef33d2a7caadbb1e1cf2478cb0f67d22008b0c2",
+  "filtered_file_sha256": "19bcbb7f610900a67385486d99ee78d48e068d9cfaaf3ee962b1ef619a72a4ce"
+}

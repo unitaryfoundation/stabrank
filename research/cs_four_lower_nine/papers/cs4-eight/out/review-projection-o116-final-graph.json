@@ -1,0 +1,24 @@
+{
+  "physical_generators": [
+    16384,
+    5120
+  ],
+  "four_representatives": 16780,
+  "full_signed_rank_two_checks": 3791942,
+  "reconstructed_joint_equal_to_primary": true,
+  "remaining_vertices": 2180,
+  "support_size_census": {
+    "1": 64,
+    "2": 1060,
+    "4": 396,
+    "8": 364,
+    "16": 200,
+    "32": 48,
+    "64": 48
+  },
+  "surviving_pairs": 14280,
+  "surviving_triangles": 0,
+  "highest_degree": 508,
+  "compatible_single_or_pair_spans_containing_target": 0,
+  "seconds": 16.329
+}

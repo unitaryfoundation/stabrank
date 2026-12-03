@@ -1,0 +1,50 @@
+{
+  "clean_directory": "/private/tmp/cs4-two-search-clean-6bk53_me",
+  "command": "python -B rediscover.py --case 33 89 798 --bra-search --output search.json",
+  "physical_bra_identities_regenerated": 1189,
+  "search_counts": {
+    "33": {
+      "same": true,
+      "replay": {
+        "n": 6,
+        "probes": 12,
+        "distinct_controls": 12,
+        "symmetries": 37,
+        "forbidden": 8012,
+        "allowed": 64,
+        "exclusion": "basis-support"
+      }
+    },
+    "89": {
+      "same": true,
+      "replay": {
+        "n": 6,
+        "probes": 34,
+        "distinct_controls": 34,
+        "symmetries": 18,
+        "forbidden": 6581,
+        "allowed": 36,
+        "exclusion": "total-span"
+      }
+    },
+    "798": {
+      "same": true,
+      "replay": {
+        "n": 6,
+        "probes": 30,
+        "distinct_controls": 30,
+        "symmetries": 28,
+        "forbidden": 7195,
+        "allowed": 66,
+        "exclusion": "NO_FOUR_TERM_SPAN"
+      }
+    }
+  },
+  "native_harvest": [
+    "33 1939 6267",
+    "89 12 80",
+    "798 10 67",
+    "89 928 2811",
+    "798 916 2848"
+  ]
+}

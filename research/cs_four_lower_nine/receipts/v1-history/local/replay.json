@@ -1,0 +1,762 @@
+{
+  "graph_inputs": {
+    "single_bans": 10014,
+    "physical_source_code_counts": {
+      "local_recovery": 6,
+      "219754-16": {
+        "physical_orbit": 497664,
+        "containing_positive_X0": 10368
+      },
+      "670391-2": {
+        "physical_orbit": 995328,
+        "containing_positive_X0": 20736
+      }
+    },
+    "recovery_to_three_copies": [
+      [
+        2,
+        256,
+        258
+      ],
+      [
+        65538,
+        256,
+        65794
+      ],
+      [
+        256,
+        512,
+        768
+      ],
+      [
+        256,
+        66048,
+        66304
+      ],
+      [
+        256,
+        514,
+        770
+      ],
+      [
+        256,
+        66050,
+        66306
+      ]
+    ],
+    "recovering_two_copies_total": 63162,
+    "recovering_two_copies_orbits": [
+      {
+        "physical": [
+          1,
+          2
+        ],
+        "size": 12,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            16,
+            32,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          6
+        ],
+        "size": 216,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            16,
+            32,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          22
+        ],
+        "size": 324,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            16,
+            32,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          128
+        ],
+        "size": 18,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            16,
+            32,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          130
+        ],
+        "size": 36,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            16,
+            32,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          134
+        ],
+        "size": 216,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            272,
+            34,
+            257,
+            258
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          150
+        ],
+        "size": 324,
+        "clifford_frame": [
+          [
+            321,
+            136,
+            260,
+            264
+          ],
+          [
+            276,
+            34,
+            257,
+            258
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          258
+        ],
+        "size": 864,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            1,
+            32,
+            16,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          274
+        ],
+        "size": 2592,
+        "clifford_frame": [
+          [
+            80,
+            128,
+            4,
+            8
+          ],
+          [
+            5,
+            32,
+            16,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          386
+        ],
+        "size": 864,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            1,
+            34,
+            272,
+            258
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          402
+        ],
+        "size": 2592,
+        "clifford_frame": [
+          [
+            80,
+            128,
+            4,
+            8
+          ],
+          [
+            5,
+            34,
+            272,
+            258
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          1282
+        ],
+        "size": 5184,
+        "clifford_frame": [
+          [
+            33,
+            128,
+            16,
+            8
+          ],
+          [
+            32,
+            64,
+            18,
+            4
+          ]
+        ]
+      },
+      {
+        "physical": [
+          1,
+          1410
+        ],
+        "size": 5184,
+        "clifford_frame": [
+          [
+            33,
+            136,
+            272,
+            264
+          ],
+          [
+            32,
+            64,
+            18,
+            4
+          ]
+        ]
+      },
+      {
+        "physical": [
+          5,
+          136
+        ],
+        "size": 864,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            2,
+            16,
+            34,
+            1
+          ]
+        ]
+      },
+      {
+        "physical": [
+          5,
+          320
+        ],
+        "size": 1728,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            1,
+            32,
+            49,
+            3
+          ]
+        ]
+      },
+      {
+        "physical": [
+          21,
+          42
+        ],
+        "size": 144,
+        "clifford_frame": [
+          [
+            115,
+            159,
+            265,
+            270
+          ],
+          [
+            98,
+            181,
+            13,
+            6
+          ]
+        ]
+      },
+      {
+        "physical": [
+          64,
+          128
+        ],
+        "size": 24,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            16,
+            32,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          64,
+          4224
+        ],
+        "size": 72,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            16,
+            32,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          67,
+          133
+        ],
+        "size": 864,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            16,
+            32,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          67,
+          149
+        ],
+        "size": 1296,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            16,
+            32,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          67,
+          385
+        ],
+        "size": 3456,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            16,
+            32,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          67,
+          401
+        ],
+        "size": 10368,
+        "clifford_frame": [
+          [
+            65,
+            128,
+            4,
+            8
+          ],
+          [
+            20,
+            32,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          67,
+          1409
+        ],
+        "size": 20736,
+        "clifford_frame": [
+          [
+            48,
+            128,
+            1,
+            8
+          ],
+          [
+            32,
+            64,
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "physical": [
+          68,
+          391
+        ],
+        "size": 3456,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            16,
+            290,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "physical": [
+          68,
+          4736
+        ],
+        "size": 1728,
+        "clifford_frame": [
+          [
+            64,
+            128,
+            4,
+            8
+          ],
+          [
+            272,
+            288,
+            257,
+            2
+          ]
+        ]
+      }
+    ],
+    "positive_transverse_with_theta": 13176,
+    "all_rank_five_pair_tests": 76338,
+    "two_point_bras_for_15_nontrivial_local_axes": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "numerical": {
+    "219754-12": {
+      "input_planes": 38028,
+      "certified_rank_four_children": 38028,
+      "target_support": 30,
+      "physical": [
+        11356,
+        30740,
+        39983
+      ],
+      "five_dictionary": 2423520,
+      "positive_fidelity_firsts": 2378160,
+      "firsts_with_partners": 390,
+      "partner_entries": 674,
+      "five_clique_leaves": 0,
+      "seconds": 708.057
+    },
+    "219754-16": {
+      "input_planes": 45258,
+      "certified_rank_four_children": 45258,
+      "target_support": 28,
+      "physical": [
+        22784,
+        2304,
+        24576
+      ],
+      "five_dictionary": 2423520,
+      "positive_fidelity_firsts": 2395587,
+      "firsts_with_partners": 0,
+      "partner_entries": 0,
+      "five_clique_leaves": 0,
+      "seconds": 167.879
+    },
+    "219754-9": {
+      "input_planes": 34608,
+      "certified_rank_four_children": 34608,
+      "target_support": 27,
+      "physical": [
+        57511,
+        49855,
+        110290
+      ],
+      "five_dictionary": 2423520,
+      "positive_fidelity_firsts": 2372694,
+      "firsts_with_partners": 13233,
+      "partner_entries": 24928,
+      "five_clique_leaves": 0,
+      "seconds": 905.697
+    },
+    "670391-2": {
+      "input_planes": 44199,
+      "certified_rank_four_children": 44199,
+      "target_support": 30,
+      "physical": [
+        256,
+        10496,
+        11844
+      ],
+      "five_dictionary": 2423520,
+      "positive_fidelity_firsts": 2391697,
+      "firsts_with_partners": 0,
+      "partner_entries": 0,
+      "five_clique_leaves": 0,
+      "seconds": 212.089
+    },
+    "670391-57": {
+      "input_planes": 37983,
+      "certified_rank_four_children": 37983,
+      "target_support": 24,
+      "physical": [
+        69637,
+        24320,
+        88101
+      ],
+      "five_dictionary": 2423520,
+      "positive_fidelity_firsts": 2377657,
+      "firsts_with_partners": 1686,
+      "partner_entries": 3749,
+      "five_clique_leaves": 0,
+      "seconds": 748.749
+    },
+    "w1": {
+      "input_planes": 724,
+      "certified_rank_four_children": 724,
+      "target_support": 32,
+      "signed_bans": 1968,
+      "remaining_five_rays": 0,
+      "seconds": 0.928
+    },
+    "w2": {
+      "input_planes": 767,
+      "certified_rank_four_children": 767,
+      "target_support": 28,
+      "signed_bans": 1950,
+      "remaining_five_rays": 4,
+      "seconds": 0.495
+    },
+    "w3": {
+      "input_planes": 766,
+      "certified_rank_four_children": 766,
+      "target_support": 26,
+      "signed_bans": 1919,
+      "remaining_five_rays": 32,
+      "seconds": 0.569
+    }
+  },
+  "seconds": 922.469
+}

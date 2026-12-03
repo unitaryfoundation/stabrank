@@ -1,0 +1,868 @@
+{
+  "run_utc": "2026-12-02T22:10:28Z",
+  "clean_path": "/private/tmp/cs4-two-check-clean-agt1zqv2",
+  "command": "python -B verify_two.py --mode {quick,full} --output {mode}.json",
+  "environment": "PATH, clean writable TMPDIR, PYTHONNOUSERSITE=1, PYTHONDONTWRITEBYTECODE=1",
+  "inputs_copied": {
+    "verify_two.py": "9d9e174adce95347259422cab23083703089b61233196cddb18595e77e95e373",
+    "physical.py": "57518d3fb6212895664771d6c94e3d58be258cbdc7a90a5c37809056de2066f4",
+    "rank_seeds.py": "cdc1106041ca373c57225a58c790bdd139d1ca3e8d377a042bfc00fa70f8550d",
+    "basis.cpp": "d8b6ce3711637768affaeb2ce61e8bc8a13c8e8b892f2ad004e4aa399c162ac8",
+    "four_spans.cpp": "9e19b42b4adedf24f4a3c0c8da47f78adc24fb36d403284c9e02e3a7f1fff9fb",
+    "three_rank.cpp": "df692e33fb85bc25ac7fcccf2f1a9401cbeed296f913fd680e36f68919d65943",
+    "inputs.zip": "7d0e02343e2636347409b08a963902c53ef6dc0b9ae188149e48cbd551f14164"
+  },
+  "python": "3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]",
+  "numpy": "2.5.5",
+  "os": "macOS-26.5.1-arm64-arm-64bit",
+  "replays": {
+    "quick": {
+      "mode": "quick",
+      "physical_orbits": 1189,
+      "all_signed_sectors": 1431546540,
+      "low_orbits": 39,
+      "low_sectors": 226500,
+      "zero_sectors": 24,
+      "distinct_upper_rays": 128,
+      "direct_bras": {
+        "CS-cube": 18,
+        "high CS-cube single": 1084,
+        "Clifford CS-cube": 9
+      },
+      "remaining_high_ids": [
+        33,
+        34,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        69,
+        70,
+        88,
+        89,
+        90,
+        92,
+        101,
+        103,
+        164,
+        194,
+        358,
+        364,
+        442,
+        652,
+        656,
+        782,
+        783,
+        784,
+        786,
+        791,
+        792,
+        793,
+        794,
+        798,
+        900,
+        901,
+        971,
+        980
+      ],
+      "five_qubit_singles": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "first_checks": {
+        "classes": 3,
+        "outcomes": 98298,
+        "low_weight": 19278,
+        "all_weight": 683662590,
+        "low_rows": [
+          [
+            0,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            27,
+            238
+          ]
+        ]
+      },
+      "reconstructed_low_layers": [
+        39,
+        390,
+        1773,
+        5060,
+        10484,
+        17107,
+        23329,
+        27667,
+        29251,
+        28056,
+        24714,
+        20191,
+        15195,
+        10455,
+        6482,
+        3572,
+        1725,
+        704,
+        238,
+        58,
+        10
+      ],
+      "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+      "calibration": {
+        "empty_ban_ray_counts": [
+          6,
+          60,
+          1080
+        ],
+        "rank_at_most_three_controls": 3,
+        "four_span_controls": 2
+      },
+      "rank_certificates": {
+        "89": {
+          "n": 6,
+          "probes": 34,
+          "distinct_controls": 34,
+          "symmetries": 18,
+          "forbidden": 6581,
+          "allowed": 36,
+          "exclusion": "total-span"
+        },
+        "798": {
+          "n": 6,
+          "probes": 30,
+          "distinct_controls": 30,
+          "symmetries": 28,
+          "forbidden": 7195,
+          "allowed": 66,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "2003": {
+          "n": 5,
+          "probes": 36,
+          "distinct_controls": 36,
+          "symmetries": 9,
+          "forbidden": 1489,
+          "allowed": 46,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "2005": {
+          "n": 5,
+          "probes": 68,
+          "distinct_controls": 68,
+          "symmetries": 7,
+          "forbidden": 1754,
+          "allowed": 35,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        }
+      },
+      "elapsed_seconds": 8.189,
+      "scope": "all upper and bra identities; finite restrictions listed in this receipt"
+    },
+    "full": {
+      "mode": "full",
+      "physical_orbits": 1189,
+      "all_signed_sectors": 1431546540,
+      "low_orbits": 39,
+      "low_sectors": 226500,
+      "zero_sectors": 24,
+      "distinct_upper_rays": 128,
+      "direct_bras": {
+        "CS-cube": 18,
+        "high CS-cube single": 1084,
+        "Clifford CS-cube": 9
+      },
+      "remaining_high_ids": [
+        33,
+        34,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        69,
+        70,
+        88,
+        89,
+        90,
+        92,
+        101,
+        103,
+        164,
+        194,
+        358,
+        364,
+        442,
+        652,
+        656,
+        782,
+        783,
+        784,
+        786,
+        791,
+        792,
+        793,
+        794,
+        798,
+        900,
+        901,
+        971,
+        980
+      ],
+      "five_qubit_singles": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "first_checks": {
+        "classes": 28,
+        "outcomes": 917448,
+        "low_weight": 679500,
+        "all_weight": 4294639620,
+        "low_rows": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1189
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            242
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            1189
+          ],
+          [
+            9,
+            1189
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            16,
+            450
+          ],
+          [
+            17,
+            450
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            22,
+            214
+          ],
+          [
+            23,
+            214
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            26,
+            238
+          ],
+          [
+            27,
+            238
+          ]
+        ]
+      },
+      "reconstructed_low_layers": [
+        39,
+        390,
+        1773,
+        5060,
+        10484,
+        17107,
+        23329,
+        27667,
+        29251,
+        28056,
+        24714,
+        20191,
+        15195,
+        10455,
+        6482,
+        3572,
+        1725,
+        704,
+        238,
+        58,
+        10
+      ],
+      "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+      "calibration": {
+        "empty_ban_ray_counts": [
+          6,
+          60,
+          1080
+        ],
+        "rank_at_most_three_controls": 3,
+        "four_span_controls": 2
+      },
+      "rank_certificates": {
+        "33": {
+          "n": 6,
+          "probes": 12,
+          "distinct_controls": 12,
+          "symmetries": 37,
+          "forbidden": 8012,
+          "allowed": 64,
+          "exclusion": "basis-support"
+        },
+        "34": {
+          "n": 6,
+          "probes": 19,
+          "distinct_controls": 19,
+          "symmetries": 25,
+          "forbidden": 8044,
+          "allowed": 64,
+          "exclusion": "basis-support"
+        },
+        "58": {
+          "n": 6,
+          "probes": 19,
+          "distinct_controls": 19,
+          "symmetries": 51,
+          "forbidden": 8160,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "59": {
+          "n": 6,
+          "probes": 40,
+          "distinct_controls": 40,
+          "symmetries": 32,
+          "forbidden": 7934,
+          "allowed": 64,
+          "exclusion": "basis-support"
+        },
+        "60": {
+          "n": 6,
+          "probes": 34,
+          "distinct_controls": 34,
+          "symmetries": 24,
+          "forbidden": 7942,
+          "allowed": 16,
+          "exclusion": "total-span"
+        },
+        "61": {
+          "n": 6,
+          "probes": 67,
+          "distinct_controls": 67,
+          "symmetries": 30,
+          "forbidden": 8106,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "62": {
+          "n": 6,
+          "probes": 145,
+          "distinct_controls": 145,
+          "symmetries": 10,
+          "forbidden": 7982,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "63": {
+          "n": 6,
+          "probes": 120,
+          "distinct_controls": 120,
+          "symmetries": 12,
+          "forbidden": 8072,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "65": {
+          "n": 6,
+          "probes": 48,
+          "distinct_controls": 48,
+          "symmetries": 30,
+          "forbidden": 7394,
+          "allowed": 64,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "66": {
+          "n": 6,
+          "probes": 113,
+          "distinct_controls": 113,
+          "symmetries": 12,
+          "forbidden": 7839,
+          "allowed": 64,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "67": {
+          "n": 6,
+          "probes": 9,
+          "distinct_controls": 9,
+          "symmetries": 57,
+          "forbidden": 8052,
+          "allowed": 64,
+          "exclusion": "basis-support"
+        },
+        "69": {
+          "n": 6,
+          "probes": 4,
+          "distinct_controls": 4,
+          "symmetries": 599,
+          "forbidden": 8028,
+          "allowed": 64,
+          "exclusion": "basis-support"
+        },
+        "70": {
+          "n": 6,
+          "probes": 10,
+          "distinct_controls": 10,
+          "symmetries": 387,
+          "forbidden": 8060,
+          "allowed": 64,
+          "exclusion": "basis-support"
+        },
+        "88": {
+          "n": 6,
+          "probes": 12,
+          "distinct_controls": 12,
+          "symmetries": 38,
+          "forbidden": 6819,
+          "allowed": 76,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "89": {
+          "n": 6,
+          "probes": 34,
+          "distinct_controls": 34,
+          "symmetries": 18,
+          "forbidden": 6581,
+          "allowed": 36,
+          "exclusion": "total-span"
+        },
+        "90": {
+          "n": 6,
+          "probes": 53,
+          "distinct_controls": 53,
+          "symmetries": 16,
+          "forbidden": 8062,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "92": {
+          "n": 6,
+          "probes": 52,
+          "distinct_controls": 52,
+          "symmetries": 16,
+          "forbidden": 7778,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "101": {
+          "n": 6,
+          "probes": 19,
+          "distinct_controls": 19,
+          "symmetries": 52,
+          "forbidden": 8034,
+          "allowed": 1,
+          "exclusion": "total-span"
+        },
+        "103": {
+          "n": 6,
+          "probes": 15,
+          "distinct_controls": 15,
+          "symmetries": 52,
+          "forbidden": 7660,
+          "allowed": 71,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "164": {
+          "n": 6,
+          "probes": 15,
+          "distinct_controls": 15,
+          "symmetries": 52,
+          "forbidden": 8177,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "194": {
+          "n": 6,
+          "probes": 18,
+          "distinct_controls": 18,
+          "symmetries": 51,
+          "forbidden": 8184,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "358": {
+          "n": 6,
+          "probes": 12,
+          "distinct_controls": 12,
+          "symmetries": 58,
+          "forbidden": 8181,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "364": {
+          "n": 6,
+          "probes": 13,
+          "distinct_controls": 13,
+          "symmetries": 58,
+          "forbidden": 8181,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "442": {
+          "n": 6,
+          "probes": 27,
+          "distinct_controls": 27,
+          "symmetries": 32,
+          "forbidden": 8156,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "652": {
+          "n": 6,
+          "probes": 24,
+          "distinct_controls": 24,
+          "symmetries": 59,
+          "forbidden": 8172,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "656": {
+          "n": 6,
+          "probes": 44,
+          "distinct_controls": 44,
+          "symmetries": 35,
+          "forbidden": 8190,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "782": {
+          "n": 6,
+          "probes": 56,
+          "distinct_controls": 56,
+          "symmetries": 28,
+          "forbidden": 7888,
+          "allowed": 64,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "783": {
+          "n": 6,
+          "probes": 83,
+          "distinct_controls": 83,
+          "symmetries": 10,
+          "forbidden": 7949,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "784": {
+          "n": 6,
+          "probes": 118,
+          "distinct_controls": 118,
+          "symmetries": 8,
+          "forbidden": 7908,
+          "allowed": 64,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "786": {
+          "n": 6,
+          "probes": 74,
+          "distinct_controls": 74,
+          "symmetries": 28,
+          "forbidden": 7408,
+          "allowed": 68,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "791": {
+          "n": 6,
+          "probes": 20,
+          "distinct_controls": 20,
+          "symmetries": 32,
+          "forbidden": 7989,
+          "allowed": 64,
+          "exclusion": "basis-support"
+        },
+        "792": {
+          "n": 6,
+          "probes": 29,
+          "distinct_controls": 29,
+          "symmetries": 18,
+          "forbidden": 8024,
+          "allowed": 64,
+          "exclusion": "basis-support"
+        },
+        "793": {
+          "n": 6,
+          "probes": 89,
+          "distinct_controls": 89,
+          "symmetries": 10,
+          "forbidden": 7986,
+          "allowed": 64,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "794": {
+          "n": 6,
+          "probes": 63,
+          "distinct_controls": 63,
+          "symmetries": 28,
+          "forbidden": 7452,
+          "allowed": 64,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "798": {
+          "n": 6,
+          "probes": 30,
+          "distinct_controls": 30,
+          "symmetries": 28,
+          "forbidden": 7195,
+          "allowed": 66,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "900": {
+          "n": 6,
+          "probes": 56,
+          "distinct_controls": 56,
+          "symmetries": 29,
+          "forbidden": 7298,
+          "allowed": 64,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "901": {
+          "n": 6,
+          "probes": 56,
+          "distinct_controls": 56,
+          "symmetries": 12,
+          "forbidden": 7262,
+          "allowed": 74,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "971": {
+          "n": 6,
+          "probes": 44,
+          "distinct_controls": 44,
+          "symmetries": 28,
+          "forbidden": 7908,
+          "allowed": 64,
+          "exclusion": "basis-support"
+        },
+        "980": {
+          "n": 6,
+          "probes": 127,
+          "distinct_controls": 127,
+          "symmetries": 26,
+          "forbidden": 7891,
+          "allowed": 32,
+          "exclusion": "total-span"
+        },
+        "2000": {
+          "n": 5,
+          "probes": 9,
+          "distinct_controls": 9,
+          "symmetries": 48,
+          "forbidden": 1968,
+          "allowed": 0,
+          "exclusion": "empty"
+        },
+        "2001": {
+          "n": 5,
+          "probes": 36,
+          "distinct_controls": 36,
+          "symmetries": 27,
+          "forbidden": 1940,
+          "allowed": 4,
+          "exclusion": "total-span"
+        },
+        "2002": {
+          "n": 5,
+          "probes": 43,
+          "distinct_controls": 43,
+          "symmetries": 9,
+          "forbidden": 1895,
+          "allowed": 32,
+          "exclusion": "basis-support"
+        },
+        "2003": {
+          "n": 5,
+          "probes": 36,
+          "distinct_controls": 36,
+          "symmetries": 9,
+          "forbidden": 1489,
+          "allowed": 46,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "2004": {
+          "n": 5,
+          "probes": 31,
+          "distinct_controls": 31,
+          "symmetries": 28,
+          "forbidden": 1864,
+          "allowed": 32,
+          "exclusion": "basis-support"
+        },
+        "2005": {
+          "n": 5,
+          "probes": 68,
+          "distinct_controls": 68,
+          "symmetries": 7,
+          "forbidden": 1754,
+          "allowed": 35,
+          "exclusion": "NO_FOUR_TERM_SPAN"
+        },
+        "2006": {
+          "n": 5,
+          "probes": 28,
+          "distinct_controls": 28,
+          "symmetries": 11,
+          "forbidden": 1852,
+          "allowed": 32,
+          "exclusion": "basis-support"
+        }
+      },
+      "elapsed_seconds": 27.272,
+      "scope": "all upper and bra identities; finite restrictions listed in this receipt"
+    }
+  }
+}

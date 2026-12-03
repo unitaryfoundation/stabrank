@@ -1,0 +1,2735 @@
+{
+ "seed": 20261202,
+ "batches": [
+  {
+   "id": "d3t0s0-00",
+   "params": {
+    "sector": "d3t0s0",
+    "first": 0,
+    "end_exclusive": 64
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d3t0s0-00.json",
+   "sha256": "5fd8dbf1d7797e3bda09ac7082b45cb09fcaf6f93a015deccea3f20e4a5394d4"
+  },
+  {
+   "id": "d3t0s0-01",
+   "params": {
+    "sector": "d3t0s0",
+    "first": 64,
+    "end_exclusive": 128
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d3t0s0-01.json",
+   "sha256": "29253d9dee28bd7f76cf0f6fabadff35efcbe7d24f445f538a8740c4fecc2fa6"
+  },
+  {
+   "id": "d3t0s0-02",
+   "params": {
+    "sector": "d3t0s0",
+    "first": 128,
+    "end_exclusive": 192
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d3t0s0-02.json",
+   "sha256": "dd0541b781bf86756d41021c66c67b6747f7cc0c6444599076a77cc5f8f11b11"
+  },
+  {
+   "id": "d3t0s0-03",
+   "params": {
+    "sector": "d3t0s0",
+    "first": 192,
+    "end_exclusive": 256
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d3t0s0-03.json",
+   "sha256": "8b327ff9f2de7a7cf4e5bd0856845c55b13722c8eaba5b229a001d7f041306fd"
+  },
+  {
+   "id": "d3t0s0-04",
+   "params": {
+    "sector": "d3t0s0",
+    "first": 256,
+    "end_exclusive": 320
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d3t0s0-04.json",
+   "sha256": "791e219c6c54c37f70335350bc249d521eb1c2b9126d70090aab0609854a6bf5"
+  },
+  {
+   "id": "d3t0s0-05",
+   "params": {
+    "sector": "d3t0s0",
+    "first": 320,
+    "end_exclusive": 321
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d3t0s0-05.json",
+   "sha256": "fdc2b76b289ca6c5e12571575701e2a3f8afb0e70e3798fa739d890ce6a6b20e"
+  },
+  {
+   "id": "d4t0s0-00",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 0,
+    "end_exclusive": 64
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-00.json",
+   "sha256": "0073bd1fc8c3249b92c486ea32deeeb148043d075ac6c326614efd2e66a805bc"
+  },
+  {
+   "id": "d4t0s0-01",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 64,
+    "end_exclusive": 128
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-01.json",
+   "sha256": "677c61b9205ca2003a0958913a7463e78295b334aa2eaaf289f5f59e85091557"
+  },
+  {
+   "id": "d4t0s0-02",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 128,
+    "end_exclusive": 192
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-02.json",
+   "sha256": "d94e686a7821ed4b7620302de9dc5d2e77826f4684a1ceae063eb5b667733c9e"
+  },
+  {
+   "id": "d4t0s0-03",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 192,
+    "end_exclusive": 256
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-03.json",
+   "sha256": "ba0d0d6cb5a3e120c796b1fc1a6d8a1aea1d6344fdfb01681d3ab4d2d39d7a5a"
+  },
+  {
+   "id": "d4t0s0-04",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 256,
+    "end_exclusive": 320
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-04.json",
+   "sha256": "0610f131fdeebfe175903a45422420ab790286e2cd4777409d5d1fbd329a9d84"
+  },
+  {
+   "id": "d4t0s0-05",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 320,
+    "end_exclusive": 384
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-05.json",
+   "sha256": "6ea5e4d7040ccdd817bc3c768f15f6ae43d2e3ba7bac81dc8eae33cae13f72d9"
+  },
+  {
+   "id": "d4t0s0-06",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 384,
+    "end_exclusive": 448
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-06.json",
+   "sha256": "efa5c12ae2799abd08db8606d8d732a0f92dead71d74b8ad491375c102f6260f"
+  },
+  {
+   "id": "d4t0s0-07",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 448,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-07.json",
+   "sha256": "5bfe1d796b5a20a44a9c3facbc903b1af76361e28c109fbadd1c9499b3d97bdd"
+  },
+  {
+   "id": "d4t0s0-08",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 512,
+    "end_exclusive": 576
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-08.json",
+   "sha256": "6d2eee64419fd8a98284c6127c1584c0ba6c8be7d5ef51e98b8ea1843dae2c05"
+  },
+  {
+   "id": "d4t0s0-09",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 576,
+    "end_exclusive": 640
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-09.json",
+   "sha256": "03920ea497386b444df1658478db9f0dd400e52754855c5e554f3d8b732d9df1"
+  },
+  {
+   "id": "d4t0s0-10",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 640,
+    "end_exclusive": 704
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-10.json",
+   "sha256": "0f1bf0500b7a4fdf2f24d51b7363b8d14094ebddc9ca913a91c01e3ae270ebd0"
+  },
+  {
+   "id": "d4t0s0-11",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 704,
+    "end_exclusive": 768
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-11.json",
+   "sha256": "04694b04c03ffe0914a9d18065da7054345be4ec3b89d0ae37bc1d06cfb54f5d"
+  },
+  {
+   "id": "d4t0s0-12",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 768,
+    "end_exclusive": 832
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-12.json",
+   "sha256": "d9fc5b341722ff00e1b2430ef5550959679af8ab1c3a42757da3d92a45ff25d6"
+  },
+  {
+   "id": "d4t0s0-13",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 832,
+    "end_exclusive": 896
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-13.json",
+   "sha256": "29cbf6f4e4b2abc03f3eb7fd3342c46771b6dd0425ff111ebcb2c706f4b68c87"
+  },
+  {
+   "id": "d4t0s0-14",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 896,
+    "end_exclusive": 960
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-14.json",
+   "sha256": "bee1a235d78893051bebf5aad8d573f604427f070807bb3c5039e2cbaf4b8fb2"
+  },
+  {
+   "id": "d4t0s0-15",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 960,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-15.json",
+   "sha256": "0040295aabfe8716daf187bcf32448086d11203a2464c0425f430234ba700f4e"
+  },
+  {
+   "id": "d4t0s0-16",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1024,
+    "end_exclusive": 1088
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-16.json",
+   "sha256": "474ac7c33bcec869b3ca61fddcf0fc3c88bdd9dc783661ef3c78d9ab66462048"
+  },
+  {
+   "id": "d4t0s0-17",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1088,
+    "end_exclusive": 1152
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-17.json",
+   "sha256": "2cf41115587654a1d67b1180d6448bf137d4966fff2a84ea09929f2c83094e6a"
+  },
+  {
+   "id": "d4t0s0-18",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1152,
+    "end_exclusive": 1216
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-18.json",
+   "sha256": "3599148699035bd2262db9f17aa569ce438d5f6c0cf57c1c54350cf41f233007"
+  },
+  {
+   "id": "d4t0s0-19",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1216,
+    "end_exclusive": 1280
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-19.json",
+   "sha256": "1954a94a91409daa13ec749d71f41d96de3ed103c8c9f9c3822d92755a799c43"
+  },
+  {
+   "id": "d4t0s0-20",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1280,
+    "end_exclusive": 1344
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-20.json",
+   "sha256": "98de6598b116464c7215d77a37deea5093d3010fed1ec724e06337194ce52d61"
+  },
+  {
+   "id": "d4t0s0-21",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1344,
+    "end_exclusive": 1408
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-21.json",
+   "sha256": "147f02a9a985a5facdbcf78e2d9fcbd9b1d509d27b5c743d686463c196667148"
+  },
+  {
+   "id": "d4t0s0-22",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1408,
+    "end_exclusive": 1472
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-22.json",
+   "sha256": "3f0a24b1849414e7453580203b92b52e7370077285c49eed6b658dfc0d75f00b"
+  },
+  {
+   "id": "d4t0s0-23",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1472,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-23.json",
+   "sha256": "fd3daaa492f7ba5409a93f2a42957aee4648af274d763306ae7fb0b85e8b7055"
+  },
+  {
+   "id": "d4t0s0-24",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1536,
+    "end_exclusive": 1600
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-24.json",
+   "sha256": "0cc0cd464c453d9ded408f85c73e7764f912bfb38141b1c7273f599fef428ff3"
+  },
+  {
+   "id": "d4t0s0-25",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1600,
+    "end_exclusive": 1664
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-25.json",
+   "sha256": "1a1324d5074f55c9d2cc25f1c77adc2f9b31eb735d73d0efa147ec597acd1de9"
+  },
+  {
+   "id": "d4t0s0-26",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1664,
+    "end_exclusive": 1728
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-26.json",
+   "sha256": "033d562daf3c93723ba78d02da5001f6e7983abd2a876a218f8cdef31e3887cd"
+  },
+  {
+   "id": "d4t0s0-27",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1728,
+    "end_exclusive": 1792
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-27.json",
+   "sha256": "c0495394f0eb781e21b87fc81a60d76e09bab7d9cf2ce46bac326201e2f124e3"
+  },
+  {
+   "id": "d4t0s0-28",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1792,
+    "end_exclusive": 1856
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-28.json",
+   "sha256": "088236e974a4aa78df82eef526cf064b19bf017f57ee984b6696c3192100a870"
+  },
+  {
+   "id": "d4t0s0-29",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1856,
+    "end_exclusive": 1920
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-29.json",
+   "sha256": "da80f22c0ebf74c29d70e43a3e9164fee97f27b1cda2b3e0748614c7713c4d76"
+  },
+  {
+   "id": "d4t0s0-30",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1920,
+    "end_exclusive": 1984
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-30.json",
+   "sha256": "e21fb86b833ac6ea46da80b8deb7f5eca5eea3209fdc8212c484fcf1e7e2a830"
+  },
+  {
+   "id": "d4t0s0-31",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 1984,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-31.json",
+   "sha256": "57ca2c574275a14418c44a4fda1c4ee9880aa5c241a2155d50793b6a22d926fa"
+  },
+  {
+   "id": "d4t0s0-32",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 2048,
+    "end_exclusive": 2112
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-32.json",
+   "sha256": "98f14290072043a4645d1c4af58eb102b1733a47cc4b55cf0cfac86bae01ae0b"
+  },
+  {
+   "id": "d4t0s0-33",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 2112,
+    "end_exclusive": 2176
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-33.json",
+   "sha256": "4674483fc966e4d5b5c5987f0c00df89bf4399875e11c3831362c33e1a325469"
+  },
+  {
+   "id": "d4t0s0-34",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 2176,
+    "end_exclusive": 2240
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-34.json",
+   "sha256": "ca530b20db257bbecab2a3aa14c27c6629b4b2faad1b5802f2ae31bbf3d8ac0c"
+  },
+  {
+   "id": "d4t0s0-35",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 2240,
+    "end_exclusive": 2304
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-35.json",
+   "sha256": "bbb13be639a7f191f48d96cd12ba979066184a0fee0de5d64925a2eb5b3cf294"
+  },
+  {
+   "id": "d4t0s0-36",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 2304,
+    "end_exclusive": 2368
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-36.json",
+   "sha256": "567eaaba990cf6085d4289ff7b0fe30d6aa468769f3333518117407bab0a54e5"
+  },
+  {
+   "id": "d4t0s0-37",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 2368,
+    "end_exclusive": 2432
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-37.json",
+   "sha256": "39804e8369a2a42d7c9c37267296c88234737911dc2db020a16a9f48f069e8ad"
+  },
+  {
+   "id": "d4t0s0-38",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 2432,
+    "end_exclusive": 2496
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-38.json",
+   "sha256": "0d0fa4a293aa4ab1c3e5bcddf61030269fc6fffdc9dc6eba3f23f107201dbe9a"
+  },
+  {
+   "id": "d4t0s0-39",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 2496,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-39.json",
+   "sha256": "ae069f8a22b5344a9e5a5a4fb8434c74332c8d2cfea261eaf12929bbabd4b393"
+  },
+  {
+   "id": "d4t0s0-40",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 2560,
+    "end_exclusive": 2624
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-40.json",
+   "sha256": "23990df89e9bd1818b576ad6eb7a5bdd463912cd3cc2de91e76defe4998ffdc4"
+  },
+  {
+   "id": "d4t0s0-41",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 2624,
+    "end_exclusive": 2688
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-41.json",
+   "sha256": "4f41c13c001704be4dfb4b84537685c9639af342d43e33b353e696d48feb19ca"
+  },
+  {
+   "id": "d4t0s0-42",
+   "params": {
+    "sector": "d4t0s0",
+    "first": 2688,
+    "end_exclusive": 2741
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/d4t0s0-42.json",
+   "sha256": "ee9e849e18498b848f1f9ea45909bd850f560b4463140b70a5e2ad1eac5ecab3"
+  },
+  {
+   "id": "four-000",
+   "params": {
+    "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-000.json",
+   "sha256": "20ba9c4f331dba4618b9d67cb50831bfbb4f42c3191d64acb54caec4052ab457"
+  },
+  {
+   "id": "four-001",
+   "params": {
+    "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+    "first": 512,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-001.json",
+   "sha256": "3d8e3bcd133e78e60125bc588a07e5b632c043e6687fca98b248009510e37638"
+  },
+  {
+   "id": "four-002",
+   "params": {
+    "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+    "first": 1024,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-002.json",
+   "sha256": "13843b9cff883dcc3b8693cdd25022db9b4001152f6f622c03e8ad181f1f000f"
+  },
+  {
+   "id": "four-003",
+   "params": {
+    "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+    "first": 1536,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-003.json",
+   "sha256": "502b1944ebf12c05faf9cb36b1851ea59c03f06dbab37eb7708773b241c44d5f"
+  },
+  {
+   "id": "four-004",
+   "params": {
+    "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+    "first": 2048,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-004.json",
+   "sha256": "84cfe758437daeaa4ba60d4a0e10365e59a658a79ca64a467faacd7f4ef6ec2d"
+  },
+  {
+   "id": "four-005",
+   "params": {
+    "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+    "first": 2560,
+    "end_exclusive": 3072
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-005.json",
+   "sha256": "17ade2d25e48815fcd5d3edeb5c577e2ea7e041a000f609b08de3f79a9fabe9a"
+  },
+  {
+   "id": "four-006",
+   "params": {
+    "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+    "first": 3072,
+    "end_exclusive": 3584
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-006.json",
+   "sha256": "50da934a8b238808cb1f3136d02fd1b60a20f76292a28652ebe5c86955ce06b3"
+  },
+  {
+   "id": "four-007",
+   "params": {
+    "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+    "first": 3584,
+    "end_exclusive": 4096
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-007.json",
+   "sha256": "316af32b5d0329d0bccadbbb702c846fe9ba2993b14d5473184bc46b44fd4d49"
+  },
+  {
+   "id": "four-008",
+   "params": {
+    "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+    "first": 4096,
+    "end_exclusive": 4608
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-008.json",
+   "sha256": "78f91d61c9086cb668b5e66ea6c6b403369c999c8a6987f258c778d42092a2d7"
+  },
+  {
+   "id": "four-009",
+   "params": {
+    "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+    "first": 4608,
+    "end_exclusive": 5120
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-009.json",
+   "sha256": "bceeb093b0303a23460c49fc88b03d59c9c37f3572f6d39e039db08460643ae8"
+  },
+  {
+   "id": "four-010",
+   "params": {
+    "stage": "six-12288-20480-cascade-3dfdb2a25e46-intrinsic",
+    "first": 5120,
+    "end_exclusive": 5346
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-010.json",
+   "sha256": "5eda9259536dc4d4e98f650d5e4ad07b5b25f7a04b0e03719efaec82ced46831"
+  },
+  {
+   "id": "four-011",
+   "params": {
+    "stage": "six-o106-cascade-24056e2a7fa8-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-011.json",
+   "sha256": "124e9998fe11447dbe6e3f9c05d707f26004785dde5c25a6264d522283bfcf83"
+  },
+  {
+   "id": "four-012",
+   "params": {
+    "stage": "six-o106-cascade-24056e2a7fa8-intrinsic",
+    "first": 512,
+    "end_exclusive": 667
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-012.json",
+   "sha256": "6799c0835b43f72675f3ae8cf8939be2078d6027c2fed9af6410f718b2acbfc6"
+  },
+  {
+   "id": "four-013",
+   "params": {
+    "stage": "six-o109-cascade-9a988b9e2229-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-013.json",
+   "sha256": "89374e563e61f6fb34c15e908a9fd37d891cbad04779bc84096c8f806f2a41a3"
+  },
+  {
+   "id": "four-014",
+   "params": {
+    "stage": "six-o109-cascade-9a988b9e2229-intrinsic",
+    "first": 512,
+    "end_exclusive": 833
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-014.json",
+   "sha256": "ce10d5e37d635cf209fb76f7c7084d6ee4ab01f01765d86df83bd23a5e60904b"
+  },
+  {
+   "id": "four-015",
+   "params": {
+    "stage": "six-o110-cascade-d4ce02ec0e80-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-015.json",
+   "sha256": "2fbf7b61d805cab47f25eb90ff1c1d2a6b77c75f74f0cc53ca1341a2c939cabe"
+  },
+  {
+   "id": "four-016",
+   "params": {
+    "stage": "six-o110-cascade-d4ce02ec0e80-intrinsic",
+    "first": 512,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-016.json",
+   "sha256": "59883a4a773229d63c0e19bb1d2e2147c1dd8f40ea67411926523fbca95b752d"
+  },
+  {
+   "id": "four-017",
+   "params": {
+    "stage": "six-o110-cascade-d4ce02ec0e80-intrinsic",
+    "first": 1024,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-017.json",
+   "sha256": "81f7731d53c1739cc687b33a7a3b243ee9409327c4a9120c6a795bc9343642f7"
+  },
+  {
+   "id": "four-018",
+   "params": {
+    "stage": "six-o110-cascade-d4ce02ec0e80-intrinsic",
+    "first": 1536,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-018.json",
+   "sha256": "9de790da12a83a7e294858ec33ef43695cfd1007704af1ff12dbe8ec83ff1e52"
+  },
+  {
+   "id": "four-019",
+   "params": {
+    "stage": "six-o110-cascade-d4ce02ec0e80-intrinsic",
+    "first": 2048,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-019.json",
+   "sha256": "5efbb82038830b56ca42b253bb8654895644025259abfe08cb1ad87739195b52"
+  },
+  {
+   "id": "four-020",
+   "params": {
+    "stage": "six-o110-cascade-d4ce02ec0e80-intrinsic",
+    "first": 2560,
+    "end_exclusive": 2915
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-020.json",
+   "sha256": "7334d1268a253ba353b0d36f460f0ab61dea2240c243c3113d9464ef0b1a7c07"
+  },
+  {
+   "id": "four-021",
+   "params": {
+    "stage": "six-o113-cascade-018175392856-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-021.json",
+   "sha256": "a59944f667e52ea42e225af0ead54f799e0f2137830d88ff4be34399a9cbd1cd"
+  },
+  {
+   "id": "four-022",
+   "params": {
+    "stage": "six-o113-cascade-018175392856-intrinsic",
+    "first": 512,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-022.json",
+   "sha256": "73b26a11b763577f29b459283438fc56457d5b3bec2ff6141d53ac88e37e059b"
+  },
+  {
+   "id": "four-023",
+   "params": {
+    "stage": "six-o113-cascade-018175392856-intrinsic",
+    "first": 1024,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-023.json",
+   "sha256": "5edcba93e4d522c262cb4d04120bda049e9a4471cbaadb37bfcda1c844121acf"
+  },
+  {
+   "id": "four-024",
+   "params": {
+    "stage": "six-o113-cascade-018175392856-intrinsic",
+    "first": 1536,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-024.json",
+   "sha256": "c78b55be9371a8c391a5afc074d7555fbe1efc05dd677278b9ba1fddf5f195b5"
+  },
+  {
+   "id": "four-025",
+   "params": {
+    "stage": "six-o113-cascade-018175392856-intrinsic",
+    "first": 2048,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-025.json",
+   "sha256": "f4d3cfd0b19bc37591cba09df8c3a9d6c1ab7788bdfc67d5ae294bdee1452748"
+  },
+  {
+   "id": "four-026",
+   "params": {
+    "stage": "six-o113-cascade-018175392856-intrinsic",
+    "first": 2560,
+    "end_exclusive": 2859
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-026.json",
+   "sha256": "feef3526bc9c3ae867c21d1b35ae505e6b5ec303111505645ea61f2808084cbc"
+  },
+  {
+   "id": "four-027",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-027.json",
+   "sha256": "19ea527b64630ec1e96294cfbe5f59bfdaee4d4530a921925f54f1058af1fdaf"
+  },
+  {
+   "id": "four-028",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 512,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-028.json",
+   "sha256": "4f70db4fca464d3f1341c5b6ea339185943361e6c047a1466d47eec1d3f252ea"
+  },
+  {
+   "id": "four-029",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 1024,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-029.json",
+   "sha256": "6dfc0f091bc8c4bb1a1985b2ec5a3a96602bfbb0a418b9753af91f985b107ec5"
+  },
+  {
+   "id": "four-030",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 1536,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-030.json",
+   "sha256": "baf020bebbf5480ae896676b30db4b6585e013fde4a968c2419f1c86684d34d2"
+  },
+  {
+   "id": "four-031",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 2048,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-031.json",
+   "sha256": "20c9f98c28de98c352a35c0fdbe015998b5926dab42f1a1800c1860d19511944"
+  },
+  {
+   "id": "four-032",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 2560,
+    "end_exclusive": 3072
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-032.json",
+   "sha256": "bdc84e6fa36fcd032f70b1e47328f854705529d74efeaa6f56930fbc634a792d"
+  },
+  {
+   "id": "four-033",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 3072,
+    "end_exclusive": 3584
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-033.json",
+   "sha256": "6c978f3f5cc63eb1d3a1482f9b4bf28c863144e2bfe54a88a4e59505d590655d"
+  },
+  {
+   "id": "four-034",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 3584,
+    "end_exclusive": 4096
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-034.json",
+   "sha256": "349d6d78411d82106e93429be9ae6fae8b7920b7dad700acd78666cdd4cadc4f"
+  },
+  {
+   "id": "four-035",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 4096,
+    "end_exclusive": 4608
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-035.json",
+   "sha256": "ccd3405451e601ba429e0004c345d35dc3374538b04b01a2b0d1b481f315243b"
+  },
+  {
+   "id": "four-036",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 4608,
+    "end_exclusive": 5120
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-036.json",
+   "sha256": "bf6173a2bad6c2363c1d182f242346ce214782979b663d09279d3d6b3ba47d03"
+  },
+  {
+   "id": "four-037",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 5120,
+    "end_exclusive": 5632
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-037.json",
+   "sha256": "2132a3e4fee0710ccedbe072b3d973b0189e40dc8195e3d0924b2667e2b51d7e"
+  },
+  {
+   "id": "four-038",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 5632,
+    "end_exclusive": 6144
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-038.json",
+   "sha256": "8204fbca9e840cf83772ccbdc00e7de03d3f5aa67b6f8d84de47c8807eecb5c3"
+  },
+  {
+   "id": "four-039",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 6144,
+    "end_exclusive": 6656
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-039.json",
+   "sha256": "8c26de73d292b5680491637805d9422f3b2b1a4a7176e5fda6e7b5e0257f5dd3"
+  },
+  {
+   "id": "four-040",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 6656,
+    "end_exclusive": 7168
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-040.json",
+   "sha256": "7552e7d67c2038fed08ca4c4f41acfebe734f0188b46e674357e48251c019509"
+  },
+  {
+   "id": "four-041",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 7168,
+    "end_exclusive": 7680
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-041.json",
+   "sha256": "7811291b0f526d37e9fe442b7f39bb452640a7d2c7f0917a3567bcdeb877a6a7"
+  },
+  {
+   "id": "four-042",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 7680,
+    "end_exclusive": 8192
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-042.json",
+   "sha256": "daad12be2aa7291027d2dce897572f24edd4f9dbd02aff019f25c820cc615671"
+  },
+  {
+   "id": "four-043",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 8192,
+    "end_exclusive": 8704
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-043.json",
+   "sha256": "43ca8ba9f263330deff8dace7ad141030b433e529d06413692ff7fff1be27359"
+  },
+  {
+   "id": "four-044",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 8704,
+    "end_exclusive": 9216
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-044.json",
+   "sha256": "48f5e408c1079833ff174d9f4ea67a84ab5e88019ac3f8130d2b4a76d7abf4bc"
+  },
+  {
+   "id": "four-045",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 9216,
+    "end_exclusive": 9728
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-045.json",
+   "sha256": "e94b87b9897b74461d1acff03a7eded4e8fd768fa14be4453bf988c5ef054286"
+  },
+  {
+   "id": "four-046",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 9728,
+    "end_exclusive": 10240
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-046.json",
+   "sha256": "ab9f7971969caa332f8209fa084369854b69dc1419bdfde955b57822b987c614"
+  },
+  {
+   "id": "four-047",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 10240,
+    "end_exclusive": 10752
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-047.json",
+   "sha256": "d5b3b26b46939efd4181240b89755f344b6427db6968ea2517dfdbff6d49e9e5"
+  },
+  {
+   "id": "four-048",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 10752,
+    "end_exclusive": 11264
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-048.json",
+   "sha256": "a4f0fa362c87506635508f62c358fb943a77c91496203179cad961f67477558f"
+  },
+  {
+   "id": "four-049",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 11264,
+    "end_exclusive": 11776
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-049.json",
+   "sha256": "7130ad077bb90b936c7943cb7a2e22ed61c7e412c531e782b87ec52ade1276bb"
+  },
+  {
+   "id": "four-050",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 11776,
+    "end_exclusive": 12288
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-050.json",
+   "sha256": "95d1502b1e1df27d32fe0174633ba960de3a18b196b8fc1e5b5afdea9fff0cc2"
+  },
+  {
+   "id": "four-051",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 12288,
+    "end_exclusive": 12800
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-051.json",
+   "sha256": "675dff406c28967e32148697e2439e4f5d261d697bc4315be03ebdd2b7193bb7"
+  },
+  {
+   "id": "four-052",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 12800,
+    "end_exclusive": 13312
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-052.json",
+   "sha256": "eca886cb76587ae42e6f462019d515bcbb24e2837e21d7fb6fc548cb99728bbb"
+  },
+  {
+   "id": "four-053",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 13312,
+    "end_exclusive": 13824
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-053.json",
+   "sha256": "93b907b5e9235bbbf2fa357a3226418a4940cbe2dae65034014ed12fcdb681fb"
+  },
+  {
+   "id": "four-054",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 13824,
+    "end_exclusive": 14336
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-054.json",
+   "sha256": "1bb0d08771777d4c5f78e0260aa212f08aa1f1025fb30552ef3ffdc67115af77"
+  },
+  {
+   "id": "four-055",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 14336,
+    "end_exclusive": 14848
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-055.json",
+   "sha256": "0be2b98fce2da4d852670bba6debd7f82c6bb2a94d2cbde8fe06c95e8486b041"
+  },
+  {
+   "id": "four-056",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 14848,
+    "end_exclusive": 15360
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-056.json",
+   "sha256": "a76667bd4c16acea472f535359d64f087e0292011cccf4f6029ef0f34b462389"
+  },
+  {
+   "id": "four-057",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 15360,
+    "end_exclusive": 15872
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-057.json",
+   "sha256": "35dab38e718fef0a06a94c94e17e034b6dde726a82b24b1ea567eb58d8185647"
+  },
+  {
+   "id": "four-058",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 15872,
+    "end_exclusive": 16384
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-058.json",
+   "sha256": "de14a0723bcd3faaf2e647d639fb9f06d4a3dca3e691ed9a016f6f844b998f22"
+  },
+  {
+   "id": "four-059",
+   "params": {
+    "stage": "six-o116-cascade-163fc9301f3c-intrinsic",
+    "first": 16384,
+    "end_exclusive": 16780
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-059.json",
+   "sha256": "9cef07b092420060fed3213335e396a8616273cfd58863ba14ad6e39d82fe6d8"
+  },
+  {
+   "id": "four-060",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-060.json",
+   "sha256": "f47986ba35029b839cb27042e7f6367845a6436ef8f6d339c74fe4664ba207bf"
+  },
+  {
+   "id": "four-061",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 512,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-061.json",
+   "sha256": "3d49b83594820755d5eaf42aa0af335e55599d911534d5bac87ef1ab3ee7b948"
+  },
+  {
+   "id": "four-062",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 1024,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-062.json",
+   "sha256": "b3b10af0677fea2d57b0cb1a40bfca6a48a020eeb9028be661690b965d2088b8"
+  },
+  {
+   "id": "four-063",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 1536,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-063.json",
+   "sha256": "936eb7a87d2ab6ec71f0783b2bb7d75072002f434771d21daf1dcf97201427ad"
+  },
+  {
+   "id": "four-064",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 2048,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-064.json",
+   "sha256": "d331184c5605db59c2bc39d628117b6120a278899aff0b12695b39b68d549b72"
+  },
+  {
+   "id": "four-065",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 2560,
+    "end_exclusive": 3072
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-065.json",
+   "sha256": "1a38c5830cc3674800357c7af8b724adaabaa84000b5d66b2a67cd739b86343b"
+  },
+  {
+   "id": "four-066",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 3072,
+    "end_exclusive": 3584
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-066.json",
+   "sha256": "4370d5d9f9bfbf38284eb2ad6128a91f3025497adb14f2cdb7a2d63fb37088df"
+  },
+  {
+   "id": "four-067",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 3584,
+    "end_exclusive": 4096
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-067.json",
+   "sha256": "88ef4d4f580f710c6d62f8e3e51d0df0d19215e5e3a8ef74b1b3dd12d01bce17"
+  },
+  {
+   "id": "four-068",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 4096,
+    "end_exclusive": 4608
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-068.json",
+   "sha256": "26ffab550dfca866df2048f7ccee79815db970a298f5c6eb7ad315515cefb5da"
+  },
+  {
+   "id": "four-069",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 4608,
+    "end_exclusive": 5120
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-069.json",
+   "sha256": "5f525ad2cd001f1f06345f4d6642cc8672dc7a7c74c31fe239963d948b1fd53e"
+  },
+  {
+   "id": "four-070",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 5120,
+    "end_exclusive": 5632
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-070.json",
+   "sha256": "1c95eba09a19257c496908889b85a7085813f10df23505613a3fa9d10327f252"
+  },
+  {
+   "id": "four-071",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 5632,
+    "end_exclusive": 6144
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-071.json",
+   "sha256": "cad5d7f7ed5ae8fe822b33931c0da9e8cae3061e8c93823214e6ee7139827e79"
+  },
+  {
+   "id": "four-072",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 6144,
+    "end_exclusive": 6656
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-072.json",
+   "sha256": "7f5cbcc4bb979459fa8983b478a2cde8f7ddf3332aab3dc699dc21099b8ef1df"
+  },
+  {
+   "id": "four-073",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 6656,
+    "end_exclusive": 7168
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-073.json",
+   "sha256": "9c4c4f97e11c35b3ec26654235e5dd7b9a089e90e98b0a431fce6c23bc239831"
+  },
+  {
+   "id": "four-074",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 7168,
+    "end_exclusive": 7680
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-074.json",
+   "sha256": "4a918620853a09dae57d489d8ea2e3dc2ebfef470a18240642d7bc1dda55ec05"
+  },
+  {
+   "id": "four-075",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 7680,
+    "end_exclusive": 8192
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-075.json",
+   "sha256": "d7a21dc35287d124e2de29e3a0d39d4e77d89737ca0c7eb3d025f5e011293096"
+  },
+  {
+   "id": "four-076",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 8192,
+    "end_exclusive": 8704
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-076.json",
+   "sha256": "e9004724481bd3bc4b368dcb5d58ff82d25c57aa273d48cbc51646829c2cb7d8"
+  },
+  {
+   "id": "four-077",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 8704,
+    "end_exclusive": 9216
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-077.json",
+   "sha256": "b831bcab886808dc587ef358bec1649c200527e1c4e4470e3b1f874fe177a878"
+  },
+  {
+   "id": "four-078",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 9216,
+    "end_exclusive": 9728
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-078.json",
+   "sha256": "02c5465c7e9e9407a8d6122a5cfe5179abecfde7eddfe1ed72153e0797f89c23"
+  },
+  {
+   "id": "four-079",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 9728,
+    "end_exclusive": 10240
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-079.json",
+   "sha256": "d9a497f5969cd1774ab7b4085e0868e72b42c6ae9a7d1809083d615a3a4d8693"
+  },
+  {
+   "id": "four-080",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 10240,
+    "end_exclusive": 10752
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-080.json",
+   "sha256": "19782828ce8f258bd63db45b7047ad11423fc64beec19b9958e18b7e09163c36"
+  },
+  {
+   "id": "four-081",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 10752,
+    "end_exclusive": 11264
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-081.json",
+   "sha256": "f209af1abaf3456650ea6dd8c05e3e27cf5a30dd14f7cb496ed88b670f6b0e49"
+  },
+  {
+   "id": "four-082",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 11264,
+    "end_exclusive": 11776
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-082.json",
+   "sha256": "6b2864c7b202b45a5e35fb0f9a0fe854d1487a11d25738f0055dae125072461d"
+  },
+  {
+   "id": "four-083",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 11776,
+    "end_exclusive": 12288
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-083.json",
+   "sha256": "3de8a85cb900246c5b8f0a44f67b4cc2586cf37faf27f64440bdeace3f130b16"
+  },
+  {
+   "id": "four-084",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 12288,
+    "end_exclusive": 12800
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-084.json",
+   "sha256": "f33feb48e954755eae10beb03779d2ad3fde6c32eb02d2016d73bc887864f3bb"
+  },
+  {
+   "id": "four-085",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 12800,
+    "end_exclusive": 13312
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-085.json",
+   "sha256": "79d5e92af627aaf965cbf3f091fa0fd5b4c6e8aece25a2162ef69003590332c9"
+  },
+  {
+   "id": "four-086",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 13312,
+    "end_exclusive": 13824
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-086.json",
+   "sha256": "180076b4cabee320fded97975f88e42441a3a821d95776c00e5b1beb1e6dc2cb"
+  },
+  {
+   "id": "four-087",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 13824,
+    "end_exclusive": 14336
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-087.json",
+   "sha256": "6f5b9925e386eb3ecb5c6325a69614ca8d73ee6b845af620f30ce35a896b1778"
+  },
+  {
+   "id": "four-088",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 14336,
+    "end_exclusive": 14848
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-088.json",
+   "sha256": "56b8f66d838c26d802e4de29929d65be843f13684aacb5bedc2a3d380d1f15dc"
+  },
+  {
+   "id": "four-089",
+   "params": {
+    "stage": "six-o118-cascade-bd9a52173335-intrinsic",
+    "first": 14848,
+    "end_exclusive": 14864
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-089.json",
+   "sha256": "4f3fd8df26f46a3e05307eee993f585b29e096e5d5c701164b577aea2ded270d"
+  },
+  {
+   "id": "four-090",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-090.json",
+   "sha256": "1e9eef58edad4ba7631d704c19541ea8bb43af94a23b4ada62d1a665b99f1e91"
+  },
+  {
+   "id": "four-091",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 512,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-091.json",
+   "sha256": "6be7283c827ba8791ed7a716cedc4cfc3daa731e65024ced116b898b5943159e"
+  },
+  {
+   "id": "four-092",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 1024,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-092.json",
+   "sha256": "bece0f6d0efa13e45b542c61b10399608ead974fb70c48e82da23574642c0eec"
+  },
+  {
+   "id": "four-093",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 1536,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-093.json",
+   "sha256": "e80ecca70ee7be53a3468e43a008798d5d1c7e33a4721fa20b1911a531e264fd"
+  },
+  {
+   "id": "four-094",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 2048,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-094.json",
+   "sha256": "c5b848c5cfb2f31fcfdd87591c9e989dce106bff75fb052acfc45a182f2cd400"
+  },
+  {
+   "id": "four-095",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 2560,
+    "end_exclusive": 3072
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-095.json",
+   "sha256": "89a85d7e9569910ca4c187f57539d9930cfb49db67a9a1c53bf669e4b343b5fe"
+  },
+  {
+   "id": "four-096",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 3072,
+    "end_exclusive": 3584
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-096.json",
+   "sha256": "155e9a664918bf24d8c473d5b2340fcab939c7d237c6f38132405a8e0424528e"
+  },
+  {
+   "id": "four-097",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 3584,
+    "end_exclusive": 4096
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-097.json",
+   "sha256": "2812e131efd6d53d85432dff8f33b4ac4f38b61ebf4d33a901dbd6c738467c97"
+  },
+  {
+   "id": "four-098",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 4096,
+    "end_exclusive": 4608
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-098.json",
+   "sha256": "498c88286626d40feb0ed6c7ab9ba05f273b2f8cf8b44bc974fdf1022b62ac78"
+  },
+  {
+   "id": "four-099",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 4608,
+    "end_exclusive": 5120
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-099.json",
+   "sha256": "5b66619128898bbc400fa522cfde077ca4b9c3e54b9139d6f9f7db00507f74ab"
+  },
+  {
+   "id": "four-100",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 5120,
+    "end_exclusive": 5632
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-100.json",
+   "sha256": "bc9ccf5d7c2725f0db9bc1cfceb17bad52703b307b106ac9cbb5d54833468655"
+  },
+  {
+   "id": "four-101",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 5632,
+    "end_exclusive": 6144
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-101.json",
+   "sha256": "0e42fb7245f0327417bbaa0a786790f1748271436833e2a6dd996e92ffd19a68"
+  },
+  {
+   "id": "four-102",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 6144,
+    "end_exclusive": 6656
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-102.json",
+   "sha256": "7c6cdb0361729c6a49bbf475df54e0fad138d49a9781eff9d54de1883fb65f01"
+  },
+  {
+   "id": "four-103",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 6656,
+    "end_exclusive": 7168
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-103.json",
+   "sha256": "fa54876858bc27a03ff06402addac658d909489e80e475358dff5c69a6cc2e8a"
+  },
+  {
+   "id": "four-104",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 7168,
+    "end_exclusive": 7680
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-104.json",
+   "sha256": "c39273d48fb32ce8fd7aa2ce5a434121eac8a0feefab8827805da3fa7c53fa82"
+  },
+  {
+   "id": "four-105",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 7680,
+    "end_exclusive": 8192
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-105.json",
+   "sha256": "e1bb05c79c2ad97e2fe06e21be1d48ad0dfbb6fede1cbb92923b6a5bdd609ab8"
+  },
+  {
+   "id": "four-106",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 8192,
+    "end_exclusive": 8704
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-106.json",
+   "sha256": "95eab16701835918ca53ad9f1cfec3adc305da21138fe3de17a8a4da7dcf87ea"
+  },
+  {
+   "id": "four-107",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 8704,
+    "end_exclusive": 9216
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-107.json",
+   "sha256": "abf4e68b481d667f74eb540bae0b644a74e6badc17b32e72eeddfb0f87159d10"
+  },
+  {
+   "id": "four-108",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 9216,
+    "end_exclusive": 9728
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-108.json",
+   "sha256": "c01bb7d6417e376d70bf901fba26ebce34b973b3c9d5e2751dd3dc676f78d840"
+  },
+  {
+   "id": "four-109",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 9728,
+    "end_exclusive": 10240
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-109.json",
+   "sha256": "a8affdb091d4db410a0a9834d04bea4adfb7418d97a710ce3a93e55097c5a5fa"
+  },
+  {
+   "id": "four-110",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 10240,
+    "end_exclusive": 10752
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-110.json",
+   "sha256": "fb33f5a16d69ea247b9a99832f3db1ecc800da227fc8bff13418ef3e879c060d"
+  },
+  {
+   "id": "four-111",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 10752,
+    "end_exclusive": 11264
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-111.json",
+   "sha256": "6736a8d235d5f9980a5cff0f0b6fe69c551ab4e88e4b94a1db8562b9784a1e51"
+  },
+  {
+   "id": "four-112",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 11264,
+    "end_exclusive": 11776
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-112.json",
+   "sha256": "92a469bfeaad68a2064a8212185be7fe4adf9b30bd4d026c72c345634f4b8273"
+  },
+  {
+   "id": "four-113",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 11776,
+    "end_exclusive": 12288
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-113.json",
+   "sha256": "c7356f7d444278ab4d8b9609cf93f60a1b707e3bb09528cf1d97d1d23d4021ef"
+  },
+  {
+   "id": "four-114",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 12288,
+    "end_exclusive": 12800
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-114.json",
+   "sha256": "eb38c9545163796b9df797324152a1c9b61dce157158d5845d1599114e0e5872"
+  },
+  {
+   "id": "four-115",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 12800,
+    "end_exclusive": 13312
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-115.json",
+   "sha256": "dbb90d64757475bd21e48d05aacd02aab8dff9b3728dfa9d1a1c1459ad8a9dd3"
+  },
+  {
+   "id": "four-116",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 13312,
+    "end_exclusive": 13824
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-116.json",
+   "sha256": "4d73d4de29863ef45dcc9c94ccea07676befacd6ad43599e2521d66d49d7c948"
+  },
+  {
+   "id": "four-117",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 13824,
+    "end_exclusive": 14336
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-117.json",
+   "sha256": "98aca1792cf3cd8fe753e4cb96c27a34576cb0ba0c59c573fd6db288b86cef49"
+  },
+  {
+   "id": "four-118",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 14336,
+    "end_exclusive": 14848
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-118.json",
+   "sha256": "c222d3e189553b22f9732ef47fac0bb67c5b26f04e5a37d9c5fc024e421f964a"
+  },
+  {
+   "id": "four-119",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 14848,
+    "end_exclusive": 15360
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-119.json",
+   "sha256": "afe3daf01c7e8bd85951a2403c8feb5fa4482ea84758f0b583ea36f282e6050c"
+  },
+  {
+   "id": "four-120",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 15360,
+    "end_exclusive": 15872
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-120.json",
+   "sha256": "4e39618777d8222c27f35be95d64d23b391d6caca43d47d95c3a84add899998d"
+  },
+  {
+   "id": "four-121",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 15872,
+    "end_exclusive": 16384
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-121.json",
+   "sha256": "671aa4bf02afbb61367ed1c8a653b9765ba549b19cc4b37255174c79a835028f"
+  },
+  {
+   "id": "four-122",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 16384,
+    "end_exclusive": 16896
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-122.json",
+   "sha256": "9601baa57a1f01eaa397a61a48fefe182a7f3e0e6d563c80b7e3f06441592bc2"
+  },
+  {
+   "id": "four-123",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 16896,
+    "end_exclusive": 17408
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-123.json",
+   "sha256": "3df5217be93e18d676f9b01e3e370c1e15e7e18713e77a10be80a7d78c464e20"
+  },
+  {
+   "id": "four-124",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 17408,
+    "end_exclusive": 17920
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-124.json",
+   "sha256": "e12539194aa9693e6ff364f533e5092df8bded279b160756f62045d724c7ea9f"
+  },
+  {
+   "id": "four-125",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 17920,
+    "end_exclusive": 18432
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-125.json",
+   "sha256": "f85f2a0c365d6b581b39ea94b308401e535a6b99512ce53c1c3a2a4665ddb373"
+  },
+  {
+   "id": "four-126",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 18432,
+    "end_exclusive": 18944
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-126.json",
+   "sha256": "c8146c64119a817a10257c79cd52e629d5438bd724395c8e880a03bad9b150d1"
+  },
+  {
+   "id": "four-127",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 18944,
+    "end_exclusive": 19456
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-127.json",
+   "sha256": "dcf1918fd7c5089943e5e718b43e95cab425f3b68018c35800bef550ce926347"
+  },
+  {
+   "id": "four-128",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 19456,
+    "end_exclusive": 19968
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-128.json",
+   "sha256": "3dad52cd86744094970547bcbc0df47e8b42475693f8623ef8b0e1fc4ea6938d"
+  },
+  {
+   "id": "four-129",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 19968,
+    "end_exclusive": 20480
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-129.json",
+   "sha256": "b85b6ccfd3f45f95b76359a398f6d1184b08a40b534d85a5c6f1de42fd16573e"
+  },
+  {
+   "id": "four-130",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 20480,
+    "end_exclusive": 20992
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-130.json",
+   "sha256": "3a47e33a29d30aaeff1ab70badf33ea5920703ca8f07f2f9aae26526ba09a2b1"
+  },
+  {
+   "id": "four-131",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 20992,
+    "end_exclusive": 21504
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-131.json",
+   "sha256": "0d0e595721b0401f0e05db531ab277b1f63b8ae296b17875bffecbd204d5356b"
+  },
+  {
+   "id": "four-132",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 21504,
+    "end_exclusive": 22016
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-132.json",
+   "sha256": "516b46be7977c2199bcbf290ad82001ddf2cf0062be80736ae5c803cb477eb5b"
+  },
+  {
+   "id": "four-133",
+   "params": {
+    "stage": "six-o118-cascade-d48c8376621c-intrinsic",
+    "first": 22016,
+    "end_exclusive": 22191
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-133.json",
+   "sha256": "74baf06b529ed00355e9cdedff495f984f681f6cd0d34e67fb186cb36ffaf5f9"
+  },
+  {
+   "id": "four-134",
+   "params": {
+    "stage": "six-o119-cascade-f7d4bc7739d4-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-134.json",
+   "sha256": "2b1fbd3b80f72ce3db058fd9e0d260797914cbdbf836714df34afd705486bf4b"
+  },
+  {
+   "id": "four-135",
+   "params": {
+    "stage": "six-o119-cascade-f7d4bc7739d4-intrinsic",
+    "first": 512,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-135.json",
+   "sha256": "53fdc43cd6301687430a842b462512155726433f6892a9ca2a808cd278620baa"
+  },
+  {
+   "id": "four-136",
+   "params": {
+    "stage": "six-o119-cascade-f7d4bc7739d4-intrinsic",
+    "first": 1024,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-136.json",
+   "sha256": "a3b804d429de2553d940046ba3922af503037488781b294ff7b4509a45b609e5"
+  },
+  {
+   "id": "four-137",
+   "params": {
+    "stage": "six-o119-cascade-f7d4bc7739d4-intrinsic",
+    "first": 1536,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-137.json",
+   "sha256": "265378fcd1b84b132035f3f1f6cd428ead32cd4b98ad665874c268325d877c11"
+  },
+  {
+   "id": "four-138",
+   "params": {
+    "stage": "six-o119-cascade-f7d4bc7739d4-intrinsic",
+    "first": 2048,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-138.json",
+   "sha256": "4e33e2cd8658ff70128333f80ce1f344fa2d105df4b8a61b0713075cf88d3963"
+  },
+  {
+   "id": "four-139",
+   "params": {
+    "stage": "six-o119-cascade-f7d4bc7739d4-intrinsic",
+    "first": 2560,
+    "end_exclusive": 3072
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-139.json",
+   "sha256": "189df39ee48ed3274a56d2cd7941478adebafa7e4b5c8edef98df0209d3c0478"
+  },
+  {
+   "id": "four-140",
+   "params": {
+    "stage": "six-o119-cascade-f7d4bc7739d4-intrinsic",
+    "first": 3072,
+    "end_exclusive": 3584
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-140.json",
+   "sha256": "b81115925a14bf343c4589d0fb3e4ced69a59e2f1c84c7b372826aee8504c3d7"
+  },
+  {
+   "id": "four-141",
+   "params": {
+    "stage": "six-o119-cascade-f7d4bc7739d4-intrinsic",
+    "first": 3584,
+    "end_exclusive": 4096
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-141.json",
+   "sha256": "084a58731bd13fbc695792b5d64092a082f5f09f9456b6c1467fe8c58b7abcd9"
+  },
+  {
+   "id": "four-142",
+   "params": {
+    "stage": "six-o119-cascade-f7d4bc7739d4-intrinsic",
+    "first": 4096,
+    "end_exclusive": 4608
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-142.json",
+   "sha256": "1d6bfe6c3ee273dab610cd4f012b347ed254b683e6754604e24b0502ebb14214"
+  },
+  {
+   "id": "four-143",
+   "params": {
+    "stage": "six-o119-cascade-f7d4bc7739d4-intrinsic",
+    "first": 4608,
+    "end_exclusive": 5026
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-143.json",
+   "sha256": "0bdadeddc1c9a53d605e98717f4d0f3f61919611e0d01a6c8b9fe3674ed2b053"
+  },
+  {
+   "id": "four-144",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-144.json",
+   "sha256": "70c5bb944eec93901c4720a5aefde9f014cc2fdaf7765c9c352b917162495955"
+  },
+  {
+   "id": "four-145",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 512,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-145.json",
+   "sha256": "ad357ff5efa5dec1242440d7004224483ccd625a4f4b861539b0b1e0be1e56d7"
+  },
+  {
+   "id": "four-146",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 1024,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-146.json",
+   "sha256": "36d299b2e9599361d1527428f2536cf95c30ceddcc6b40e7a51e039dc17c3593"
+  },
+  {
+   "id": "four-147",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 1536,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-147.json",
+   "sha256": "8a8c29cd5b78bb2a7ccc8d50063b6122f76e48de402301184a889e9e3ec37b1f"
+  },
+  {
+   "id": "four-148",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 2048,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-148.json",
+   "sha256": "9389bf6d61fe2cda7b33101b14a29a14df9ede4825b76ff424ee0ce38223717c"
+  },
+  {
+   "id": "four-149",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 2560,
+    "end_exclusive": 3072
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-149.json",
+   "sha256": "58825c3ec9a510300675cddb0e07fcf4a3d9d90824a883b2ed6a5509565351d5"
+  },
+  {
+   "id": "four-150",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 3072,
+    "end_exclusive": 3584
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-150.json",
+   "sha256": "08f8d4b40a532ab40b47317b241f4f83b3f653a72327c5f7da438e7be49d2aba"
+  },
+  {
+   "id": "four-151",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 3584,
+    "end_exclusive": 4096
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-151.json",
+   "sha256": "1b9d2b0f14c7d00d3d915e58151cd0bf3fb547d971e802a307a4f5ce46564a0e"
+  },
+  {
+   "id": "four-152",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 4096,
+    "end_exclusive": 4608
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-152.json",
+   "sha256": "cf4392b54dd27b338d74bd8b3fc274062338524fece499d7eb7aa6a89d0763fd"
+  },
+  {
+   "id": "four-153",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 4608,
+    "end_exclusive": 5120
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-153.json",
+   "sha256": "17634731962e72259ab8430c826e833beb8393b2af7ee9d56096b1e0dde73bbe"
+  },
+  {
+   "id": "four-154",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 5120,
+    "end_exclusive": 5632
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-154.json",
+   "sha256": "4c8c57986a775c602da97b192dddf4aceb5230dac4da40d13e9439160535cc80"
+  },
+  {
+   "id": "four-155",
+   "params": {
+    "stage": "six-o124-cascade-040cad0a2f6b-intrinsic",
+    "first": 5632,
+    "end_exclusive": 5893
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-155.json",
+   "sha256": "0be724fedcb909d6d8e5b2afb711f9ae3420f272cacffde68a240774af4048c6"
+  },
+  {
+   "id": "four-156",
+   "params": {
+    "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-156.json",
+   "sha256": "0b0b61989c335fd1562d8f549f99b0cc007a800f648c5568a7145d1d28810f56"
+  },
+  {
+   "id": "four-157",
+   "params": {
+    "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+    "first": 512,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-157.json",
+   "sha256": "7ebd8d596ef9a76f11beadf9bcf16a03a02ef5ff3785f46d7b508461257ad75e"
+  },
+  {
+   "id": "four-158",
+   "params": {
+    "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+    "first": 1024,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-158.json",
+   "sha256": "09f9a28e30633bdc4f5ea3eea7c91f8e33c5cadc9b6b7c3a9e637da0b3eb36c3"
+  },
+  {
+   "id": "four-159",
+   "params": {
+    "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+    "first": 1536,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-159.json",
+   "sha256": "210841b29d0b6a246c1e1772cc1b62099392beb18e543758940b66779901515f"
+  },
+  {
+   "id": "four-160",
+   "params": {
+    "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+    "first": 2048,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-160.json",
+   "sha256": "50f6201c98c94e915987a5bd0de070fc4762e129fae732fdb8ee2fc5be92226a"
+  },
+  {
+   "id": "four-161",
+   "params": {
+    "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+    "first": 2560,
+    "end_exclusive": 3072
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-161.json",
+   "sha256": "123d14700a01a2cf6b11a3d35623a06e2990fcf95fe908b0410f96684b0b75b2"
+  },
+  {
+   "id": "four-162",
+   "params": {
+    "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+    "first": 3072,
+    "end_exclusive": 3584
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-162.json",
+   "sha256": "0539900345eb205759065b55c55c35155a580a2c74d9f8401fa612905640b0cd"
+  },
+  {
+   "id": "four-163",
+   "params": {
+    "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+    "first": 3584,
+    "end_exclusive": 4096
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-163.json",
+   "sha256": "380eb83063fe83d01e8689e650f701fc890966978adb0f030a000be971b40da5"
+  },
+  {
+   "id": "four-164",
+   "params": {
+    "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+    "first": 4096,
+    "end_exclusive": 4608
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-164.json",
+   "sha256": "baacd16f54c6b35c37cb2453a776d6d1a274542f13bb5d93e3de7417948d8f66"
+  },
+  {
+   "id": "four-165",
+   "params": {
+    "stage": "six-o125-cascade-3c0c55a081f9-intrinsic",
+    "first": 4608,
+    "end_exclusive": 4912
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-165.json",
+   "sha256": "5bda15f3e275cc7278b6a98d53863cfd234479b5716c419d903be4c2205ffa61"
+  },
+  {
+   "id": "four-166",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-166.json",
+   "sha256": "b946a0438c957d497a5efd60599962237e7aedb15ca52096d5bbe403e090ace1"
+  },
+  {
+   "id": "four-167",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 512,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-167.json",
+   "sha256": "c7876e2419159be27c6e4b7d287f38e84dd39aad88535b3d85e7ddb8e926a3f7"
+  },
+  {
+   "id": "four-168",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 1024,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-168.json",
+   "sha256": "4339bbea3e718fa3502867c4cd76f5a00901aeb35b03b8046a1b59c491035cd1"
+  },
+  {
+   "id": "four-169",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 1536,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-169.json",
+   "sha256": "e54ded069b0d4f84ce6c9bfb5b15eaaa70083562cfbfb37a9c19892279a29143"
+  },
+  {
+   "id": "four-170",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 2048,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-170.json",
+   "sha256": "47c7ad98b0df9d6f326cadcecd575131d71b1a3d0ea99ba1847f7b78e5d1994c"
+  },
+  {
+   "id": "four-171",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 2560,
+    "end_exclusive": 3072
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-171.json",
+   "sha256": "5f185095b36e6c57df35dbd8342faacdeb78884bed4fa0a22857bd573a4f1d99"
+  },
+  {
+   "id": "four-172",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 3072,
+    "end_exclusive": 3584
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-172.json",
+   "sha256": "1299abad1c0869662a232b2f5349f686b224bab70fef8b36e4a3d752b41ac377"
+  },
+  {
+   "id": "four-173",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 3584,
+    "end_exclusive": 4096
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-173.json",
+   "sha256": "90ebb366f8a10b16565ce042b41460a513b53f551348e08d6b5ee82dad961b7f"
+  },
+  {
+   "id": "four-174",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 4096,
+    "end_exclusive": 4608
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-174.json",
+   "sha256": "49e4d12c4ce72a8fe4b0f8aa6ab4fcb3fe07693b5558f43e30a13197b1132cc8"
+  },
+  {
+   "id": "four-175",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 4608,
+    "end_exclusive": 5120
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-175.json",
+   "sha256": "5b7ddf2692ec3179fbbacdd83acef200290eb41a402b20952affcca3a14ca1a5"
+  },
+  {
+   "id": "four-176",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 5120,
+    "end_exclusive": 5632
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-176.json",
+   "sha256": "364ac28a6f5eba22206c28e6bbbca5e3046529089b21a34dab1437a7dc11cb5e"
+  },
+  {
+   "id": "four-177",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 5632,
+    "end_exclusive": 6144
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-177.json",
+   "sha256": "8925916777d7ad88da26f84f93cc4e0c4faa17022c45f56990995119b1e04653"
+  },
+  {
+   "id": "four-178",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 6144,
+    "end_exclusive": 6656
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-178.json",
+   "sha256": "d5ba7e176f8590b73bcdc6b7850827b4fdb49fb0db652b429ffd2496877f518c"
+  },
+  {
+   "id": "four-179",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 6656,
+    "end_exclusive": 7168
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-179.json",
+   "sha256": "6cba05346b4a554265fd8cfbb6d1dce66911715e7f76045df5643c4a7c79482f"
+  },
+  {
+   "id": "four-180",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 7168,
+    "end_exclusive": 7680
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-180.json",
+   "sha256": "25159a089b2b4f2ebc980ab70063473e91e38aaed0cf3f053a6091aca009b6be"
+  },
+  {
+   "id": "four-181",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 7680,
+    "end_exclusive": 8192
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-181.json",
+   "sha256": "038f71017f99eddbac6f438e79cfe8faead556a9b687a3165d108acb37e6618d"
+  },
+  {
+   "id": "four-182",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 8192,
+    "end_exclusive": 8704
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-182.json",
+   "sha256": "b548bf95f91bbad3153aaf568815bff30d3950ff02e5f2d1481e062549b704e1"
+  },
+  {
+   "id": "four-183",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 8704,
+    "end_exclusive": 9216
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-183.json",
+   "sha256": "ed2bc19380f48cec3e64a14547c533f612de2b8c7c3a206ee0cef884a3f2650c"
+  },
+  {
+   "id": "four-184",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 9216,
+    "end_exclusive": 9728
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-184.json",
+   "sha256": "61a22ee137c5dbc635b23dcda298d5c800d5c668666dd5a7aed2b006136e666e"
+  },
+  {
+   "id": "four-185",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 9728,
+    "end_exclusive": 10240
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-185.json",
+   "sha256": "5eb258bb3f492fc0be44ee879b55ba09c716aefcc494bac152a6c2316827d353"
+  },
+  {
+   "id": "four-186",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 10240,
+    "end_exclusive": 10752
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-186.json",
+   "sha256": "40a694f95afa2885d0dc073b7754e7494a8a755264cd74c906b23c376f6d110f"
+  },
+  {
+   "id": "four-187",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 10752,
+    "end_exclusive": 11264
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-187.json",
+   "sha256": "fd975aeb9c1d726ad72c75839b0eddd085483c5caf201b67c9784cc09ce35676"
+  },
+  {
+   "id": "four-188",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 11264,
+    "end_exclusive": 11776
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-188.json",
+   "sha256": "ef0a1892610ced1864ec87a013948c82b0605fea9f2960c8df28eaa6e3a3d96c"
+  },
+  {
+   "id": "four-189",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 11776,
+    "end_exclusive": 12288
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-189.json",
+   "sha256": "2f9c6a25e69bdbc943de0a7a49ca1893b6dc86d069e0d0f0de197f8cef2ad49c"
+  },
+  {
+   "id": "four-190",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 12288,
+    "end_exclusive": 12800
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-190.json",
+   "sha256": "d0518c03ff0779085d7f99959ccdec2028e5f7292d66f79fed6c6e4e7a94ae88"
+  },
+  {
+   "id": "four-191",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 12800,
+    "end_exclusive": 13312
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-191.json",
+   "sha256": "a49d849c23236439c437800c67e8729b8623763425770dc56544b71e07cdb7d8"
+  },
+  {
+   "id": "four-192",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 13312,
+    "end_exclusive": 13824
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-192.json",
+   "sha256": "f0002bee6e7563484c689ccaad30feb37f927bc90ce27a953752eade0c64b216"
+  },
+  {
+   "id": "four-193",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 13824,
+    "end_exclusive": 14336
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-193.json",
+   "sha256": "859ec2ece6e6c85803d7d8835f41b9b444e821a496ac674d1a6380ef382f6f4b"
+  },
+  {
+   "id": "four-194",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 14336,
+    "end_exclusive": 14848
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-194.json",
+   "sha256": "7a4c2ac1c44e18ee9c3b97c925b0085fc90ec4322b4b87060f4ccbb2f9a1127a"
+  },
+  {
+   "id": "four-195",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 14848,
+    "end_exclusive": 15360
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-195.json",
+   "sha256": "2f9d122051ab96467e864eb5b3efaf65f2143fb8ee47ba883421e53a45c39365"
+  },
+  {
+   "id": "four-196",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 15360,
+    "end_exclusive": 15872
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-196.json",
+   "sha256": "b5d7f05e787c03a7af036f553ac40b4164e16c73357ea86ea172755a5eb9e125"
+  },
+  {
+   "id": "four-197",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 15872,
+    "end_exclusive": 16384
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-197.json",
+   "sha256": "b5ff6779f1f0e8975474926bf7944f6c6a9333b86c77c19f91c3066b8f3f7f79"
+  },
+  {
+   "id": "four-198",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 16384,
+    "end_exclusive": 16896
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-198.json",
+   "sha256": "bac44ef98dbee8bc613afbe9ed9f526a562b5d2003e55cfb747d5edbd927872a"
+  },
+  {
+   "id": "four-199",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 16896,
+    "end_exclusive": 17408
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-199.json",
+   "sha256": "8a10ba2966393bed6970d29bd994ea9374f34137ff097b53de7b1956921fd4d5"
+  },
+  {
+   "id": "four-200",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 17408,
+    "end_exclusive": 17920
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-200.json",
+   "sha256": "c32e21c165694079add79fe5acdf9ad122517d15f0f63349c2b24bb6258509bb"
+  },
+  {
+   "id": "four-201",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 17920,
+    "end_exclusive": 18432
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-201.json",
+   "sha256": "2e670b0989a8bdc4c01f73674664cfae0279e56bbff2a4014b2541ff1d73f7ea"
+  },
+  {
+   "id": "four-202",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 18432,
+    "end_exclusive": 18944
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-202.json",
+   "sha256": "07a78cfd8df16df849776b6e86c551b704ad743ea5c1a27b1e3fb75b7698d7bc"
+  },
+  {
+   "id": "four-203",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 18944,
+    "end_exclusive": 19456
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-203.json",
+   "sha256": "4151c5f46899a76d0112a393bf2788186dd7661435cefdf29644c1ba88222ee0"
+  },
+  {
+   "id": "four-204",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 19456,
+    "end_exclusive": 19968
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-204.json",
+   "sha256": "42c43e232b2ae2fe09e5dbf0bc4aee28c00dfc01c963194a87b0a9f6d7f30959"
+  },
+  {
+   "id": "four-205",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 19968,
+    "end_exclusive": 20480
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-205.json",
+   "sha256": "39fce7c6554b1c8601b108f3b8f0c7c3b487fcf17176fad5a04e96870e1e9cf4"
+  },
+  {
+   "id": "four-206",
+   "params": {
+    "stage": "six-o135-cascade-6858b87452a8-intrinsic",
+    "first": 20480,
+    "end_exclusive": 20807
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-206.json",
+   "sha256": "edd3ae354559694222f69555e18562417744455188ef9b81ee5d12e24f4e7882"
+  },
+  {
+   "id": "four-207",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 0,
+    "end_exclusive": 512
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-207.json",
+   "sha256": "47fe3e89c65f444414843f50802c3b81f91125d1dc446289bbbf25ee598ecf68"
+  },
+  {
+   "id": "four-208",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 512,
+    "end_exclusive": 1024
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-208.json",
+   "sha256": "be269f82bfffe63c16ea7e2076feb75eb8ce080a4ccc2c7204ae32f0f43f2ffc"
+  },
+  {
+   "id": "four-209",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 1024,
+    "end_exclusive": 1536
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-209.json",
+   "sha256": "b3e996cd93673926c7cf6323368b1c7e2c5a07ad091d1e2d1bc4578278a1146b"
+  },
+  {
+   "id": "four-210",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 1536,
+    "end_exclusive": 2048
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-210.json",
+   "sha256": "4be432cafb65cc26504ab6555e587d320d92815f48e194bf475ebc23a27e1da5"
+  },
+  {
+   "id": "four-211",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 2048,
+    "end_exclusive": 2560
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-211.json",
+   "sha256": "9afa654bd7b81151e332bc1715443f80e4344e9dc500d58849bf3c3978078c01"
+  },
+  {
+   "id": "four-212",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 2560,
+    "end_exclusive": 3072
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-212.json",
+   "sha256": "60aa0a651ab09179abb8645a05bf31790e82ff10369597bcbde9eb2f7dd5fbca"
+  },
+  {
+   "id": "four-213",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 3072,
+    "end_exclusive": 3584
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-213.json",
+   "sha256": "0f601af66989e9f21f32e2af1d54a906b8f0744202182b7e3b67592989753eba"
+  },
+  {
+   "id": "four-214",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 3584,
+    "end_exclusive": 4096
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-214.json",
+   "sha256": "f89d5db590078bd399eb5baede143e5eb63a4c443076ba99d4efed9ae829547d"
+  },
+  {
+   "id": "four-215",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 4096,
+    "end_exclusive": 4608
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-215.json",
+   "sha256": "e41f71e69aa77e2b478e765f8457c764ac441667c701137065f4439bcf3db63e"
+  },
+  {
+   "id": "four-216",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 4608,
+    "end_exclusive": 5120
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-216.json",
+   "sha256": "5600a121d5f2cbdc1b4747658e0d01122e46ec50dbd206269a43a8d77d2159a6"
+  },
+  {
+   "id": "four-217",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 5120,
+    "end_exclusive": 5632
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-217.json",
+   "sha256": "c952e5ae5a468b505034dde3c042ef0bb8e0e15b66f5eea453285f15e59e22e1"
+  },
+  {
+   "id": "four-218",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 5632,
+    "end_exclusive": 6144
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-218.json",
+   "sha256": "3afc913753bcca6670e1618958ee836ff285fbe525964f06dfa2647b2e6a9fb9"
+  },
+  {
+   "id": "four-219",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 6144,
+    "end_exclusive": 6656
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-219.json",
+   "sha256": "fe55151e819245307b4d255bd6ab6735241e7fe719104dfe70bf38322c4f1dde"
+  },
+  {
+   "id": "four-220",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 6656,
+    "end_exclusive": 7168
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-220.json",
+   "sha256": "57ef5c91134c8f1eccffbca6e964a7f8d974e54b7236576bcf4f8358dce8e6f7"
+  },
+  {
+   "id": "four-221",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 7168,
+    "end_exclusive": 7680
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-221.json",
+   "sha256": "2b30ee7f007c121639c4ffe45d45d6bcb37e7934f3841a52b75664f79f9c79a8"
+  },
+  {
+   "id": "four-222",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 7680,
+    "end_exclusive": 8192
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-222.json",
+   "sha256": "ba7a716613a824918deb2f16975955b654d34f04a796c881a1060423c74e755d"
+  },
+  {
+   "id": "four-223",
+   "params": {
+    "stage": "six-o319-cascade-e4e77499db8d-intrinsic",
+    "first": 8192,
+    "end_exclusive": 8260
+   },
+   "output": "research/cs_four_lower_nine/diagonal/batches/four-223.json",
+   "sha256": "71de6b6a12f3bb75ced1ea3a7c0bc0bc2546e2f72eb63369bf8a3691107c70fc"
+  }
+ ]
+}

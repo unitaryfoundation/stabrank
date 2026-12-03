@@ -1,0 +1,108 @@
+{
+  "arithmetic": "Gaussian integer entries of modulus at most 2; exact products and sums",
+  "local_signed_labels": 30,
+  "forbidden_as_shared_in_eight": [
+    [
+      0,
+      1,
+      -1
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      2,
+      -1
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      3,
+      -1
+    ],
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      3,
+      -1
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      2,
+      3,
+      -1
+    ],
+    [
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      1
+    ],
+    [
+      3,
+      3,
+      1
+    ]
+  ],
+  "local_rays_by_number_of_forbidden_stabilizers": {
+    "1": 30,
+    "2": 12,
+    "3": 18
+  },
+  "permutations_by_cycle_type_fixed_positive_rays_projectively_moved_rays": {
+    "((1, 1, 1, 1), 60, 0)": 1,
+    "((1, 1, 2), 15, 44)": 6,
+    "((1, 3), 3, 57)": 8,
+    "((2, 2), 2, 56)": 3,
+    "((4,), 0, 60)": 6
+  }
+}

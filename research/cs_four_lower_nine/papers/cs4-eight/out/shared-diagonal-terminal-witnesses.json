@@ -1,0 +1,263 @@
+{
+  "cells": [
+    {
+      "cell": "anchor-0019100000",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0019100001",
+      "fourth_candidates": 1260
+    },
+    {
+      "cell": "anchor-0019100002",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0019100003",
+      "fourth_candidates": 640
+    },
+    {
+      "cell": "anchor-0019100004",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0019100005",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0019100006",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0019100007",
+      "fourth_candidates": 48
+    },
+    {
+      "cell": "anchor-0019100008",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0019100009",
+      "fourth_candidates": 1
+    },
+    {
+      "cell": "anchor-0019100010",
+      "fourth_candidates": 9
+    },
+    {
+      "cell": "anchor-0019100011",
+      "fourth_candidates": 4
+    },
+    {
+      "cell": "anchor-0019100012",
+      "fourth_candidates": 2
+    },
+    {
+      "cell": "anchor-0019100013",
+      "fourth_candidates": 9
+    },
+    {
+      "cell": "anchor-0019100014",
+      "fourth_candidates": 1
+    },
+    {
+      "cell": "anchor-0019100015",
+      "fourth_candidates": 32
+    },
+    {
+      "cell": "anchor-0019100016",
+      "fourth_candidates": 16
+    },
+    {
+      "cell": "anchor-0019100017",
+      "fourth_candidates": 8
+    },
+    {
+      "cell": "anchor-0019100018",
+      "fourth_candidates": 32
+    },
+    {
+      "cell": "anchor-0019100019",
+      "fourth_candidates": 1
+    },
+    {
+      "cell": "anchor-0019100020",
+      "fourth_candidates": 32
+    },
+    {
+      "cell": "anchor-0019100021",
+      "fourth_candidates": 16
+    },
+    {
+      "cell": "anchor-0019100022",
+      "fourth_candidates": 8
+    },
+    {
+      "cell": "anchor-0019100023",
+      "fourth_candidates": 32
+    },
+    {
+      "cell": "anchor-0143300000",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0143300001",
+      "fourth_candidates": 1260
+    },
+    {
+      "cell": "anchor-0143300002",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0143300003",
+      "fourth_candidates": 640
+    },
+    {
+      "cell": "anchor-0143300004",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0143300005",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0143300006",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0143300007",
+      "fourth_candidates": 48
+    },
+    {
+      "cell": "anchor-0143300008",
+      "fourth_candidates": 0
+    },
+    {
+      "cell": "anchor-0143300009",
+      "fourth_candidates": 1
+    },
+    {
+      "cell": "anchor-0143300010",
+      "fourth_candidates": 9
+    },
+    {
+      "cell": "anchor-0143300011",
+      "fourth_candidates": 4
+    },
+    {
+      "cell": "anchor-0143300012",
+      "fourth_candidates": 2
+    },
+    {
+      "cell": "anchor-0143300013",
+      "fourth_candidates": 9
+    },
+    {
+      "cell": "anchor-0143300014",
+      "fourth_candidates": 1
+    },
+    {
+      "cell": "anchor-0143300015",
+      "fourth_candidates": 32
+    },
+    {
+      "cell": "anchor-0143300016",
+      "fourth_candidates": 16
+    },
+    {
+      "cell": "anchor-0143300017",
+      "fourth_candidates": 8
+    },
+    {
+      "cell": "anchor-0143300018",
+      "fourth_candidates": 32
+    },
+    {
+      "cell": "anchor-0143300019",
+      "fourth_candidates": 1
+    },
+    {
+      "cell": "anchor-0143300020",
+      "fourth_candidates": 32
+    },
+    {
+      "cell": "anchor-0143300021",
+      "fourth_candidates": 16
+    },
+    {
+      "cell": "anchor-0143300022",
+      "fourth_candidates": 8
+    },
+    {
+      "cell": "anchor-0143300023",
+      "fourth_candidates": 32
+    }
+  ],
+  "quads_checked": 4302,
+  "residual_pair_edges": 0,
+  "required_disjoint_conflicts_per_quad": 3,
+  "all_certified_disjoint_conflicts": 12906,
+  "validation": "rank(augmented)>rank(coefficients) for each stored short row subsystem",
+  "field_prime": 524309,
+  "image_of_i": 76250,
+  "calibration_distinct_corrupted_rows": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "row_indices_padding": 255,
+  "pure_independent_four_column_determinant_norm_bound": 256,
+  "witness_file": "shared-diagonal-terminal-witnesses.npz",
+  "witness_sha256": "867c0bab773af3f75509e55773c5ba7f5d24dfeb31f78faa6674d2217d2637cf",
+  "generator_input_sha256": {
+    "anchor-0019100000.npz": "c034b2b15f088f25ca903a410e44727a4d681286981599a3ddba452ff6c1ce0f",
+    "anchor-0019100001.npz": "af550217ca82ae15099dc8e5669b843c086053ec2406c6195ac47ae16de77978",
+    "anchor-0019100002.npz": "72c3cce6891602c29fbe666693af08b9121585fa9959c90dad737518ff40f521",
+    "anchor-0019100003.npz": "fad9f0639b9e5324c847d5806046e7b6e35c70cf0b167f87fc1ede599e8d6821",
+    "anchor-0019100004.npz": "df7fb95b6af84ee5ba641d53739666a94ebbc53726989be804bed70d10633391",
+    "anchor-0019100005.npz": "8f31e984e42797b92e8d1d92922c83b11e672145e4a46d9ad1820e9024ee8345",
+    "anchor-0019100006.npz": "a33d88a4ecba4151184043e0a796f65916b20a04f9e613b5aec6883881270448",
+    "anchor-0019100007.npz": "abcaf2631092b6c78a58e19ce3b14fd56d83c8c469fe48914f9b61e7c1c11bbe",
+    "anchor-0019100008.npz": "a868aaa665dd552893cd71c364e544c0e0e3e927a330e3b4c2b962467ee959e2",
+    "anchor-0019100009.npz": "25c1c5c7e25d8b30f0160430818b2978d4602b869cb6de87576aac920736e0f2",
+    "anchor-0019100010.npz": "615126e93af4ffd3958145b1ed6ba0b5a83723ef63f1981b4def94b4cdb09bbe",
+    "anchor-0019100011.npz": "557f7c2fa38a3b55b6c6259acd7e8f6b85a5aa743f373c608afa2c04df98e466",
+    "anchor-0019100012.npz": "5ebce73f7e590e18a6f75ef7a17bf4284a8995b534a63a5ebd159db4a4bd7340",
+    "anchor-0019100013.npz": "ac6943fb12a96c51d08f0f393f420d51cbc9197b6830467cd702c7ad38001d0e",
+    "anchor-0019100014.npz": "e4e4e8fd8318a92dcb5dc805f53388602e8156fe16ca899d5986c0980b4a6d31",
+    "anchor-0019100015.npz": "1d7e2cef7649d7878af97597f6cd4497bd8b41099fd7b93affe0d1888b371666",
+    "anchor-0019100016.npz": "92e2711883cb0c452ace5703d6b161aa018e7f7b988e13098be6e74dee97b468",
+    "anchor-0019100017.npz": "1ef5024355d0baa8104a1647aac6016c64b216b082b24a75addf79c7ed0c368c",
+    "anchor-0019100018.npz": "c795482f549d06b05444160a1edd96390b5dfe68522f1bad07b1777390f2817b",
+    "anchor-0019100019.npz": "ed9cf44267bbb410a72243f6787f327fb1b45b7415f5b2ed70033b18334f064f",
+    "anchor-0019100020.npz": "abf63d698cde7f6161743752422a6b0e981e7e8df3feeef18bb877be26bd5e69",
+    "anchor-0019100021.npz": "f514fa0ef917a46423ab0d0d846bdaad3e49aaa681f503c61ec6471fc24542d5",
+    "anchor-0019100022.npz": "f1dda3c1d47080cbd84f56958de8ca17379fb506e796693d72dcd22f58c4047e",
+    "anchor-0019100023.npz": "71e68a8c3486d110716f759c21e3c5f322acad77d878ced02924ccc682374e68",
+    "anchor-0143300000.npz": "f52cd3546be83c80319d30a76c16b276d512ab29bd2466eb88926fcfbd2b8767",
+    "anchor-0143300001.npz": "c82f3984cc662c4b9c302b1ea1d2891a22516258490815c89f7723d682d4416f",
+    "anchor-0143300002.npz": "b78bc758258fe3a1bc54835bd49d5c59d3b070eceb9c86f5bb1ba395b38d6fda",
+    "anchor-0143300003.npz": "0dcab8a1288a0567831d78ab58d52ccb900bba791635e4b947dfdcd2f32922f1",
+    "anchor-0143300004.npz": "5b80d194710916770ba594778f643118a1d9d19ee41ec91bc5bb387bba988479",
+    "anchor-0143300005.npz": "6008114a3c74e46c062a92d8d3a9927caf00ea323b7f79f04a45b2eee0c2cc1d",
+    "anchor-0143300006.npz": "bc7c3728c530c37fb007bc9f18a00ba82f11b7a3ebb308ee1835e0a00032fe69",
+    "anchor-0143300007.npz": "8d2a77f80914612e729471977d27b7f0ab1e579b66e81e873b4ad5643e106ec4",
+    "anchor-0143300008.npz": "dad5237630a57e1eaf099bf68d2cfc9a785763764578705b15910c7837e47ea1",
+    "anchor-0143300009.npz": "418bd1e1517bb078a353e13fc96ede7408e6358ffdb7005772af90635fe5614a",
+    "anchor-0143300010.npz": "027d78d819523fe9dfd1a4da9fbff5f832a1af95ff684f9efd3c8ebb7c3fd0c9",
+    "anchor-0143300011.npz": "2b85f0b7af616cbd35e7b13f865a9a359363b5bc349c35bf5aeca97197a3e278",
+    "anchor-0143300012.npz": "27bdd970246000a6200ab339878900e4112cb26ab782fadebb87b29d002c5b64",
+    "anchor-0143300013.npz": "cbb818ea60dbce0e232956649c365b39f0a9e78a2928409fe5357ffb9cf465e7",
+    "anchor-0143300014.npz": "0620a670181cacda48701d6a163e6e1b56eba09bb49af2cbe9efff3d4f888ef2",
+    "anchor-0143300015.npz": "8a937550825862fa2820b95fe17e1f64d976882e6aa2add337d2ab6ad66eecfa",
+    "anchor-0143300016.npz": "e469452d6bb546907e31ee22dd8bf774aacfc8abe15d820d96a9160a56eaad6e",
+    "anchor-0143300017.npz": "fb1dff0c2b008d223c368da7e58bca7a8330fade58255e8d4f300d65215c2ecd",
+    "anchor-0143300018.npz": "35bedfdf7eab43407698bd3beb3b0ae02b7457c2150ef91822d115c1c50aefa9",
+    "anchor-0143300019.npz": "ceb0f66298a3707d2e265d564d7abd133369d73861bbc6cbe7b510ca80a6de1b",
+    "anchor-0143300020.npz": "0e6d55e1aa3e2d9f05d7bfcb69408ea6d5277aa4daa1ae2b6d5e0a7c5d7e29b5",
+    "anchor-0143300021.npz": "ab5470709d866e1321fd0c3052aa1867b97d807f39739220a646907889ad0c52",
+    "anchor-0143300022.npz": "ae31f61aa494bc17417ea3f41d8232bd08d83b09126bef31aa950123af36c56d",
+    "anchor-0143300023.npz": "90383e6d80e66737aa5d191af7b1962fe495c65e4e70438d76f2ed418dd5302f"
+  }
+}

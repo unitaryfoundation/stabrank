@@ -1,0 +1,1769 @@
+{
+  "scope": "All simultaneously usable pairs from the complete 57600 minimal logical product-sector expansions of CCZ tensor CS squared. Intrinsic-code replacements are enumerated through nullity four.",
+  "number_of_pairs": 76320,
+  "number_of_full_symmetry_orbits": 93,
+  "physical_pair_distribution_by_nullity": {
+    "3": 2400,
+    "4": 3360,
+    "5": 15264,
+    "6": 19008,
+    "7": 36288
+  },
+  "records": [
+    {
+      "source_pair": [
+        0,
+        38
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          25776
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 4,
+      "two_term_intrinsic_rewrites": 1,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "source_pair": [
+        0,
+        47
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          36689
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 4,
+      "two_term_intrinsic_rewrites": 1,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "source_pair": [
+        0,
+        86
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          25776
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        0,
+        95
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          36689
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        0,
+        422
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          120,
+          25776
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        0,
+        431
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          120,
+          36689
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        0,
+        470
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          153,
+          25776
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        0,
+        479
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          153,
+          36689
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        0,
+        1094
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          568,
+          25776
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        0,
+        1103
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          568,
+          36689
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        0,
+        1392
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          911,
+          0
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 3,
+      "two_term_intrinsic_rewrites": 15,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 15
+      }
+    },
+    {
+      "source_pair": [
+        0,
+        1393
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          911,
+          1
+        ]
+      ],
+      "orbit_size": 768,
+      "intrinsic_nullity": 4,
+      "two_term_intrinsic_rewrites": 1,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "source_pair": [
+        0,
+        1397
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          911,
+          5
+        ]
+      ],
+      "orbit_size": 1152,
+      "intrinsic_nullity": 4,
+      "two_term_intrinsic_rewrites": 1,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "source_pair": [
+        0,
+        1408
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          911,
+          20336
+        ]
+      ],
+      "orbit_size": 1152,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        0,
+        1409
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          911,
+          20369
+        ]
+      ],
+      "orbit_size": 1152,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        0,
+        1413
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          911,
+          20656
+        ]
+      ],
+      "orbit_size": 768,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        0,
+        1415
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          911,
+          21329
+        ]
+      ],
+      "orbit_size": 768,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        0,
+        1430
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          911,
+          25776
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        0,
+        1439
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          0
+        ],
+        [
+          911,
+          36689
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        16,
+        17
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          0,
+          20369
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 4,
+      "two_term_intrinsic_rewrites": 1,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "source_pair": [
+        16,
+        65
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          1,
+          20369
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        16,
+        399
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          120,
+          15
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        16,
+        401
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          120,
+          20369
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        16,
+        447
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          153,
+          15
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        16,
+        449
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          153,
+          20369
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        16,
+        1071
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          568,
+          15
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        16,
+        1073
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          568,
+          20369
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        16,
+        1392
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          911,
+          0
+        ]
+      ],
+      "orbit_size": 1152,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        16,
+        1395
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          911,
+          3
+        ]
+      ],
+      "orbit_size": 768,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        16,
+        1407
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          911,
+          15
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        16,
+        1408
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          911,
+          20336
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 3,
+      "two_term_intrinsic_rewrites": 15,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 15
+      }
+    },
+    {
+      "source_pair": [
+        16,
+        1409
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          911,
+          20369
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        16,
+        1410
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          911,
+          20432
+        ]
+      ],
+      "orbit_size": 768,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        16,
+        1411
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          911,
+          20529
+        ]
+      ],
+      "orbit_size": 768,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        16,
+        1417
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          911,
+          21424
+        ]
+      ],
+      "orbit_size": 1152,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        16,
+        1421
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20336
+        ],
+        [
+          911,
+          23633
+        ]
+      ],
+      "orbit_size": 1152,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        17,
+        399
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          120,
+          15
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        17,
+        400
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          120,
+          20336
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        17,
+        447
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          153,
+          15
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        17,
+        448
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          153,
+          20336
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        17,
+        1071
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          568,
+          15
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        17,
+        1072
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          568,
+          20336
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        17,
+        1392
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          911,
+          0
+        ]
+      ],
+      "orbit_size": 1152,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        17,
+        1395
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          911,
+          3
+        ]
+      ],
+      "orbit_size": 768,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        17,
+        1407
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          911,
+          15
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        17,
+        1408
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          911,
+          20336
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        17,
+        1409
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          911,
+          20369
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 3,
+      "two_term_intrinsic_rewrites": 15,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 15
+      }
+    },
+    {
+      "source_pair": [
+        17,
+        1410
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          911,
+          20432
+        ]
+      ],
+      "orbit_size": 768,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        17,
+        1411
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          911,
+          20529
+        ]
+      ],
+      "orbit_size": 768,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        17,
+        1417
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          911,
+          21424
+        ]
+      ],
+      "orbit_size": 1152,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        17,
+        1421
+      ],
+      "local_ray_ids": [
+        [
+          0,
+          20369
+        ],
+        [
+          911,
+          23633
+        ]
+      ],
+      "orbit_size": 1152,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        384,
+        422
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          120,
+          25776
+        ]
+      ],
+      "orbit_size": 224,
+      "intrinsic_nullity": 4,
+      "two_term_intrinsic_rewrites": 1,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "source_pair": [
+        384,
+        431
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          120,
+          36689
+        ]
+      ],
+      "orbit_size": 224,
+      "intrinsic_nullity": 4,
+      "two_term_intrinsic_rewrites": 1,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "source_pair": [
+        384,
+        432
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          153,
+          0
+        ]
+      ],
+      "orbit_size": 112,
+      "intrinsic_nullity": 3,
+      "two_term_intrinsic_rewrites": 15,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 15
+      }
+    },
+    {
+      "source_pair": [
+        384,
+        433
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          153,
+          1
+        ]
+      ],
+      "orbit_size": 672,
+      "intrinsic_nullity": 3,
+      "two_term_intrinsic_rewrites": 15,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 2)": 8,
+        "(1, 1)": 1,
+        "(2, 2)": 6
+      }
+    },
+    {
+      "source_pair": [
+        384,
+        437
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          153,
+          5
+        ]
+      ],
+      "orbit_size": 1008,
+      "intrinsic_nullity": 3,
+      "two_term_intrinsic_rewrites": 15,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 2)": 8,
+        "(1, 1)": 1,
+        "(2, 2)": 6
+      }
+    },
+    {
+      "source_pair": [
+        384,
+        448
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          153,
+          20336
+        ]
+      ],
+      "orbit_size": 2016,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        384,
+        449
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          153,
+          20369
+        ]
+      ],
+      "orbit_size": 2016,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        384,
+        453
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          153,
+          20656
+        ]
+      ],
+      "orbit_size": 1344,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        384,
+        455
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          153,
+          21329
+        ]
+      ],
+      "orbit_size": 1344,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        384,
+        470
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          153,
+          25776
+        ]
+      ],
+      "orbit_size": 224,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        384,
+        479
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          153,
+          36689
+        ]
+      ],
+      "orbit_size": 224,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        384,
+        518
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          184,
+          25776
+        ]
+      ],
+      "orbit_size": 2688,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        384,
+        527
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          184,
+          36689
+        ]
+      ],
+      "orbit_size": 2688,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        384,
+        1094
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          568,
+          25776
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        384,
+        1103
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          568,
+          36689
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        384,
+        1238
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          572,
+          25776
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        384,
+        1247
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          0
+        ],
+        [
+          572,
+          36689
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        400,
+        401
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          120,
+          20369
+        ]
+      ],
+      "orbit_size": 224,
+      "intrinsic_nullity": 4,
+      "two_term_intrinsic_rewrites": 1,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "source_pair": [
+        400,
+        448
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          153,
+          20336
+        ]
+      ],
+      "orbit_size": 112,
+      "intrinsic_nullity": 3,
+      "two_term_intrinsic_rewrites": 15,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 15
+      }
+    },
+    {
+      "source_pair": [
+        400,
+        449
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          153,
+          20369
+        ]
+      ],
+      "orbit_size": 224,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        400,
+        450
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          153,
+          20432
+        ]
+      ],
+      "orbit_size": 1344,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        400,
+        451
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          153,
+          20529
+        ]
+      ],
+      "orbit_size": 672,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        400,
+        457
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          153,
+          21424
+        ]
+      ],
+      "orbit_size": 2016,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        400,
+        461
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          153,
+          23633
+        ]
+      ],
+      "orbit_size": 1008,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        400,
+        497
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          184,
+          20369
+        ]
+      ],
+      "orbit_size": 2688,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        400,
+        1071
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          568,
+          15
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        400,
+        1073
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          568,
+          20369
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        400,
+        1215
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          572,
+          15
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        400,
+        1217
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20336
+        ],
+        [
+          572,
+          20369
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        401,
+        449
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20369
+        ],
+        [
+          153,
+          20369
+        ]
+      ],
+      "orbit_size": 112,
+      "intrinsic_nullity": 3,
+      "two_term_intrinsic_rewrites": 15,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 15
+      }
+    },
+    {
+      "source_pair": [
+        401,
+        450
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20369
+        ],
+        [
+          153,
+          20432
+        ]
+      ],
+      "orbit_size": 672,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        401,
+        457
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20369
+        ],
+        [
+          153,
+          21424
+        ]
+      ],
+      "orbit_size": 1008,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        401,
+        1071
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20369
+        ],
+        [
+          568,
+          15
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        401,
+        1072
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20369
+        ],
+        [
+          568,
+          20336
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 5
+    },
+    {
+      "source_pair": [
+        401,
+        1215
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20369
+        ],
+        [
+          572,
+          15
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        401,
+        1216
+      ],
+      "local_ray_ids": [
+        [
+          120,
+          20369
+        ],
+        [
+          572,
+          20336
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 7
+    },
+    {
+      "source_pair": [
+        1056,
+        1094
+      ],
+      "local_ray_ids": [
+        [
+          568,
+          0
+        ],
+        [
+          568,
+          25776
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 4,
+      "two_term_intrinsic_rewrites": 1,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "source_pair": [
+        1056,
+        1103
+      ],
+      "local_ray_ids": [
+        [
+          568,
+          0
+        ],
+        [
+          568,
+          36689
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 4,
+      "two_term_intrinsic_rewrites": 1,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "source_pair": [
+        1056,
+        1142
+      ],
+      "local_ray_ids": [
+        [
+          568,
+          0
+        ],
+        [
+          569,
+          25776
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        1056,
+        1151
+      ],
+      "local_ray_ids": [
+        [
+          568,
+          0
+        ],
+        [
+          569,
+          36689
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 6
+    },
+    {
+      "source_pair": [
+        1072,
+        1073
+      ],
+      "local_ray_ids": [
+        [
+          568,
+          20336
+        ],
+        [
+          568,
+          20369
+        ]
+      ],
+      "orbit_size": 128,
+      "intrinsic_nullity": 4,
+      "two_term_intrinsic_rewrites": 1,
+      "Schmidt_ranks_of_the_two_new_terms": {
+        "(1, 1)": 1
+      }
+    },
+    {
+      "source_pair": [
+        1072,
+        1121
+      ],
+      "local_ray_ids": [
+        [
+          568,
+          20336
+        ],
+        [
+          569,
+          20369
+        ]
+      ],
+      "orbit_size": 896,
+      "intrinsic_nullity": 6
+    }
+  ],
+  "source_sha256": "78295c06d7089d3f8b4cc06131937566af582ae2f4524075031b932ab8e77436"
+}
