@@ -1,6 +1,7 @@
 """Exact three-copy CS lower bound. Recompute witness tables in a temporary directory."""
 import argparse
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 from itertools import product
 import json
@@ -206,16 +207,24 @@ def verify(work, matching_only=False):
         return
     first_and_second(work)
     single_file = work/"single-pauli.json"
-    single_pauli.verify(work/"rank",single_file)
+    witnesses = json.loads((SRC/"witnesses.json").read_bytes())
+    # All three reductions use the already computed pair lists. Their targets
+    # are independent and their output paths are disjoint. Wait for every rank
+    # decision before checking coverage and printing the certificate claim.
+    cores = len(os.sched_getaffinity(0)) if hasattr(os,"sched_getaffinity") else os.cpu_count()
+    with ThreadPoolExecutor(max_workers=min(3,cores or 1)) as workers:
+        singles = workers.submit(single_pauli.verify,work/"rank",single_file)
+        joint_ranks = workers.submit(joint.verify,work,work/"rank",work/"receipts",witnesses["reference_subgroups"])
+        last_pair = workers.submit(exceptional_pair,work,witnesses)
+        singles.result()
+        seeds,verified = joint_ranks.result()
+        last_pair.result()
     single = json.loads(single_file.read_bytes())
     checked("single-outcomes", [single[k] for k in ("summary","local_routes","physical_multicopy_branches_by_test")])
-    witnesses = json.loads((SRC/"witnesses.json").read_bytes())
-    seeds,verified = joint.verify(work, work/"rank",work/"receipts",witnesses["reference_subgroups"])
     checked("certified-seeds",seeds)
     checked("covered-pair-ids",verified)
     checked("pair-projection-receipts.tsv",work/"pair-projection-receipts.tsv")
     print("9 independent four-qubit target checks; 541728 signed subgroups; 13186 physical exclusions.",flush=True)
-    exceptional_pair(work,witnesses)
     print("CERTIFIED chi(CS^3) >= 6",flush=True)
 
 
