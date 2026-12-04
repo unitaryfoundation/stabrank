@@ -90,7 +90,7 @@ Write the script so it fails loudly. A certificate that prints its claim uncondi
 
 Some exclusions are exact and machine-checked at every step and still cannot run under any budget the board allows. The rank-7 exclusion for T3 at `m=3` (`docs/notes/t3_rank7_exclusion.md`) is the case that forced the question: the arithmetic is exact throughout, but the enumeration behind it is about 90 CPU-hours, and the 3600-second cap is not a rounding error away from that. Claiming `verified` for it would misstate what the pipeline checked, since `verified` means the pipeline confirmed the argument, and here it confirms the decision and a sample of the enumeration. Claiming `reproduced` would be wrong for the same reason. The `attested` tier is for exactly this situation and for nothing else: an enumeration that fits the budget after restating belongs at `reproduced` or `verified`, and a numerical search that is merely long does not qualify, because the tier is about where the completeness argument lives, not about how slow the script is.
 
-The enumeration runs offline, in batches, with a committed runner, and every batch writes a result file into the repository. The submission then declares, inside the `certificate` block,
+The enumeration runs offline, in batches, with a committed runner, and every batch writes a result file into the repository. Those files count against the limits in "Keep the submission small" below, so choose the batch size with that in mind and raise an enumeration that cannot fit before submitting it. The submission then declares, inside the `certificate` block,
 
 ```json
 "attested": {
@@ -157,13 +157,32 @@ Count every run that led to the bound, including the ones that failed, and count
 
 Use `notes` for what the fields cannot hold: the search that found it, the margin by which the check passed, what you ruled out on the way, and any respect in which the result is weaker than it looks. A route you can show is barren is worth recording next to the bound it failed to improve. The board's value compounds through shared search experience, and the alternative is that every contributor rediscovers the same dead end at their own expense.
 
+## Keep the submission small
+
+A submission is a bound file, the certificate that checks it, and a proof a referee can read. Everything else a pull request commits is cloned by every later contributor and has to be read by whoever reviews it, and a board that grows by a hundred megabytes per result stops being reviewable long before it stops being correct. So what one pull request may add is capped, and CI checks the cap on every pull request:
+
+- under `research/` and `verify_challenge/` together, at most 15 new files and 1 MiB;
+- no single file over 512 KiB, the bound files included;
+- text only: no archives (`.zip`, `.npz`, `.xz` and the like) and no binary files.
+
+The last rule covers code in particular. Whatever the certificate runs is committed as plain source files and never unpacked from an archive at run time, because code that is not in the diff has not been reviewed.
+
+Regenerate, do not store. If the certificate rebuilds a table (a dictionary, an orbit list, a census), do not commit the table as well; have the script compare the SHA-256 of what it rebuilt with a constant in its source. Commit a data file only when it is a witness the script cannot cheaply find again, such as the cuts a randomized search settled on, and then commit only that.
+
+Write one proof, in English, as a single document under `research/<name>/`, with each finite fact pointing at the function that checks it; `research/h7_h9_bell/proof.md` is the model. Run logs, earlier revisions, receipts of your own runs and exploratory scripts the certificate never calls stay in your own repository, and `provenance.reference` can link to them if they are public.
+
+Submit one result per pull request. A bound that rests on another bound not yet on the board waits for it and then cites its file under `bounds/`; do not embed a copy of the prerequisite.
+
+The stored batch outputs of an `attested` bound count against the same limits. The verifier reads them from the repository only, so an enumeration whose outputs do not fit has no route onto the board by itself yet: open an issue before the pull request, say how large the outputs are, and a maintainer decides where they live. A maintainer who accepts a larger pull request marks it with the `footprint-approved` label, which skips the check, and the label is the record that someone chose the cost. The directories already under `research/` predate the limits and are not a precedent for a new submission.
+
 ## Submitting
 
-Validate and verify locally first. Both run in CI and there is no reason to learn the outcome from a red check:
+Validate and verify locally first, and check the footprint. All three run in CI and there is no reason to learn the outcome from a red check:
 
 ```
 make verify BOUND=bounds/yours.json
 uv run --extra challenge python verify_challenge/validate_bounds.py bounds/yours.json
+python verify_challenge/submission_footprint.py origin/main
 ```
 
 Then open a pull request adding your file under `bounds/`. Do not commit `docs/`; the site is rebuilt from `bounds/` and a hand-edited page will conflict. Open the pull request from your own account so the `github` handles on the submission match its author.
@@ -227,8 +246,14 @@ verify, and submit it.
 5. Verify and validate locally:
      make verify BOUND=bounds/yours.json
      uv run --extra challenge python verify_challenge/validate_bounds.py bounds/yours.json
+     python verify_challenge/submission_footprint.py origin/main
    Fill in provenance.method and notes: the search you ran, its depth, what
    collapsed, and how close the near-misses were. Do not commit docs/.
+
+6. Keep the pull request small: the bound file, the certificate script, and one
+   proof document in English. No archives, no run logs, no copies of tables the
+   certificate regenerates, and no code that is not a plain source file in the
+   diff. CONTRIBUTING.md, "Keep the submission small", has the limits.
 
 Report the orbit and m, the rank, the implied gamma against the published
 exponent for that orbit, and whether the identity was confirmed exactly or only
