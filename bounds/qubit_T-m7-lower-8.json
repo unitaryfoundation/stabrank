@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1",
+  "orbit": "qubit_T",
+  "m": 7,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_qubit_t_bell_moments.py",
+    "expect": "CERTIFIED chi(qubit_T^7) >= 8",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Xo1otl",
+    "date": "2026-12-04",
+    "github": [
+      "Xo1otl"
+    ],
+    "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+    "method": "Exact five-copy exclusion with projection to six copies; apply a cyclic-Clifford Bell and conjugate-plane Gram induction.",
+    "compute": {
+      "cpu_hours": 0.0286,
+      "wall_clock_hours": 0.0201,
+      "runs": 10,
+      "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+      "llm": [
+        {
+          "model": "gpt-6.2-astra",
+          "role": "Developed and checked the adapted proof and implemented the certificate."
+        }
+      ]
+    }
+  },
+  "notes": "At n=7: chi >= 8. The face-centre state is fixed by SH, which cycles all three nonidentity Paulis with positive sign. A shared signed check can always be peeled, implying off-diagonal squared overlaps <= 2^-n. A four-slot local Bell obstruction eliminates positive two-site Pauli expectations. The Gaussian conjugate is antipodal: the resulting two-endpoint spectral upper trace and exact Gram lower trace contradict one another. The base is rerun locally, not accepted from the attested five-copy board record. Improves the prior attested lower bound of 6; no upper bound is changed. Shared discovery cost for all qubit_T rows is reported here once, including the discovery replays; no training or accelerator."
+}

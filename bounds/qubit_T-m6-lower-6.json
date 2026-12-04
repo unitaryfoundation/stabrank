@@ -5,31 +5,27 @@
   "direction": "lower",
   "rank": 6,
   "certificate": {
-    "script": "verify_challenge/cert_qubit_t_m5_rank5_attested.py",
+    "script": "verify_challenge/cert_qubit_face5_exact.py",
     "expect": "CERTIFIED chi(qubit_T^6) >= 6",
-    "budget_s": 3600,
-    "attested": {
-      "batches": "research/t5_rank5/batch_manifest.json",
-      "recomputed": 2,
-      "compute_hours": 36.4,
-      "hardware": "RunPod CPU pod, 16 vCPU AMD EPYC 4564P on a shared host (load 30 to 40), fifteen batches in parallel at nice 19, 2026-09-24 07:37 to 10:04 UTC (the gamma smoke batch 159 at 07:37, the 160-batch loop 07:40 to 10:04); the aggregate's two seeded re-runs (batches 10 and 58) on the same pod at 10:05 UTC",
-      "note": "The exclusion of every rank-5 decomposition of |T>^5 lives in the stored batch outputs under research/t5_rank5/results/ (the full 5-covers, 4-covers and 3-covers of |T>^3 up to symmetry, each matched at the base point 00 along qubits 1, 2 with the invisible terms on every flat missing 00 and every candidate re-decided mod 2013265921 and numerically): 0 hits, 0 refused, 0 undecided. The certificate re-enumerates the lists, verifies the hashes and geometry of every output, re-decides every stored hit, fails on any refusal or undecided run, and re-runs two batches from scratch; completeness rests on the stored outputs and on research/t5_rank5/batch.py, which regenerates any batch (batch.py K)."
-    }
+    "exact": true
   },
   "provenance": {
-    "author": "this repository",
-    "reference": "stabrank research/t5_rank5",
-    "method": "projection monotonicity applied to the attested exact rank-5 exclusion at m=5",
+    "author": "this repository (original bound); Xo1otl (new certificate)",
     "date": "2026-09-24",
     "github": [
-      "vprusso"
+      "vprusso",
+      "Xo1otl"
     ],
+    "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+    "method": "Force a weight-four stabilizer check, regenerate the full four-qubit parity-branch covers of the Gaussian plane, and test every two-slice Pauli lift.",
     "compute": {
-      "cpu_hours": 0.0,
-      "wall_clock_hours": 0.0,
-      "runs": 0,
-      "hardware": "none beyond the m=5 certificate, which this cell re-runs"
+      "llm": [
+        {
+          "model": "gpt-6.2-astra",
+          "role": "Developed and checked the adapted proof and implemented the certificate."
+        }
+      ]
     }
   },
-  "notes": "chi(psi (x) phi) >= chi(psi) when phi has a nonzero computational amplitude, applied 1 time to chi(T^5) >= 6 (Lean: stabRankP_powVecP_mono in lean_proofs/LeanProofs/Stabilizer/SliceP.lean). The certificate is the m=5 attested one, which prints this line after certifying the rank-5 exclusion; the cell inherits the attested tier. With bounds/qubit_T-m6-upper-6.json (Lean tier) this settles chi(T^6) = 6, replacing the lower bound of 5 from the projected rank-4 exclusion."
+  "notes": "At n=6: chi >= 6. Complementary purities on one and two sites give A2+A4=15; commuting pairs give A2<=12. A signed weight-four check can be brought to ZZZZI. Its opposite parity has at most four visible terms. The exact quotient census gives 24 even-parity four-covers in 3 orbits and 1089 odd-parity covers in 75 orbits. Of 78*65^4 coherent assignments no residual is zero or a stabilizer. All decisions are over F_65537 with Gaussian independent minors protected by Hadamard. A planted lift is recovered. Six copies project to five with nonzero scalar. Original lower bound: this repository, 2026-09-24; its attested enumeration used 36.4 CPU-hours (research/t5_rank5/batch_manifest.json). This is a new full verification of the same value. Shared discovery cost is reported once on qubit_T-m7-lower-8."
 }
