@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "orbit": "qubit_sqrtT",
+  "m": 8,
+  "direction": "lower",
+  "rank": 9,
+  "certificate": {
+    "script": "verify_challenge/cert_sqrtt_bell_moments.py",
+    "expect": "CERTIFIED chi(qubit_sqrtT^8) >= 9",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Xo1otl",
+    "date": "2026-12-04",
+    "github": [
+      "Xo1otl"
+    ],
+    "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+    "method": "Replay the exact four- and five-copy Galois census; a two-axis Bell/Gram induction excludes two further ranks per two copies.",
+    "compute": {
+      "llm": [
+        {
+          "model": "gpt-6.2-astra",
+          "role": "Developed and checked the adapted proof and implemented the certificate."
+        }
+      ]
+    }
+  },
+  "notes": "At n=8: chi >= 9. The span contains four Gaussian conjugate endpoints. Their projectors do not sum to an orthogonal projector: Tr(A^2)=4+8/2^n. Two perpendicular Bloch axes cancel mixed XY terms, while a two-site Bell test forbids positive XX and YY stabilizers. Centering the frame and the column Gram operator yields a strict rational contradiction at every step. The whole base census and all finite checks rerun; no offline attestations or decimal tolerances. Improves the prior attested lower bound of 7; no upper bound is changed. Shared discovery cost is reported once on qubit_sqrtT-m7-lower-8."
+}
