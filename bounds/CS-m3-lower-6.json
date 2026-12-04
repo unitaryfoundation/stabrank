@@ -11,7 +11,7 @@
   },
   "provenance": {
     "author": "Yuchen Liu",
-    "reference": "Yuchen Liu (2026), The exact stabilizer rank of three controlled-S magic states. Public paper: https://github.com/xiaoxiaoy0819/cs-stabilizer-rank/releases/tag/cs3-v1. Repository proof and replay guide: research/cs_cube_lower_six/README.md.",
+    "reference": "Yuchen Liu (2026), The exact stabilizer rank of three controlled-S magic states. https://github.com/xiaoxiaoy0819/cs-stabilizer-rank/releases/tag/cs3-2026-12-01 . English proof: research/cs_cube_lower_six/README.md.",
     "method": "Pauli postselection, affine stabilizer census, exact Gram constraints and finite-field incidence certificates",
     "date": "2026-11-30",
     "compute": {
@@ -30,5 +30,5 @@
       "xiaoxiaoy0819"
     ]
   },
-  "notes": "The common-signed-Pauli exclusion uses exact four-qubit rank checks for 8,136 branches and the analytic Z/X and auxiliary-state proofs for the other 54 (research/cs_cube_lower_six/out/pairwise-pauli.md and its two linked notes). The Gram and residual inequalities prove coverage of the finite search. The certificate replays its exact affine census, weighted matching, signed projections and finite-field exclusions. The Gaussian-minor argument is in out/pauli-branch-four.md relative to the research directory. The exact six-term upper witness already on the board closes the interval. Discovery ran across 16 recorded research attempts including 10 unsuccessful ones. Total discovery CPU core-hours were not metered. A separate full revision replay took 105.22 wall seconds and 101.17 CPU seconds on arm64 macOS. The verifier's default budget is 900 s. See the README for the full-checkout invocation and the maintainer's original timing."
+  "notes": "The complete proof is in research/cs_cube_lower_six/README.md. The run regenerates the affine census, both anchor lists, all 13187 ordered pair classes, the 16 optimal two-copy triples, the 54-outcome continuation tests, the nine reference-target rank checks, 541728 physical signed subgroups, 13186 checked pair exclusions and the exceptional pair sieve. The supplied subgroup generators and Clifford cuts are witness choices: the verifier computes their action on the target and checks every required exclusion. The Gaussian-minor argument in the proof lifts the modular rank tests to arbitrary complex coefficients. Discovery ran across 16 recorded research attempts including 10 unsuccessful ones. Aggregate discovery CPU core-hours were not metered. The upper witness is bounds/CS-m3-upper-6.json."
 }

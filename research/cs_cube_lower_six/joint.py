@@ -1,18 +1,16 @@
 """Verify pair projection receipts from physical basis actions, without orbit keys."""
 
-import argparse
 import csv
-import hashlib
 import io
-import json
+import subprocess
 from functools import lru_cache
 from itertools import permutations, product
-from pathlib import Path
 
 import numpy as np
+from census import require
+from decoder import decode_branch
 
 
-OUT = Path(__file__).resolve().parents[2] / "out"
 LABELS = tuple(permutations(range(4)))
 BLOCKS = tuple(permutations(range(3)))
 THREE_LABELS = np.array(list(product(range(24), repeat=3)), dtype=np.int16)
@@ -189,103 +187,101 @@ def controls(actions):
     assert pack(separate) not in keys
 
 
-def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--out-dir", type=Path, default=OUT)
-    ap.add_argument("--orbits", type=Path, help="Compressed signed subgroup and witness-transform tables")
-    ap.add_argument("--summary", type=Path)
-    args = ap.parse_args()
-    inputs = {k: args.out_dir / k for k in (
-        "anchor-orbits.tsv", "pair-orbits.tsv", "pair-projection-receipts.tsv",
-        "pair-projection-seeds.json")}
-    snapshots = {k: path.read_bytes() for k, path in inputs.items()}
-    hashes = {k: hashlib.sha256(b).hexdigest() for k, b in snapshots.items()}
+
+
+def gaussian_times(v, c):
+    return np.stack((v[:, 0]*c[:, 0] - v[:, 1]*c[:, 1],
+                     v[:, 0]*c[:, 1] + v[:, 1]*c[:, 0]), axis=1)
+
+
+def validate_logical_target(decoded, generators):
+    # Sum the four signed subgroup matrices on the unnormalized physical target
+    # and replay the Clifford as explicit operations on pairs of Gaussian ints.
+    roots = np.array([[1,0],[0,1],[-1,0],[0,-1]], dtype=np.int64)
+    target = roots[TARGET % 4]
+    v = target.copy()
+    for p in subgroup(*generators):
+        term = gaussian_times(target, roots[PHASE[p]])
+        v += term[INDEX ^ (p >> 7)]
+    for name, *bits in decoded["circuit_in_order"]:
+        bit = 1 << bits[0]
+        if name == "H":
+            flipped = v[INDEX ^ bit]
+            v = np.where(((INDEX & bit) == 0)[:, None], v + flipped, flipped - v)
+        elif name == "Sdg":
+            sel = (INDEX & bit) != 0
+            v[sel] = np.stack((v[sel, 1], -v[sel, 0]), axis=1)
+        else:
+            other = 1 << bits[1]
+            if name == "CX":
+                permutation = INDEX ^ np.where(INDEX & bit, other, 0)
+            elif name == "SWAP":
+                swap = ((INDEX & bit) != 0) != ((INDEX & other) != 0)
+                permutation = INDEX ^ np.where(swap, bit | other, 0)
+            else:
+                raise ValueError(name)
+            v = v[permutation]
+    sel = (INDEX & 3) == decoded["fixed_two_low_bits_value"]
+    require(np.all(v[~sel] == 0), "Decoded projection has leakage")
+    primitive = np.array(decoded["primitive_amplitudes"], dtype=np.int64)
+    divisor = np.broadcast_to(decoded["common_gaussian_divisor"], primitive.shape)
+    require(np.array_equal(v[sel], 4*gaussian_times(primitive, divisor)), "Decoded 16 Gaussian entries")
+    max_norm = int(np.max(np.sum(primitive**2, axis=1)))
+    require(0 < max_norm < 256, "Hadamard bound for finite-field rank lifting")
+    return primitive, max_norm
+
+
+
+def verify(work, rank, receipt_builder, reference):
+    """Derive the signed orbits and witnesses, then replay each witness on basis kets."""
     actions = physical_local_actions()
     controls(actions)
-    first = {int(r["id"]): dense_ray(r, True) for r in read_rows(snapshots["anchor-orbits.tsv"])}
-    pairs = read_rows(snapshots["pair-orbits.tsv"])
-    receipts = read_rows(snapshots["pair-projection-receipts.tsv"])
-    seeds = json.loads(snapshots["pair-projection-seeds.json"])
     allowed = {}
-    archive = {}
-    for label, row in seeds.items():
-        if row["verdict"] != "rank >=4":
-            continue
-        proof = row["stdout"].splitlines()
-        assert proof[0] == "rank >=4" and "actual_triples 0" in proof and "all_pairs 674160840" in proof
-        assert row["decode"]["signed_generators"] == [row["first"], row["second"]]
-        seed = subgroup(pauli(*row["first"]), pauli(*row["second"]))
-        keys, transforms = actual_orbit(seed, actions)
-        assert GROUP_SIZE % len(keys) == 0 and pack(seed) in keys
-        allowed[label] = (seed, keys, transforms)
-        archive["subgroups_" + label] = keys.astype("<u8")
-        archive["transforms_" + label] = transforms.astype("<u4")
-    if args.orbits is not None:
-        np.savez_compressed(args.orbits, **archive)
-    observed = set()
+    seeds = {}
+    orbit_file = work / "signed-subgroups.tsv"
+    with orbit_file.open("w") as stream:
+        for label in sorted(reference, key=int):
+            generators = reference[label]
+            decoded = decode_branch(*map(tuple, generators))
+            signed = [pauli(*p) for p in generators]
+            primitive, _ = validate_logical_target(decoded, signed)
+            target = work / f"seed-{label}.txt"
+            target.write_text("".join(f"{a} {b}\n" for a, b in primitive))
+            stdout = subprocess.run([rank, target], check=True, capture_output=True, text=True).stdout
+            lines = [s for s in stdout.splitlines() if not s.startswith("seconds ")]
+            require(lines[0]=="rank >=4" and "actual_triples 0" in lines and
+                    "all_pairs 674160840" in lines, f"Rank of reference {label}")
+            seed = subgroup(*signed)
+            keys, transforms = actual_orbit(seed, actions)
+            require(pack(seed) in keys and GROUP_SIZE % len(keys)==0, "Signed orbit does not contain seed")
+            allowed[label] = seed, keys, transforms
+            seeds[label] = {"generators":generators, "target":primitive.tolist(), "rank":lines[0]}
+            for key in keys:
+                stream.write(f"{int(key)} {label}\n")
+    require(len(allowed)==9, "Expected nine reference targets")
+    first_file, pair_file = work/"anchor-orbits.tsv", work/"pair-orbits.tsv"
+    receipt_file = work/"pair-projection-receipts.tsv"
+    with receipt_file.open("w") as stream:
+        subprocess.run([receipt_builder, orbit_file, first_file, pair_file], stdout=stream, check=True)
+    first = {int(r["id"]):dense_ray(r, True) for r in read_rows(first_file.read_bytes())}
+    pairs = read_rows(pair_file.read_bytes())
     verified = set()
-    failures = []
-    wrong_sign_controls = False
-    for row in receipts:
-        pair_id = int(row["pair_id"])
-        label = row["key"]  # only selects a seed file entry; no orbit key is calculated
-        if not 0 <= pair_id < len(pairs) or pair_id in observed or label not in allowed:
-            failures.append([pair_id, "unknown pair/seed or repeated receipt"])
-            continue
-        observed.add(pair_id)
-        g, h = (pauli(*(int(row[name+n]) for name in ("x", "z", "e"))) for n in ("1", "2"))
-        group = subgroup(g, h)
-        pair = pairs[pair_id]
-        lhs = first[int(pair["first_orbit"])]
-        rhs = dense_ray(pair)
-        if not kills(g, lhs) or not kills(h, rhs):
-            failures.append([pair_id, "advertised generator fails the dense negative-eigenvalue test"])
-            continue
-        source, keys, transforms = allowed[label]
-        number = pack(group)
-        pos = int(np.searchsorted(keys, number))
-        if pos == len(keys) or keys[pos] != number:
-            failures.append([pair_id, "actual signed subgroup absent from the named seed orbit"])
-            continue
-        if not dense_conjugation_matches(source, group, transforms[pos]):
-            failures.append([pair_id, "dense 64-ket conjugation replay failed"])
-            continue
-        if not wrong_sign_controls:
-            assert not kills(g ^ 1, lhs) and not kills(h ^ 1, rhs)
-            wrong_sign_controls = True
-        verified.add(pair_id)
-    if hashes != {k: digest(path) for k, path in inputs.items()}:
-        raise RuntimeError("The evidence changed during the audit. Re-run against the completed files.")
-    distinct = len(np.unique(np.concatenate([info[1] for info in allowed.values()]))) if allowed else 0
-    result = {
-        "inputs_sha256": hashes,
-        "group_transformations_per_seed": GROUP_SIZE,
-        "certified_seed_labels_used_as_input": len(allowed),
-        "distinct_physical_signed_subgroups_per_seed": {k: len(v[1]) for k, v in allowed.items()},
-        "distinct_physical_signed_subgroups_in_union": distinct,
-        "pair_representatives": len(pairs), "supplied_receipts": len(receipts),
-        "verified_actual_eliminations_and_signed_conjugacies": len(verified),
-        "individually_checked_pauli_eliminations": 2*len(verified),
-        "direct_six_qubit_matrix_replays": 3*len(verified),
-        "missing_or_unverified_pair_ids": sorted(set(range(len(pairs))) - verified),
-        "receipt_failures": failures, "positive_and_negative_controls_passed": True,
-        "wrong_eigenvalue_sign_rejected_on_first_real_pair": wrong_sign_controls,
-        "scope": "Seed four-qubit rank verdicts and pair enumeration supplied; both eigenvalue eliminations and a concrete six-qubit (anti)unitary witness checked for every accepted receipt.",
-    }
-    if args.orbits is not None:
-        result["physical_orbit_archive_sha256"] = digest(args.orbits)
-    output = json.dumps(result, indent=2) + "\n"
-    if args.summary is not None:
-        args.summary.write_text(output)
-    else:
-        print(output, end="")
-    if failures:
-        raise SystemExit(1)
-
-
-if __name__ == "__main__":
-    main()
+    for row in read_rows(receipt_file.read_bytes()):
+        j = int(row["pair_id"])
+        require(0<=j<len(pairs) and j not in verified, "Duplicate or out-of-range witness")
+        g, h = [pauli(*(int(row[name+i]) for name in ("x","z","e"))) for i in ("1","2")]
+        lhs, rhs = first[int(pairs[j]["first_orbit"])], dense_ray(pairs[j])
+        require(kills(g,lhs) and kills(h,rhs), "Incorrect signed annihilator")
+        if not verified:
+            require(not kills(g^1,lhs) and not kills(h^1,rhs), "Wrong-sign control")
+        dest = subgroup(g,h)
+        seed, keys, transforms = allowed[row["key"]]
+        packed = pack(dest)
+        pos = int(np.searchsorted(keys, packed))
+        require(pos < len(keys) and keys[pos]==packed and dense_conjugation_matches(seed,dest,transforms[pos]),
+                "Signed physical conjugacy fails")
+        verified.add(j)
+    require(verified==set(range(13187))-{5735} and len(pairs)==13187, "Joint-Pauli coverage")
+    return seeds, sorted(verified)

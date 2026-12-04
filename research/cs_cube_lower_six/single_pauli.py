@@ -1,5 +1,4 @@
 """Reproduce the four-versus-three threshold for every single-Pauli branch of three CS copies."""
-import argparse
 from collections import Counter
 from itertools import combinations, permutations, product
 import hashlib
@@ -122,12 +121,7 @@ def exact_test(exe, work, label, target):
             "complete_stdout":proc.stdout, "complete_stderr":proc.stderr, "witness":witness}
 
 
-def main():
-    ap=argparse.ArgumentParser()
-    ap.add_argument("--checker",required=True,type=Path)
-    ap.add_argument("--output",required=True,type=Path)
-    args=ap.parse_args()
-    exe=args.checker.resolve()
+def verify(exe, output):
     paulis,gates,routes=local_symmetry()
     q={k:paulis[v] for k,v in REP.items()}
     local=local_stabilizers()
@@ -136,7 +130,7 @@ def main():
     inputs=Path(__file__).resolve().parent
     result={"python":platform.python_version(),"numpy":np.__version__,"sympy":sp.__version__,
             "platform":platform.platform(),"seed_for_finite_projection":79241,
-            "checker_source_sha256":hashlib.sha256((inputs/"find_three.cpp").read_bytes()).hexdigest(),
+            "checker_source_sha256":hashlib.sha256((inputs/"rank.cpp").read_bytes()).hexdigest(),
             "driver_sha256":hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
             "physical_qubit_order":"Three adjacent two-qubit blocks, most significant bit first.",
             "raw_inputs":"Four-qubit amplitudes and local states use [real,imag] Gaussian integers. No normalization. A Pauli is i^popcount(x&z) X^x Z^z.",
@@ -220,9 +214,5 @@ def main():
     result["summary"]={"nonidentity_signed_branches":8190, "multicopy_at_least_four":8100,
                        "single_copy_at_least_four":36,"single_copy_exactly_three":54,
                        "all_at_least_four":8136}
-    args.output.write_text(json.dumps(result,indent=2)+"\n")
+    output.write_text(json.dumps(result,indent=2)+"\n")
     print(result["summary"])
-
-
-if __name__=="__main__":
-    main()

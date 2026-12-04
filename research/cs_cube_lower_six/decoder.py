@@ -3,10 +3,7 @@
 Public interface: decode_branch((x1,z1,sign1),(x2,z2,sign2)). A signed Hermitian
 is sign*i**popcount(x&z)*X**x*Z**z; both encoded checks are postselected at +1.
 """
-import argparse
 from fractions import Fraction
-import json
-from pathlib import Path
 
 import numpy as np
 
@@ -176,21 +173,3 @@ def decode_branch(g,h):
             "common_gaussian_divisor":scale,"primitive_amplitudes":small,
             "max_primitive_entry_norm_squared":bound,"checked_65537_minor_budget":0<bound<256,
             "branch_probability":str(proj_norm)}
-
-
-def parse_signed(value):
-    x=value.split(",")
-    if len(x)!=3:raise argparse.ArgumentTypeError("use x,z,sign")
-    return tuple(int(z,0) for z in x)
-
-
-if __name__=="__main__":
-    ap=argparse.ArgumentParser()
-    ap.add_argument("--g",required=True,type=parse_signed)
-    ap.add_argument("--h",required=True,type=parse_signed)
-    ap.add_argument("--out",type=Path)
-    args=ap.parse_args()
-    r=decode_branch(args.g,args.h)
-    s=json.dumps(r,indent=2)+"\n"
-    if args.out:args.out.write_text(s)
-    else:print(s,end="")
