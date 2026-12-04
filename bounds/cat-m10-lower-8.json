@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "orbit": "cat",
+  "m": 10,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_cat_bell_moments.py",
+    "expect": "CERTIFIED chi(cat_10) >= 8",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Xo1otl",
+    "date": "2026-12-04",
+    "github": [
+      "Xo1otl"
+    ],
+    "reference": "research/cat_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+    "method": "Fixed-parity Bell peeling, a rank-one endpoint moment, and a diagonally dominant weighted Gram matrix at nine sites.",
+    "compute": {
+      "llm": [
+        {
+          "model": "gpt-6.2-astra",
+          "role": "Developed and checked the adapted proof and implemented the certificate."
+        }
+      ]
+    }
+  },
+  "notes": "At n=10: chi >= 8. The two parity signs are Clifford equivalent. A common nonconstant signed check plus a translated singlet kills two atoms and returns a sign-cat on two fewer sites. Ruling out positive equatorial two-site checks bounds the second moment, with only one endpoint ray on fixed parity. This already excludes seven terms at ten sites. At nine sites use F=avg(I-C_j C_k), which kills the cat: a bright Bell elimination forbids four simultaneous minus transition ratios, and the squared off-diagonal row sum is <=117/128<1 against a diagonal >=1. The seven-site exact base is regenerated, not inferred from the eight-site bound; no stored search inputs or floating-point margins. Improves the prior verified lower bound of 6; no upper bound is changed. Shared discovery cost is reported once on cat-m9-lower-8."
+}
