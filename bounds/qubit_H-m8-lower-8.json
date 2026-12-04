@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1",
+  "orbit": "qubit_H",
+  "m": 8,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_qubit_h_m8_m10_projection.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(qubit_H^8) >= 8"
+  },
+  "provenance": {
+    "author": "Eric Moore",
+    "reference": "bounds/qubit_H-m7-lower-8.json (Jonas Helsen)",
+    "method": "projection monotonicity applied to the exact bound chi(|H>^7) >= 8",
+    "date": "2026-12-01",
+    "github": [
+      "emooreatx"
+    ],
+    "compute": {
+      "cpu_hours": 0.0,
+      "wall_clock_hours": 0.0,
+      "runs": 0,
+      "hardware": "none beyond the m=7 certificate, which this cell re-runs"
+    }
+  },
+  "notes": "chi(psi (x) phi) >= chi(psi) when phi has a nonzero computational amplitude (here cos(pi/8)), applied 1 time to chi(|H>^7) >= 8, the bound of bounds/qubit_H-m7-lower-8.json (Jonas Helsen, PR #205). The certificate is a thin wrapper, verify_challenge/cert_qubit_h_m8_m10_projection.py, that runs cert_qubit_h_m7_m9_bell.py afresh, requires its claim lines and prints the derived one; the exactness is the source's. Puts the cell at 8 <= chi <= 12 (the recorded upper bound), replacing the recorded lower bound of 6 that this narrows."
+}
