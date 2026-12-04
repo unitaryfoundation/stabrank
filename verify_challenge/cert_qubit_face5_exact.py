@@ -306,7 +306,7 @@ Coefficients solve(const std::vector<Ray>& rays, const Cover& c, const std::arra
         int p = j;
         while (p < 16 && !m[p][j]) ++p;
         require(p < 16, "dependent base rays");
-        std::swap(m[j], m[p]);
+        if (p != j) std::swap(m[j], m[p]);  // C++17 array swap requires disjoint ranges
         Word scale = inverses[m[j][j]];
         for (int h = j; h < 6; ++h) m[j][h] = product(m[j][h], scale);
         for (int k = 0; k < 16; ++k) if (k != j) {
