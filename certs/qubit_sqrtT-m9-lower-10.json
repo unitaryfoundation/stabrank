@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "tier": "verified",
+  "detail": "certificate script asserted: CERTIFIED chi(qubit_sqrtT^9) >= 10, by an argument declared exact throughout (no floating-point margin)",
+  "gamma": null,
+  "content_hash": "104208bc023df9cf"
+}
