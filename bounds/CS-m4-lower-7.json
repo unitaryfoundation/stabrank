@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.1",
+  "orbit": "CS",
+  "m": 4,
+  "direction": "lower",
+  "rank": 7,
+  "certificate": {
+    "script": "verify_challenge/cert_cs_m4_bell_moments.py",
+    "expect": "CERTIFIED chi(CS^4) >= 7",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Mizar-107",
+    "date": "2026-12-04",
+    "github": [
+      "Mizar-107"
+    ],
+    "reference": "research/cs_m4_bell/proof.md; one-copy Bell peeling adapted from research/h7_h9_bell/proof.md",
+    "method": "One-copy Bell peeling, 91-subgroup local obstruction closure at K = 4, 16,384-cocycle off-diagonal bound, and strict diagonal dominance of the filtered Gram matrix."
+  },
+  "notes": "Raises the verified lower bound on |CS>^4 from 5 to 7 (against the verified upper bound 9). All steps use exact Z[i], F_2, and rational arithmetic, with no stored tables and no floating-point margins. The script replays cert_cs_m3_m4_exact.py from scratch for the exact base chi(|CS>^2) >= 3. Every non-identity two-qubit Pauli has a dark-to-bright one-copy contraction on |CS>, so no two columns in a rank-K span (with K - 2 < r) share a non-identity signed Pauli check; pairwise overlaps have squared modulus 4^-m (non-orthogonal) or a single disagreeing check (orthogonal). Eighteen signed one-copy checks, including all 12 positive-weight Paulis in P_CS = |CS><CS|, force every other column into four non-identity signed slots on that copy. At m = 3, K = 4 (r = 3), exhaustive backtracking over all 91 local two-qubit check subgroups rules out all 12 positive checks (with a K = 3 positive control matching bounds/CS-m2-upper-3.json). Exact enumeration of all 16,384 two-qubit transition-ratio cocycles bounds the per-copy off-diagonal factor of F = I - (1/m) sum_j P_CS^(j) by 7/4, and orthogonal probe counting gives sqrt(2). Thus S^dagger F S is strictly diagonally dominant with squared margin 135/1024 > 0, so chi(|CS>^3) >= 5. Feeding r = 5 into m = 4, K = 6 excludes all 12 positive checks by pigeonhole (5 > 4) and gives squared margin 1079/4096 > 0 (or 279/4096 > 0 under the trivial triangle inequality 9/4), so chi(|CS>^4) >= 7. Full proof in research/cs_m4_bell/proof.md."
+}
