@@ -1,0 +1,51 @@
+name: Submission footprint
+
+# A fast gate that runs apart from the Submissions workflow, so an oversized
+# pull request is told so in seconds rather than after its certificate has
+# spent the verification budget. The label events are listed so that applying
+# or removing the override re-evaluates the gate without a new push.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+    paths:
+      - "bounds/**"
+      - "verify_challenge/**"
+      - "research/**"
+
+permissions:
+  contents: read
+
+jobs:
+  footprint:
+    name: Check what the pull request adds
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      # The limits are read from the base branch, like the schema and the
+      # verifier, so a pull request cannot relax the rule that judges it. The
+      # fallback to the pull request's own copy only matters for the pull
+      # request that introduces the check.
+      - name: Check the footprint
+        if: ${{ !contains(github.event.pull_request.labels.*.name, 'footprint-approved') }}
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          script="$RUNNER_TEMP/submission_footprint.py"
+          if git cat-file -e "$BASE:verify_challenge/submission_footprint.py" 2>/dev/null; then
+            git show "$BASE:verify_challenge/submission_footprint.py" > "$script"
+          else
+            cp verify_challenge/submission_footprint.py "$script"
+          fi
+          python3 "$script" "$BASE" HEAD
+
+      # Only someone with triage rights can apply a label, so a contributor
+      # cannot exempt their own pull request.
+      - name: Note the maintainer override
+        if: ${{ contains(github.event.pull_request.labels.*.name, 'footprint-approved') }}
+        run: echo "::notice::footprint-approved is set; a maintainer accepted this pull request's size and the limits were not applied"
