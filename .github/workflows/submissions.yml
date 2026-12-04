@@ -74,9 +74,18 @@ jobs:
       # fork only the certificate scripts the PR adds (new files matching
       # verify_challenge/cert_*.py) do, next to the base branch's verifier,
       # schema and helpers, so a fork can submit a lower bound that CI checks
-      # but cannot change how existing bounds are judged. A fork's script that
-      # needs new helper modules or research/ data fails here as "not found"
-      # or on import and is left for a maintainer to run.
+      # but cannot change how existing bounds are judged.
+      #
+      # A fork's certificate may also need its own sources and witness data, so
+      # the files the PR adds under research/ are staged as well, on two
+      # conditions. Only additions are taken, never a change to a file that is
+      # already there, so nothing an existing bound reads can be altered. And
+      # the PR has to pass the base branch's footprint check, which keeps what
+      # is staged to a few small text files a reviewer can read in the diff. A
+      # PR over the limits gets nothing from research/, and its certificate
+      # fails as "not found" or on import and is left for a maintainer to run;
+      # so does one that needs a new non-certificate module under
+      # verify_challenge/.
       #
       # Lean sources and their build receipts are the same kind of exception: a
       # bound claiming the lean tier names a module that only exists in the PR.
@@ -104,7 +113,19 @@ jobs:
               git checkout "$head" -- $added
               echo "fork pull request: certificate scripts added by the PR run from the PR: $added"
             fi
-            echo "::notice::fork pull request: the schema, the verifier and its helpers are the base branch's; only certificate scripts this PR adds under verify_challenge/ run from the PR, and anything else they need is left for a maintainer to run"
+            # The tree is at the base commit here, so this is the base branch's
+            # copy of the check. Its output is dropped because the Submission
+            # footprint workflow already reports the details.
+            if [ -f verify_challenge/submission_footprint.py ] \
+               && python3 verify_challenge/submission_footprint.py "$BASE" "$head" > /dev/null; then
+              count=$(git diff --name-only --diff-filter=A "$BASE" "$head" -- research/ | wc -l)
+              git diff -z --name-only --diff-filter=A "$BASE" "$head" -- research/ \
+                | xargs -0 -r git checkout "$head" --
+              echo "fork pull request: $count files added by the PR under research/ are staged"
+              echo "::notice::fork pull request: the schema, the verifier and its helpers are the base branch's; the certificate scripts this PR adds under verify_challenge/ and the files it adds under research/ come from the PR"
+            else
+              echo "::notice::fork pull request: over the submission footprint limits, so nothing under research/ is staged; only certificate scripts this PR adds under verify_challenge/ run from the PR, and anything else they need is left for a maintainer to run"
+            fi
           fi
 
       - name: Set up uv
