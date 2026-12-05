@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "orbit": "T3",
+  "m": 8,
+  "direction": "lower",
+  "rank": 9,
+  "certificate": {
+    "script": "verify_challenge/cert_t3_bell_moments.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(T3^8) >= 9"
+  },
+  "provenance": {
+    "author": "Xo1otl",
+    "reference": "research/t3_bell_moments/proof.md",
+    "method": "Three-copy qutrit Bell contraction and 3-endpoint Galois second-moment Gram bound from replayed chi(T3^3) >= 7 (and projection from m=6).",
+    "date": "2026-12-05",
+    "github": [
+      "Xo1otl"
+    ],
+    "compute": {
+      "llm": [
+        {
+          "model": "gemini-3-pro",
+          "role": "Derived the three-copy qutrit Bell-contraction and Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+        }
+      ]
+    }
+  },
+  "notes": "First verified lower bound on T3 m=8. Replays chi(T3^3) >= 7 (hence chi(T3^5) >= 7 by projection); at n=8, K=8, the exact three-copy Bell-contraction and Galois second-moment bound (e=1) gives Tr(AB) <= 8/9 < 3, mu^2 <= 3/6561, and squared Gram gap 3214/729 > 0 (also implied by projection from T3 m=6 >= 9). Shared discovery cost is reported on T3-m6-lower-9."
+}
