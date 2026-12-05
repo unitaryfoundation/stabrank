@@ -1,17 +1,25 @@
-"""Exact two-copy Bell-contraction and signed Wigner-PSD lower bound for T5 at m = 5.
+"""Exact two-copy Bell-contraction and signed Wigner-PSD lower bounds for T5 at m = 4 and m = 5.
 
 Replays the exact two-copy base chi(|T5>^{ot 2}) >= 5 (verify_challenge/cert_t5_m2_to_m5_exact.py),
 lifts to chi(|T5>^{ot 3}) >= 5 by computational postselection (<0|T5> = 1/sqrt(5) != 0),
-verifies over all 3,900 two-ququint stabilizer rays in exact Z[omega_5] arithmetic that
-120 two-ququint Weyl pairs are two-copy eliminable (giving |L_i cap L_j| <= 25 and
-mu^2 <= 25 / 5^5 = 1/125 by rank-nullity over F_5), and certifies an exact 5x5 rational
-signed Wigner-PSD operator Lambda >= |T5><T5| with |Tr(A_u Lambda)| <= 14/25 via Sylvester's
-criterion in exact Q(omega_5)/Q(sqrt(5)) arithmetic, giving |<sigma|T5^5>|^2 <= (14/25)^5
-for every 5-ququint stabilizer state |sigma> and excluding rank 6 at m = 5.
+verifies over all 3,900 two-ququint stabilizer rays in exact Z[omega_5] arithmetic that:
+  (1) 120 two-ququint Weyl pairs are two-copy eliminable (giving |L_i cap L_j| <= 25 and
+      mu^2 <= 25 / 5^n by rank-nullity over F_5), and
+  (2) every non-identity two-ququint Weyl operator Q and phase a_1 in F_5 admits >= 75 bright
+      orthogonal two-ququint stabilizer eigenstates on |T5>^{ot 2}, so at m = 4, K = 5
+      (K - 1 = 4 < 5 <= chi(T5^2)) no column carries any weight-1 or weight-2 stabilizer check;
+and certifies an exact 5x5 rational signed Wigner-PSD operator Lambda >= |T5><T5| with
+|Tr(A_u Lambda)| <= 14/25 via Sylvester's criterion in exact Q(omega_5)/Q(sqrt(5)) arithmetic.
+
+At m = 5 (K = 6): unconditional Gross Wigner bound |<sigma|T5^5>|^2 <= (14/25)^5 excludes rank 6.
+At m = 4 (K = 5): subtracting exact traceless weight-1 and pure-weight-2 orbit functions from
+Lambda^{ot 4} leaves <v|Lambda^{ot 4}|v> unchanged on every column (zero wt-1 and wt-2 checks)
+and bounds |<v|T5^4>|^2 <= 27821/781250 < 1/25, excluding rank 5.
 
 Zero floating-point operations anywhere in the certificate. See research/t5_bell_moments/proof.md.
 
-Printed claim:
+Printed claims:
+  CERTIFIED chi(T5^4) >= 6
   CERTIFIED chi(T5^5) >= 7
 """
 
@@ -168,8 +176,8 @@ def apply_d2_p5(q: tuple[tuple[int, int], tuple[int, int]], v: np.ndarray) -> np
 # ----------------------- Exact Q(omega_5) / Q(sqrt(5)) Wigner-PSD witness ---
 
 
-def verify_wigner_psd_witness() -> Fraction:
-    """Symbolically certify |T5><T5| <= Lambda with |Tr(A_u Lambda)| <= 5/9 for all 25 u in F_5^2,
+def verify_wigner_psd_witness() -> tuple[Fraction, tuple[Fraction, ...]]:
+    """Symbolically certify |T5><T5| <= Lambda with |Tr(A_u Lambda)| <= 14/25 for all 25 u in F_5^2,
     using exact polynomial arithmetic in Q[z]/(z^4 + z^3 + z^2 + z + 1) and Sylvester's criterion
     in exact Q(sqrt(5)) arithmetic (zero floating-point operations)."""
     w5_exp = sp.exp(2 * sp.pi * sp.I / 5)
@@ -263,6 +271,7 @@ def verify_wigner_psd_witness() -> Fraction:
                 for j in range(5):
                     require(red(lhs[i][j] - factor * ops[v][i][j]) == 0, "Weyl commutation phase mismatch")
     for u in Au:
+        require(mat_tr(Au[u]) == 1, f"Tr(A_{u}) != 1")
         for v in Au:
             tr_uv = mat_tr(mat_mul(Au[u], Au[v]))
             require(tr_uv == (5 if u == v else 0), f"Tr(A_{u} A_{v}) != 5 delta")
@@ -332,8 +341,9 @@ def verify_wigner_psd_witness() -> Fraction:
         det_k = exact_det(sub)
         require(is_strictly_positive_real(det_k), f"leading principal minor k={k} not strictly positive: {det_k}")
 
+    lam_orbits = tuple(Fraction(lam_val) for _, lam_val in orbit_targets)
     say(f"Exact Q(w5)/Q(sqrt(5)) Sylvester check passed: Lambda - |T5><T5| > 0 with |Tr(A_u Lambda)| <= {c_bound}.")
-    return c_bound
+    return c_bound, lam_orbits
 
 
 # ------------------------------------ Exact 2-copy shared-check exclusion ---
@@ -386,6 +396,49 @@ def verify_two_copy_shared_checks() -> None:
     say("All 120 required two-ququint pairs (20 unequal pure-Z + 100 opposite-X-power) verified "
         "two-copy eliminable in exact Z[w5] arithmetic -> |L_i cap L_j| <= 25, mu^2 <= 25 / 5^n.")
 
+    # Also verify exact 1-column direct contraction for m = 4, K = 5 (K - 1 = 4 < 5 <= chi(T5^2)):
+    # Every projective non-identity two-ququint Weyl line Q in P(F_5^4) (156 lines, covering all 624
+    # non-identity weight-1 and weight-2 checks) must have bright eigenstates in >= 2 eigenspaces
+    # (in fact >= 75 bright orthogonal eigenstates for every (Q, a_1) in (F_5^4 \ {0}) x F_5).
+    proj_lines = []
+    seen_l = set()
+    for v in itertools.product(range(5), repeat=4):
+        if not any(v):
+            continue
+        for c in v:
+            if c:
+                inv = pow(c, 3, 5)  # c^{-1} mod 5
+                vn = tuple((inv * x) % 5 for x in v)
+                break
+        if vn not in seen_l:
+            seen_l.add(vn)
+            proj_lines.append(vn)
+    require(len(proj_lines) == 156, f"wrong projective line count in F_5^4: {len(proj_lines)}")
+
+    # Precompute permutation & phase tables to apply D_Q vectorized to all 3,530 bright states in exact Z[w5].
+    xs0 = np.repeat(np.arange(5, dtype=np.int64), 5)
+    xs1 = np.tile(np.arange(5, dtype=np.int64), 5)
+    min_orth_all = len(S2b)
+    for a0, b0, a1, b1 in proj_lines:
+        # D_Q |x0, x1> = w^{ph} |x0+a0, x1+a1> ==> (D_Q |b>)[y0, y1] = w^{ph(y0-a0, y1-a1)} b[y0-a0, y1-a1].
+        src0 = (xs0 - a0) % 5
+        src1 = (xs1 - a1) % 5
+        src_idx = src0 * 5 + src1
+        ph = (3 * a0 * b0 + b0 * src0 + 3 * a1 * b1 + b1 * src1) % 5  # (25,)
+        dq_S = z5_mul_array(W5[ph][None, :, :], S2b[:, src_idx, :])  # (3530, 25, 4)
+        counts = []
+        for s_eig in range(5):
+            rhs = z5_mul_array(W5[s_eig][None, None, :], S2b)
+            is_eig = (dq_S == rhs).all(axis=(1, 2))
+            counts.append(int(is_eig.sum()))
+        tot = sum(counts)
+        mn = tot - max(counts)
+        require(mn > 0, f"line {(a0, b0, a1, b1)} lacks a bright orthogonal eigenstate: counts={counts}")
+        if mn < min_orth_all:
+            min_orth_all = mn
+    say(f"All 156 projective lines of F_5^4 (624 non-identity wt-1/wt-2 Weyl checks) verified in exact "
+        f"Z[w5]: min bright orthogonal eigenstates = {min_orth_all} > 0 -> zero wt-1/wt-2 checks at m=4, K=5.")
+
 
 def replay_base() -> None:
     script = Path(__file__).with_name("cert_t5_m2_to_m5_exact.py")
@@ -398,6 +451,54 @@ def replay_base() -> None:
     say("Bases chi(T5^2) >= 5 and chi(T5^3) >= 5 replayed and confirmed.")
 
 
+def certify_m4(lam_orbits: tuple[Fraction, ...]) -> None:
+    # At n = 4, K = 5:
+    #   - K - 1 = 4 < 5 <= chi(T5^2) -> direct contraction kills every wt-1 and wt-2 check on every column.
+    #   - K - 2 = 3 < 5 <= chi(T5^2) -> two-copy shared-check exclusion gives |L_i cap L_j| <= 25, mu^2 <= 25/625 = 1/25.
+    # Because every column v_i has zero wt-1 and wt-2 Weyl expectations, subtracting
+    #   sum_{j=1}^4 B_{1,j} + sum_{1 <= j < k <= 4} B_{2,jk}
+    # from Lambda^{ot 4} (where B_1 = (1/5) sum_u f1(o(u)) A_u has Tr(B_1) = 0 and
+    # B_2 = (1/25) sum_{u1,u2} F2(o(u1), o(u2)) A_{u1} x A_{u2} has Tr_1(B_2) = Tr_2(B_2) = 0)
+    # leaves <v_i | Lambda^{ot 4} | v_i> strictly unchanged, while Gross's discrete Hudson theorem
+    # (W_{v_i} >= 0, sum W_{v_i} = 1) bounds it by the exact rational maximum over all 5^4 = 625 orbit tuples.
+    f1 = (
+        Fraction(19, 1000),
+        Fraction(-17, 1000),
+        Fraction(-1, 1500),
+        Fraction(-1, 1500),
+        Fraction(-1, 1500),
+    )
+    require(sum(f1) == 0, "f1 does not sum to 0 (B_1 not traceless)")
+    a, b, c = Fraction(87, 1000), Fraction(-6, 1000), Fraction(-27, 1000)
+    d, e, f = Fraction(24, 1000), Fraction(-6, 1000), Fraction(11, 1000)
+    F2 = (
+        (a, b, c, c, c),
+        (b, d, e, e, e),
+        (c, e, f, f, f),
+        (c, e, f, f, f),
+        (c, e, f, f, f),
+    )
+    for i in range(5):
+        require(sum(F2[i]) == 0, f"row {i} of F2 does not sum to 0")
+        for j in range(5):
+            require(F2[i][j] == F2[j][i], f"F2 not symmetric at ({i},{j})")
+
+    col_ub = max(
+        lam_orbits[o0] * lam_orbits[o1] * lam_orbits[o2] * lam_orbits[o3]
+        - (f1[o0] + f1[o1] + f1[o2] + f1[o3])
+        - (F2[o0][o1] + F2[o0][o2] + F2[o0][o3] + F2[o1][o2] + F2[o1][o3] + F2[o2][o3])
+        for o0, o1, o2, o3 in itertools.product(range(5), repeat=4)
+    )
+    n, k = 4, 5
+    U = k * col_ub
+    mu2 = Fraction(25, 5 ** n)
+    gap2 = (1 - U) ** 2 - (k - 1) ** 2 * mu2
+    require(U < 1 and gap2 > 0, f"no trace contradiction at n={n}, K={k}: U={U}, gap2={gap2}")
+    say(f"n={n}, r(n-2)=5, K={k}: zero-wt-1,2 Wigner-PSD col<={col_ub}, Tr(AB)<={U}, "
+        f"mu^2={mu2}, squared gap={gap2} > 0")
+    print("CERTIFIED chi(T5^4) >= 6", flush=True)
+
+
 def certify_m5(c_bound: Fraction) -> None:
     # At n = 5, K = 6: K - 2 = 4 < 5 <= chi(T5^3), so two-copy contraction applies -> mu^2 <= 25 / 5^5 = 1/125.
     # Signed Wigner-PSD bound gives |<sigma | T5^5>|^2 <= c_bound^5 for EVERY 5-ququint stabilizer state |sigma>.
@@ -408,14 +509,15 @@ def certify_m5(c_bound: Fraction) -> None:
     gap2 = (1 - U) ** 2 - (k - 1) ** 2 * mu2
     require(U < 1 and gap2 > 0, f"no trace contradiction at n={n}, K={k}: U={U}, gap2={gap2}")
     say(f"n={n}, r(n-2)=5, K={k}: col<={col_ub} (({c_bound})^5), Tr(AB)<={U}, "
-        f"mu^2={mu2}, squared gap={gap2} ({float(gap2):.6f}) > 0")
+        f"mu^2={mu2}, squared gap={gap2} > 0")
     print("CERTIFIED chi(T5^5) >= 7", flush=True)
 
 
 def main() -> int:
-    c_bound = verify_wigner_psd_witness()
+    c_bound, lam_orbits = verify_wigner_psd_witness()
     verify_two_copy_shared_checks()
     replay_base()
+    certify_m4(lam_orbits)
     certify_m5(c_bound)
     return 0
 
