@@ -12,19 +12,23 @@
   "provenance": {
     "author": "Xo1otl",
     "reference": "research/t3_bell_moments/proof.md",
-    "method": "Three-copy qutrit Bell contraction and 3-endpoint Galois second-moment Gram bound from replayed chi(T3^3) >= 7 (and projection from m=6).",
+    "method": "Two-copy and three-copy qutrit Bell contractions over Z[omega_3], Galois second moment M = |sum_j C_j|^2, and exact 3x3 rational signed Wigner-PSD witness (c = 3/4) from replayed chi(T3^3) >= 7.",
     "date": "2026-12-05",
     "github": [
       "Xo1otl"
     ],
     "compute": {
+      "cpu_hours": 0.12,
+      "wall_clock_hours": 0.12,
+      "runs": 2,
+      "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
       "llm": [
         {
           "model": "gemini-3-pro",
-          "role": "Derived the three-copy qutrit Bell-contraction and Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+          "role": "Derived the two-copy/three-copy qutrit Bell-contraction, Galois second-moment, and 3x3 signed Wigner-PSD proofs and wrote the exact Z[omega_3]/Q(omega_9) certificate."
         }
       ]
     }
   },
-  "notes": "First verified lower bound on T3 m=7. Replays chi(T3^3) >= 7 (hence chi(T3^4) >= 7 by <0|T3> = 1/sqrt(3) != 0); at n=7, K=8, the exact three-copy Bell-contraction and Galois second-moment bound (e=1) gives Tr(AB) <= 1 < 3, mu^2 <= 3/2187, and squared Gram gap 937/243 > 0 (also implied by projection from T3 m=6 >= 9). Shared discovery cost is reported on T3-m6-lower-9."
+  "notes": "First verified lower bound on T3 m=7. Replays chi(T3^3) >= 7; 3-copy contraction from chi(T3^4) >= 7 (and projection from chi(T3^6) >= 9) gives U = 1, mu^2 <= 3/2187, exact squared Gram gap 937/243 > 0 at n=7, K=8."
 }

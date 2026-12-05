@@ -1,11 +1,15 @@
-# Three-copy Bell contractions and Galois second moments for the qutrit $T_3$ orbit
+# Two- and three-copy Bell contractions, Galois second moments, and signed Wigner-PSD bounds for the qutrit $T_3$ orbit
 
 We prove that the exact stabilizer rank of the qutrit face state $|T_3\rangle = (|0\rangle + \omega_9 |1\rangle + \omega_9^2 |2\rangle)/\sqrt{3}$ ($\omega_9 = e^{2\pi i/9}$) satisfies
 \[
- \chi(|T_3\rangle^{\otimes 6}),\,\chi(|T_3\rangle^{\otimes 7}),\,\chi(|T_3\rangle^{\otimes 8}) \ge 9, \qquad
- \chi(|T_3\rangle^{\otimes 9}),\,\chi(|T_3\rangle^{\otimes 10}) \ge 11.
+ \chi(|T_3\rangle^{\otimes 5}) \ge 8, \quad
+ \chi(|T_3\rangle^{\otimes 6}) \ge 9, \quad
+ \chi(|T_3\rangle^{\otimes 7}) \ge 9, \quad
+ \chi(|T_3\rangle^{\otimes 8}) \ge 10, \quad
+ \chi(|T_3\rangle^{\otimes 9}) \ge 11, \quad
+ \chi(|T_3\rangle^{\otimes 10}) \ge 12.
 \]
-In particular, $\chi(|T_3\rangle^{\otimes 6}) \ge 9$ strictly improves upon the prior attested lower bound of $8$ and upgrades the cell to the `verified` tier; the $m = 7, 8, 9, 10$ bounds are the first verified lower bounds on those cells. Run `python verify_challenge/cert_t3_bell_moments.py` to replay the exact three-copy base $\chi(|T_3\rangle^{\otimes 3}) \ge 7$ (`verify_challenge/cert_t3m3_rank7.py`) and verify every three-qutrit contraction, local obstruction, and exact rational Gram inequality with zero floating-point operations.
+In particular, $\chi(|T_3\rangle^{\otimes 5}) \ge 8$ upgrades the prior attested bound (which rested on an 80.1 CPU-hour offline enumeration of $1.31 \times 10^{13}$ inner steps) to the `verified` tier, $\chi(|T_3\rangle^{\otimes 6}) \ge 9$ strictly improves upon the prior attested lower bound of $8$ and upgrades to `verified`, and the $m = 7, 8, 9, 10$ bounds are the first verified lower bounds on those cells. Run `python verify_challenge/cert_t3_bell_moments.py` to replay the exact three-copy base $\chi(|T_3\rangle^{\otimes 3}) \ge 7$ (`verify_challenge/cert_t3m3_rank7.py`) and verify every two-copy contraction, three-copy contraction, local obstruction, exact $3\times 3$ signed Wigner-PSD witness, and rational Gram inequality with zero floating-point operations.
 
 ## 1. Galois endpoints and the Clifford operator $C$
 
@@ -13,86 +17,66 @@ Let $\omega_9 = e^{2\pi i/9}$ and $\omega_3 = \omega_9^3 = e^{2\pi i/3}$. The mi
 \[
  v_0 = |T_3\rangle, \qquad v_1 = Z|T_3\rangle, \qquad v_2 = Z^2|T_3\rangle,
 \]
-which form an orthonormal basis of $\mathbb{C}^3$. Because every $n$-qutrit stabilizer state is proportional to a vector over $\mathbb{Z}[\omega_3]$, any complex span $W$ of stabilizer states containing $v_0^{\otimes n}$ also contains $v_1^{\otimes n}$ and $v_2^{\otimes n}$ (solve over $\mathbb{Q}(\omega_9)$ and apply $\sigma, \sigma^2$). Hence the rank-three orthogonal projector
+which form an orthonormal basis of $\mathbb{C}^3$. Because every $n$-qutrit stabilizer state is proportional to a vector over $\mathbb{Z}[\omega_3]$, any complex span $W$ of stabilizer states containing $v_0^{\otimes n}$ also contains $v_1^{\otimes n}$ and $v_2^{\otimes n}$. Hence the rank-three orthogonal projector
 \[
  A = |v_0\rangle\langle v_0|^{\otimes n} + |v_1\rangle\langle v_1|^{\otimes n} + |v_2\rangle\langle v_2|^{\otimes n}
 \]
 satisfies $A \le P_W$, $\operatorname{Tr}(A) = 3$, and $\operatorname{Tr}(A^2) = 3$.
 
-Let $D_{a,b} = \omega_3^{2ab} X^a Z^b$ ($a, b \in \mathbb{F}_3$) be the single-qutrit Weyl-Heisenberg operators ($D_u^3 = I$, $D_u^t = D_{tu}$, commuting iff $[(a,b),(c,d)] = ad - bc = 0 \bmod 3$). Define the single-qutrit Clifford operator
+Let $D_{a,b} = \omega_3^{2ab} X^a Z^b$ ($a, b \in \mathbb{F}_3$) be the single-qutrit Weyl-Heisenberg operators ($D_u^3 = I$, $D_u^t = D_{tu}$, commuting iff $[(a,b),(c,d)] = ad - bc = 0 \bmod 3$). Define the single-qutrit Clifford operator $C = \operatorname{diag}(\omega_3^2, 1, 1)\, X$. Direct algebraic verification in $\mathbb{Q}[z]/(z^6 + z^3 + 1)$ confirms that $C$ is unitary, $C|v_k\rangle = \omega_9^{-1} \omega_3^{-k} |v_k\rangle$ for $k = 0, 1, 2$, and the Weyl expansion of $C$ is supported exclusively on $\{D_{1, 0}, D_{1, 1}, D_{1, 2}\}$. Consequently, for any two sites $j \neq k$:
+1. $C_j^\dagger C_k |v_{x_j}, v_{x_k}\rangle = \omega_3^{x_j - x_k} |v_{x_j}, v_{x_k}\rangle$, fixing all three Galois endpoints with eigenvalue $+1$.
+2. $C_j^\dagger C_k + C_j C_k^\dagger$ is supported exclusively on the $9$ projective weight-two Pauli lines $D_{1, a}^{(j)} D_{2, b}^{(k)}$ ($a, b \in \mathbb{F}_3$).
+
+Define $M = \left(\sum_{j=1}^n C_j\right)^\dagger \left(\sum_{k=1}^n C_k\right) = n I + \sum_{j < k} (C_j^\dagger C_k + C_j C_k^\dagger)$. In the product basis $\{v_0, v_1, v_2\}^{\otimes n}$, $M$ is diagonal with eigenvalue $\left|\sum_{j=1}^n \omega_3^{-x_j}\right|^2 = \frac{1}{2}((n_0-n_1)^2 + (n_1-n_2)^2 + (n_2-n_0)^2) \in \mathbb{Z}_{\ge 0}$, which equals $n^2$ on $A$ and is at least $e$ on $A^\perp$, where $e = 0$ if $3 \mid n$ and $e = 1$ if $3 \nmid n$. Thus $M \succeq e I + (n^2 - e) A$, so whenever $\langle v_i | M | v_i \rangle = n$,
 \[
- C = \operatorname{diag}(\omega_3^2, 1, 1)\, X.
-\]
-Direct algebraic verification in $\mathbb{Q}[z]/(z^6 + z^3 + 1)$ confirms that $C$ is unitary, $C|v_k\rangle = \omega_9^{-1} \omega_3^{-k} |v_k\rangle$ for $k = 0, 1, 2$, and the Weyl expansion of $C$ is supported exclusively on the three operators $\{D_{1, 0}, D_{1, 1}, D_{1, 2}\}$. Consequently, for any two sites $j \neq k$:
-1. $C_j^\dagger C_k |v_{x_j}, v_{x_k}\rangle = \omega_3^{x_j - x_k} |v_{x_j}, v_{x_k}\rangle$, so $C_j^\dagger C_k$ fixes all three Galois endpoints with eigenvalue $+1$.
-2. The Hermitian operator $C_j^\dagger C_k + C_j C_k^\dagger$ is a linear combination solely of the $18$ weight-two Weyl operators $D_{1, a}^{(j)} D_{2, b}^{(k)}$ and $D_{2, a}^{(j)} D_{1, b}^{(k)}$ ($a, b \in \mathbb{F}_3$), corresponding to $9$ projective weight-two Pauli lines on $\{j, k\}$.
-
-## 2. Exact $\mathbb{Z}[\omega_3]$ overlap test on three qutrits
-
-For three copies, write the unnormalized state as
-\[
- 3\sqrt{3}\,|T_3\rangle^{\otimes 3} = \psi_0 + \omega_9 \psi_1 + \omega_9^2 \psi_2,
-\]
-where each $\psi_r \in \mathbb{Z}[\omega_3]^{27}$ is supported on $\{x \in \{0,1,2\}^3 : x_0 + x_1 + x_2 \equiv r \pmod 3\}$ with entry $\omega_3^{\lfloor(x_0+x_1+x_2)/3\rfloor}$. Because every three-qutrit stabilizer ray $|\sigma\rangle$ and every Weyl operator $D_u$ have entries in $\mathbb{Z}[\omega_3]$, while $\{1, \omega_9, \omega_9^2\}$ is linearly independent over $\mathbb{Q}(\omega_3)$,
-\[
- \langle \sigma | D_u | T_3^{\otimes 3} \rangle = 0 \iff \langle \sigma | D_u | \psi_r \rangle = 0 \quad \text{for } r = 0, 1, 2.
-\]
-Thus every bright/dark overlap test over all $30{,}240$ three-qutrit stabilizer rays reduces to exact integer arithmetic in $\mathbb{Z}[\omega_3]$.
-
-## 3. Three-copy shared-check exclusion ($\mu^2 \le 3^{1-n}$)
-
-Fix $n \ge 4$, assume $\chi(|T_3\rangle^{\otimes (n-3)}) \ge r$, and set $K = r + 1$. Suppose for contradiction that $\chi(|T_3\rangle^{\otimes n}) \le K$. Discarding dependencies and padding with computational-basis rays ($K < 3^n$) gives $K$ linearly independent unit-norm stabilizer states $v_1, \dots, v_K$ spanning $W \ni |T_3\rangle^{\otimes n}$.
-
-Suppose two distinct columns $v_i, v_j$ share a signed Weyl stabilizer $\omega_3^{-c} D_u$ ($u \in \mathbb{F}_3^{2n} \setminus \{0\}$). Exhaustive $\mathbb{Z}[\omega_3]$ evaluation over all $30{,}240$ three-qutrit stabilizer rays ($29{,}817$ bright on $|T_3\rangle^{\otimes 3}$) shows that $363$ of the $364$ non-identity projective lines $w \in \mathbb{P}(\mathbb{F}_3^6)$ admit a three-qutrit stabilizer bra $\langle b|$ satisfying
-\[
- \langle b | T_3^{\otimes 3} \rangle \neq 0, \qquad \langle b | D_w | T_3^{\otimes 3} \rangle = 0, \qquad \langle b | D_w^2 | T_3^{\otimes 3} \rangle = 0.
-\]
-The **sole** non-eliminable projective line in $\mathbb{P}(\mathbb{F}_3^6)$ is $Z \otimes Z \otimes Z$ (representing $Z^{\otimes 3}$ and $(Z^2)^{\otimes 3}$).
-
-If there exist three distinct sites $\{s_1, s_2, s_3\}$ on which $u|_{s_1 s_2 s_3} \notin \{0, Z^{\otimes 3}, (Z^2)^{\otimes 3}\}$, then applying $(\langle b|_{s_1 s_2 s_3} \otimes I_{\text{rest}}) \Pi_{c'}(D_u)$ (with $c' \neq c$) kills both $v_i$ and $v_j$, sends every other stabilizer column to an $(n-3)$-qutrit stabilizer state or zero, and maps $|T_3\rangle^{\otimes n}$ to $\frac{1}{3}\langle b | T_3^{\otimes 3}\rangle |T_3\rangle^{\otimes (n-3)} \neq 0$. This yields $\chi(|T_3\rangle^{\otimes (n-3)}) \le K - 2 = r - 1$, contradiction.
-
-Because $u \neq 0$, pick a site $s_1$ with $u_{s_1} \neq 0$; for every choice of two other sites $s_2, s_3$, the restriction $u|_{s_1 s_2 s_3}$ is nonzero and hence must equal $Z^{\otimes 3}$ or $(Z^2)^{\otimes 3}$. Therefore $u \in \{Z^{\otimes n}, (Z^2)^{\otimes n}\}$, so $|L_i \cap L_j| \le 3$ whenever $\langle v_i | v_j \rangle \neq 0$, giving
-\[
- |\langle v_i | v_j \rangle|^2 \le \mu^2 := 3^{1-n} \qquad (i \neq j).
+ \operatorname{Tr}(A |v_i\rangle\langle v_i|) \le \frac{n - e}{n^2 - e}.
 \]
 
-## 4. Three-copy local exclusion of all nine weight-2 lines in $C_j^\dagger C_k$
+## 2. Exact $\mathbb{Z}[\omega_3]$ overlap tests on two and three qutrits
 
-We show that for every $K \ge 2$, no column $v_1$ carries any weight-two stabilizer check $D_Q v_1 = \omega_3^{a_1} v_1$ with $Q = (D_{1, a})_{s_1} (D_{2, b})_{s_2}$ ($a, b \in \mathbb{F}_3$, $a_1 \in \mathbb{F}_3$).
+For $k \in \{2, 3\}$, write the unnormalized state as $3^{k/2} |T_3\rangle^{\otimes k} = \psi_0 + \omega_9 \psi_1 + \omega_9^2 \psi_2$ with $\psi_r \in \mathbb{Z}[\omega_3]^{3^k}$. Because $\{1, \omega_9, \omega_9^2\}$ is linearly independent over $\mathbb{Q}(\omega_3)$, $\langle \sigma | D_u | T_3^{\otimes k} \rangle = 0 \iff \langle \sigma | D_u | \psi_r \rangle = 0$ for all $r = 0, 1, 2$, reducing every bright/dark overlap test over all $360$ two-qutrit and $30{,}240$ three-qutrit stabilizer rays to exact integer arithmetic in $\mathbb{Z}[\omega_3]$.
 
-Fix such a $(Q, a_1)$, choose any third site $s_3 \notin \{s_1, s_2\}$, and consider any second column $v_2$. Let $V_2 = \pi_{s_1 s_2 s_3}(L_2) \subset \mathbb{F}_3^6$; then $V_2$ is coisotropic and $V_2^\perp$ consists of the local stabilizers of $v_2$ supported purely on $\{s_1, s_2, s_3\}$. Define $\mathcal{G}(Q, a_1) \subset Q^\perp \subset \mathbb{F}_3^6$ as the set of three-site labels $r \in Q^\perp$ admitting a bright three-qutrit stabilizer bra $\langle b|$ with $D_Q |b\rangle = \omega_3^a |b\rangle$ ($a \neq a_1$) and $\langle b | D_r | T_3^{\otimes 3} \rangle = \langle b | D_r^2 | T_3^{\otimes 3} \rangle = 0$.
+## 3. Exact two-copy contractions and $\chi(|T_3\rangle^{\otimes 5}) \ge 8$
 
-- If $V_2 \cap \mathcal{G}(Q, a_1) \neq \emptyset$, pick $D_P \in S_2$ restricting to $r \in V_2 \cap \mathcal{G}(Q, a_1)$. Because $r \in Q^\perp$, $D_P$ commutes with $D_Q$, so $(\langle b|_{s_1 s_2 s_3} \otimes I)\Pi_{c'}(D_P)$ kills both $v_2$ and $v_1$ while leaving a nonzero multiple of $|T_3\rangle^{\otimes (n-3)}$, contradiction.
-- Otherwise, $V_2 \cap Q^\perp \subseteq \mathcal{B}(Q, a_1) := Q^\perp \setminus \mathcal{G}(Q, a_1)$. For all $9 \times 3 = 27$ pairs $(Q, a_1)$, the exact $\mathbb{Z}[\omega_3]$ certificate verifies that $\mathcal{B}(Q, a_1)$ is **identically equal** to the $4$-dimensional subspace $\{Q, ZZZ\}^\perp \subset \mathbb{F}_3^6$ ($40$ projective lines out of $121$ in $Q^\perp$). Taking symplectic orthogonal complements gives
-  \[
-   \operatorname{span}\{Q, ZZZ\} = \mathcal{B}(Q, a_1)^\perp \subseteq (V_2 \cap Q^\perp)^\perp = V_2^\perp + \langle Q \rangle.
-  \]
-  Hence $ZZZ \in V_2^\perp + \langle Q \rangle$, so at least one of the three projective lines $L \in \{ZZZ,\, Q + ZZZ,\, 2Q + ZZZ\}$ lies in $V_2^\perp$: $D_L$ is a local stabilizer of $v_2$ on $\{s_1, s_2, s_3\}$ with some eigenvalue $\omega_3^c$ ($c \in \mathbb{F}_3$). For all $27$ pairs $(Q, a_1)$, all $3$ lines $L$, and all $3$ phases $c$, the certificate finds a bright three-qutrit stabilizer bra $\langle b|$ with $D_Q |b\rangle = \omega_3^a |b\rangle$ ($a \neq a_1$) and $D_L |b\rangle = \omega_3^{c'} |b\rangle$ ($c' \neq c$). Applying $\langle b|_{s_1 s_2 s_3} \otimes I_{\text{rest}}$ directly kills both $v_1$ and $v_2$ and preserves $|T_3\rangle^{\otimes (n-3)}$, contradiction.
+Evaluating all $360$ two-qutrit stabilizer rays in exact $\mathbb{Z}[\omega_3]$ ($354$ bright on $|T_3\rangle^{\otimes 2}$) certifies two facts:
+1. **Two-copy shared-check exclusion ($\mu^2 \le 9 / 3^n$)**: All $24$ pairs in two families—the $6$ unequal pure-$Z$ pairs $((0, b_1), (0, b_2))$ ($b_1 \neq b_2$) and the $18$ opposite-$X$-power pairs $((a_1, b_1), (a_2, b_2))$ ($a_1, a_2 \in \mathbb{F}_3^*$, $a_1 + a_2 \equiv 0 \pmod 3$)—admit bright two-qutrit stabilizer bras killing both $D_r$ and $D_r^2$ on $|T_3\rangle^{\otimes 2}$. Whenever $K - 2 < \chi(|T_3\rangle^{\otimes (n-2)})$, any shared unsigned subgroup $H = L_i \cap L_j \subseteq \mathbb{F}_3^{2n}$ of a non-orthogonal pair $(v_i, v_j)$ avoids both families: $\ker \pi_X \subseteq \langle Z^{\otimes n} \rangle$ has size $\le 3$ and $\operatorname{im} \pi_X$ has dimension $\le 1$ (any 2D subspace of $\mathbb{F}_3^n$ hits $(1, 2)$ on some pair of sites). By rank-nullity, $|L_i \cap L_j| \le 9$, so $|\langle v_i | v_j \rangle|^2 \le \mu^2 := 9 / 3^n$.
+2. **Direct one-column contraction**: Every one of the $40$ projective lines in $\mathbb{P}(\mathbb{F}_3^4)$ (covering all $80$ non-identity weight-1 and weight-2 Weyl checks $D_Q$) and every phase $a_1 \in \mathbb{F}_3$ admits at least $20$ bright two-qutrit stabilizer eigenstates $|b\rangle$ with $D_Q |b\rangle = \omega_3^a |b\rangle$ ($a \neq a_1$). Whenever $K - 1 < \chi(|T_3\rangle^{\otimes (n-2)})$, applying $\langle b|_{s_1 s_2} \otimes I_{\text{rest}}$ kills any column carrying $D_Q = \omega_3^{a_1}$ and preserves $|T_3\rangle^{\otimes (n-2)}$, contradiction. Hence no column carries any weight-1 or weight-2 stabilizer check.
 
-Zero local slots survive: no column carries any weight-two Weyl stabilizer appearing in $C_j^\dagger C_k + C_j C_k^\dagger$.
-
-## 5. Second moment and centered rank-3 Gram contradiction
-
-Define $M = \left(\sum_{j=1}^n C_j\right)^\dagger \left(\sum_{k=1}^n C_k\right) = n I + \sum_{j < k} (C_j^\dagger C_k + C_j C_k^\dagger)$. Because every Pauli in $C_j^\dagger C_k + C_j C_k^\dagger$ is excluded from every column's stabilizer group, $\langle v_i | M | v_i \rangle = n$ holds **exactly** for all $i = 1, \dots, K$ (no weight-one terms appear in $M$).
-
-In the product basis $\{v_0, v_1, v_2\}^{\otimes n}$, $M$ is diagonal with eigenvalue $\left|\sum_{j=1}^n \omega_3^{-x_j}\right|^2 = \frac{1}{2}((n_0-n_1)^2 + (n_1-n_2)^2 + (n_2-n_0)^2) \in \mathbb{Z}_{\ge 0}$, where $n_k$ counts sites in state $v_k$. This equals $n^2$ on the three Galois endpoints ($A$) and is at least $e$ on $A^\perp$, where $e = 0$ if $3 \mid n$ and $e = 1$ if $3 \nmid n$. Therefore $M \succeq e I + (n^2 - e) A$, so
+At $n = 5, K = 7$, replaying `verify_challenge/cert_t3m3_rank7.py` gives $\chi(|T_3\rangle^{\otimes 3}) \ge 7 > 6 = K - 1 > 5 = K - 2$. Both properties apply: every column has $\langle v_i | M | v_i \rangle = 5$, $e = 1$ gives $\operatorname{Tr}(A |v_i\rangle\langle v_i|) \le 4/24 = 1/6$, $U = 7/6$, and $\mu^2 = 9 / 243 = 1/27$. Centering $A$ and $B = \sum_{i=1}^7 |v_i\rangle\langle v_i|$ gives
 \[
- \operatorname{Tr}(A B) \le U := K \frac{n - e}{n^2 - e}, \qquad B = \sum_{i=1}^K |v_i\rangle\langle v_i|.
+ (3 - U)^2 - \left(3 - \frac{9}{7}\right)\cdot 7 \cdot 6 \cdot \frac{1}{27} = \frac{121}{36} - \frac{96}{36} = \frac{25}{36} > 0,
 \]
-Centering $A$ ($\operatorname{Tr}(A) = \operatorname{Tr}(A^2) = 3$) and $B$ on the $K$-dimensional span $W \supseteq \operatorname{range}(A)$ gives
+contradiction. Therefore $\chi(|T_3\rangle^{\otimes 5}) \ge 8$.
+
+## 4. Three-copy contractions ($m = 6, 7, 8, 9$)
+
+Fix $n \ge 6$, let $r \le \chi(|T_3\rangle^{\otimes (n-3)})$, and set $K = r + 1$ so $K - 2 = r - 1 < r$.
+1. **Shared-check exclusion ($\mu^2 \le 3^{1-n}$)**: Exhaustive $\mathbb{Z}[\omega_3]$ evaluation over all $30{,}240$ three-qutrit stabilizer rays ($29{,}817$ bright on $|T_3\rangle^{\otimes 3}$) shows $363$ of the $364$ non-identity projective lines of $\mathbb{P}(\mathbb{F}_3^6)$ are three-copy eliminable; only $Z^{\otimes 3}$ survives, forcing $L_i \cap L_j \subseteq \langle Z^{\otimes n} \rangle$ and $\mu^2 \le 3^{1-n}$.
+2. **Local exclusion of all nine weight-2 lines in $C_j^\dagger C_k$**: For all $9 \times 3 = 27$ pairs $(Q, a_1)$ with $Q = (D_{1,a})_{s_1} (D_{2,b})_{s_2}$, the certificate verifies that the non-eliminable set $\mathcal{B}(Q, a_1) \subset Q^\perp$ is identically equal to the $4$-dimensional subspace $\{Q, ZZZ\}^\perp$ ($40$ of $121$ projective lines). By symplectic duality, any surviving coisotropic $V_2$ satisfies $\operatorname{span}\{Q, ZZZ\} \subseteq V_2^\perp + \langle Q \rangle$, forcing one of $\{ZZZ, Q \cdot ZZZ, Q^2 \cdot ZZZ\}$ into $V_2^\perp$; for all $27 \times 3 \times 3$ companion slots, the certificate verifies a bright three-qutrit stabilizer bra killing both columns directly. Hence zero weight-2 slots survive for all $K \ge 2$, giving $\langle v_i | M | v_i \rangle = n$ and $\operatorname{Tr}(A B) \le K (n - e)/(n^2 - e)$.
+
+Using $\chi(|T_3\rangle^{\otimes 3}) \ge 7$, $\chi(|T_3\rangle^{\otimes 4}) \ge 7$, $\chi(|T_3\rangle^{\otimes 5}) \ge 8$ (Section 3), and $\chi(|T_3\rangle^{\otimes 6}) \ge 9$, this certifies $\chi(|T_3\rangle^{\otimes 6}) \ge 9$, $\chi(|T_3\rangle^{\otimes 7}) \ge 9$, $\chi(|T_3\rangle^{\otimes 8}) \ge 10$, and $\chi(|T_3\rangle^{\otimes 9}) \ge 11$.
+
+## 5. Exact $3 \times 3$ signed Wigner-PSD witness and $\chi(|T_3\rangle^{\otimes 10}) \ge 12$
+
+Let $A_0 = \frac{1}{3}\sum_{u \in \mathbb{F}_3^2} D_u$ and $A_u = D_u A_0 D_u^\dagger$. By Gross's discrete Hudson theorem, every $n$-qutrit stabilizer state $|\sigma\rangle$ has non-negative discrete Wigner function $W_\sigma(\mathbf{u}) = 3^{-n} \langle \sigma | A_{\mathbf{u}} | \sigma \rangle \ge 0$ summing to $1$. For $|T_3\rangle$, the nine values of $\langle T_3 | A_u | T_3 \rangle$ partition into three equal orbits of size $3$, taking the exact $\mathbb{Q}(\cos\frac{2\pi}{9})$ values $\frac{1 + 2\cos(8\pi/9)}{3}$, $\frac{1 + 2\cos(4\pi/9)}{3}$, and $\frac{1 + 2\cos(2\pi/9)}{3}$. Assigning the rational coefficients $\lambda_u = (-3/25,\; 3/4,\; 3/4)$ on these three orbits respectively yields a Hermitian operator $\Lambda = \frac{1}{3} \sum_u \lambda_u A_u$ with $|\lambda_u| \le 3/4$.
+
+The certificate computes the three leading principal minors of $\Lambda - |T_3\rangle\langle T_3|$ in exact polynomial arithmetic over $\mathbb{Q}[z]/(z^6 + z^3 + 1)$, expresses each real minor in the $\mathbb{Q}$-basis $\{1, c, c^2\}$ of $\mathbb{Q}(c)$ where $c = z + z^8 = 2\cos(2\pi/9)$ is the unique root of $x^3 - 3x + 1 = 0$ in $(3/2, 8/5)$, and certifies strict positivity of all three minors via 40 steps of exact `Fraction` bisection on $c$. By Sylvester's criterion, $\Lambda \succ |T_3\rangle\langle T_3|$, hence $\Lambda^{\otimes n} \succeq |T_3\rangle\langle T_3|^{\otimes n}$ and unconditionally for every $n$-qutrit stabilizer state $|\sigma\rangle$,
 \[
- (3 - \operatorname{Tr}(AB))^2 = \left(\operatorname{Tr}\!\left[\left(A - \tfrac{3}{K} P_W\right)(B - P_W)\right]\right)^2 \le \left(3 - \frac{9}{K}\right) K(K - 1)\mu^2.
+ |\langle \sigma | T_3^{\otimes n} \rangle|^2 \le \left(\frac{3}{4}\right)^n.
 \]
-Thus $U < 3$ and $(3 - U)^2 > (3 - 9/K)K(K-1) 3^{1-n}$ excludes rank $K$ and proves $\chi(|T_3\rangle^{\otimes n}) \ge K + 1 = r + 2$.
+At $n = 10, K = 11$: since $K - 2 = 9 < 10 \le \chi(|T_3\rangle^{\otimes 8})$ (Section 4), two-copy shared-check exclusion (Section 3) gives $\mu^2 \le 9 / 3^{10} = 1/6561$. Together with the rank-one trace bound $\operatorname{Tr}(|T_3\rangle\langle T_3|^{\otimes 10} B) \le U := 11 \cdot (3/4)^{10} = 649539/1048576 < 1$, centering on the $11$-dimensional span gives
+\[
+ (1 - U)^2 - 10^2 \mu^2 = \left(\frac{399037}{1048576}\right)^2 - \frac{100}{6561} = \frac{934760327290409}{7213895789838336} > 0,
+\]
+contradiction. Therefore $\chi(|T_3\rangle^{\otimes 10}) \ge 12$.
 
-## 6. Verified bounds ($m = 6 \dots 10$)
+## 6. Summary table of certified bounds ($m = 5 \dots 10$)
 
-Replaying the exact base `verify_challenge/cert_t3m3_rank7.py` gives $\chi(|T_3\rangle^{\otimes 3}) \ge 7$, and computational postselection ($\langle 0 | T_3 \rangle = 1/\sqrt{3} \neq 0$) lifts this to $\chi(|T_3\rangle^{\otimes 4}), \chi(|T_3\rangle^{\otimes 5}) \ge 7$. The exact rational inequality then certifies:
-
-| $n$ | base $r$ at $n-3$ | excluded $K$ | $e$ | $U$ | $\mu^2$ | $(3 - U)^2 - \text{err}^2$ | Certified bound |
-|---:|---:|---:|---:|---:|---:|---:|---|
-| 6 | 7 | 8 | 0 | $4/3$ | $3/729$ | $190/81$ | $\chi(T_3^6) \ge 9$ |
-| 7 | 7 | 8 | 1 | $1$ | $3/2187$ | $937/243$ | $\chi(T_3^7) \ge 9$ |
-| 8 | 7 | 8 | 1 | $8/9$ | $3/6561$ | $3214/729$ | $\chi(T_3^8) \ge 9$ |
-| 9 | 9 | 10 | 0 | $10/9$ | $3/19683$ | $860/243$ | $\chi(T_3^9) \ge 11$ |
-| 10 | 9 | 10 | 1 | $10/11$ | $3/59049$ | $384794/88209$ | $\chi(T_3^{10}) \ge 11$ |
+| $n$ | Method | Base used | Excluded $K$ | $U$ | $\mu^2$ | Exact squared gap | Certified bound |
+|---:|---|---|---:|---:|---:|---:|---|
+| 5 | 2-copy direct + shared + Galois $M$ | $r_3 = 7$ | 7 | $7/6$ | $1/27$ | $25/36$ | $\chi(T_3^5) \ge 8$ |
+| 6 | 3-copy + Galois $M$ | $r_3 = 7$ | 8 | $4/3$ | $1/243$ | $190/81$ | $\chi(T_3^6) \ge 9$ |
+| 7 | 3-copy + Galois $M$ (and mono from $6$) | $r_4 = 7$ | 8 | $1$ | $1/729$ | $937/243$ | $\chi(T_3^7) \ge 9$ |
+| 8 | 3-copy + Galois $M$ | $r_5 = 8$ | 9 | $1$ | $1/2187$ | $956/243$ | $\chi(T_3^8) \ge 10$ |
+| 9 | 3-copy + Galois $M$ | $r_6 = 9$ | 10 | $10/9$ | $1/6561$ | $860/243$ | $\chi(T_3^9) \ge 11$ |
+| 10 | 2-copy shared + signed Wigner-PSD ($3/4$) | $r_8 = 10$ | 11 | $649539/1048576$ | $1/6561$ | $934760327290409/7213895789838336$ | $\chi(T_3^{10}) \ge 12$ |

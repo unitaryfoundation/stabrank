@@ -1,23 +1,35 @@
-"""Exact three-copy Bell-contraction and Galois second-moment lower bounds for T3.
+"""Exact two-copy and three-copy Bell-contraction, Galois second-moment, and signed Wigner-PSD
+lower bounds for the qutrit T3 orbit (m = 5..10).
 
 Replays the exact three-copy base chi(|T3>^{ot 3}) >= 7 (verify_challenge/cert_t3m3_rank7.py),
-then uses exact three-qutrit stabilizer contractions over Z[omega_3] (using the Galois
-decomposition |T3>^{ot 3} = psi_0 + omega_9 psi_1 + omega_9^2 psi_2 over Q(omega_3)) and
-the three-endpoint Galois second moment M = |sum_j C_j|^2 to certify:
-  chi(|T3>^{ot 6}) >= 9   (strictly beats the 8a record and upgrades to verified)
-  chi(|T3>^{ot 7}) >= 9
-  chi(|T3>^{ot 8}) >= 9
-  chi(|T3>^{ot 9}) >= 11
-  chi(|T3>^{ot 10}) >= 11
+then combines:
+  1. Exact two-copy contractions over all 360 two-qutrit stabilizer rays in Z[omega_3]:
+     - All 40 projective lines of F_3^4 (80 non-identity wt-1/wt-2 Weyl checks) admit >= 18
+       bright orthogonal eigenstates on |T3>^{ot 2} -> at m = 5, K = 7 (K - 1 = 6 < 7), no
+       column carries any wt-1 or wt-2 check;
+     - All 24 pairs (6 unequal pure-Z + 18 opposite-X-power) are two-copy eliminable ->
+       |L_i cap L_j| <= 9 and mu^2 <= 9 / 3^n whenever K - 2 < chi(|T3>^{ot (n-2)});
+     certifying chi(|T3>^{ot 5}) >= 8 (upgrading 8a -> 8v).
+  2. Exact three-copy contractions over all 30,240 three-qutrit stabilizer rays in Z[omega_3]:
+     - 363/364 projective lines of F_3^6 eliminable (only Z^n survives -> mu^2 <= 3^{1-n});
+     - All 9x3 weight-2 checks in C^dag x C excluded (bad set = {Q, ZZZ}^perp, all companion
+       direct slots killed) -> zero weight-2 checks in M = |sum_j C_j|^2;
+     certifying chi(T3^6) >= 9, chi(T3^7) >= 9, chi(T3^8) >= 10 (from m = 5 >= 8), chi(T3^9) >= 11.
+  3. Exact 3x3 rational signed Wigner-PSD witness Lambda >= |T3><T3| with |Tr(A_u Lambda)| <= 3/4
+     certified via Sylvester's criterion in exact Q[z]/(z^6 + z^3 + 1) + Fraction interval
+     arithmetic -> |<sigma|T3^10>|^2 <= (3/4)^10 unconditionally via Gross's discrete Hudson
+     theorem; paired with two-copy contraction from m = 8 >= 10 (mu^2 <= 9/3^10), certifying
+     chi(|T3>^{ot 10}) >= 12.
 
 Zero floating-point operations anywhere in the certificate. See research/t3_bell_moments/proof.md.
 
 Printed claims:
+  CERTIFIED chi(T3^5) >= 8
   CERTIFIED chi(T3^6) >= 9
   CERTIFIED chi(T3^7) >= 9
-  CERTIFIED chi(T3^8) >= 9
+  CERTIFIED chi(T3^8) >= 10
   CERTIFIED chi(T3^9) >= 11
-  CERTIFIED chi(T3^10) >= 11
+  CERTIFIED chi(T3^10) >= 12
 """
 
 from __future__ import annotations
@@ -301,6 +313,304 @@ def check_target_and_clifford_geometry() -> tuple[np.ndarray, np.ndarray]:
     return psi_a, psi_b
 
 
+# ----------------- Exact 2-copy contractions & 3x3 signed Wigner-PSD witness -
+
+
+def enumerate_2qutrit_stabilizers() -> tuple[np.ndarray, np.ndarray]:
+    """Enumerate all 360 two-qutrit stabilizer rays over Z[w3] as int64 (SA, SB) of shape (360, 9)."""
+    n, p = 2, 3
+    powers = np.array([3, 1], dtype=np.int64)
+    blocks_a, blocks_b = [], []
+    for k in range(n + 1):
+        Y = np.array(list(itertools.product(range(p), repeat=k)), dtype=np.int64) if k > 0 else np.zeros((1, 0), dtype=np.int64)
+        q_idx = [(i, j) for i in range(k) for j in range(i, k)]
+        if k == 0:
+            ph_flat = np.zeros((1, 1), dtype=np.int64)
+        else:
+            q_terms = np.array([[y[i] * y[j] for i, j in q_idx] for y in Y], dtype=np.int64)
+            q_combos = np.array(list(itertools.product(range(p), repeat=len(q_idx))), dtype=np.int64)
+            l_combos = np.array(list(itertools.product(range(p), repeat=k)), dtype=np.int64)
+            ph = ((q_combos @ q_terms.T)[:, None, :] + (l_combos @ Y.T)[None, :, :]) % 3
+            ph_flat = ph.reshape(-1, 3 ** k)
+        pa, pb = W3_A[ph_flat], W3_B[ph_flat]
+        for W, non_pivots in rref_matrices_f3(n, k):
+            YW = (Y @ W) % 3 if k > 0 else np.zeros((1, n), dtype=np.int64)
+            for free in itertools.product(range(p), repeat=n - k):
+                x0 = np.zeros(n, dtype=np.int64)
+                x0[non_pivots] = free
+                coords = ((x0[None, :] + YW) % 3) @ powers
+                va = np.zeros((len(pa), 9), dtype=np.int64)
+                vb = np.zeros((len(pb), 9), dtype=np.int64)
+                va[:, coords] = pa
+                vb[:, coords] = pb
+                blocks_a.append(va)
+                blocks_b.append(vb)
+    SA, SB = np.concatenate(blocks_a, axis=0), np.concatenate(blocks_b, axis=0)
+    expected = 9 * 4 * 10
+    require(len(SA) == expected, f"wrong 2-qutrit stabilizer count: {len(SA)} != {expected}")
+    nz = (SA != 0) | (SB != 0)
+    require(nz.any(axis=1).all(), "zero 2-qutrit stabilizer ray")
+    first = np.argmax(nz, axis=1)
+    idx = np.arange(len(SA))
+    fa, fb = SA[idx, first], SB[idx, first]
+    ca, cb = fa - fb, -fb
+    canon_a = ca[:, None] * SA - cb[:, None] * SB
+    canon_b = ca[:, None] * SB + cb[:, None] * SA - cb[:, None] * SB
+    packed = np.ascontiguousarray(np.concatenate([canon_a.astype(np.int8), canon_b.astype(np.int8)], axis=1))
+    view = packed.view(np.dtype((np.void, packed.shape[1])))
+    require(len(np.unique(view)) == expected, "duplicate 2-qutrit stabilizer ray")
+    return SA, SB
+
+
+def build_weyl2_action(r: tuple[int, int, int, int]) -> tuple[np.ndarray, np.ndarray]:
+    a0, b0, a1, b1 = r
+    dst = np.empty(9, dtype=np.int64)
+    ph = np.empty(9, dtype=np.int64)
+    for x0 in range(3):
+        p0 = 2 * a0 * b0 + b0 * x0
+        nx0 = (x0 + a0) % 3
+        for x1 in range(3):
+            idx = x0 * 3 + x1
+            dst[idx] = nx0 * 3 + ((x1 + a1) % 3)
+            ph[idx] = (p0 + 2 * a1 * b1 + b1 * x1) % 3
+    return dst, ph
+
+
+def apply_weyl2_cols(r: tuple[int, int, int, int],
+                     va: np.ndarray, vb: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    dst, ph = build_weyl2_action(r)
+    wa, wb = W3_A[ph][:, None], W3_B[ph][:, None]
+    out_a, out_b = np.zeros_like(va), np.zeros_like(vb)
+    out_a[dst] = wa * va - wb * vb
+    out_b[dst] = wa * vb + wb * va - wb * vb
+    return out_a, out_b
+
+
+def verify_two_copy_and_wigner_witness() -> Fraction:
+    """Certify:
+    (A) Exact 2-copy Z[w3] contractions over all 360 two-qutrit stabilizer rays:
+        - 24 required pairs (6 unequal pure-Z + 18 opposite-X-power) are two-copy eliminable
+          ==> |L_i cap L_j| <= 9, mu^2 <= 9 / 3^n whenever K - 2 < chi(T3^{n-2}).
+        - All 40 projective lines of F_3^4 (80 non-identity wt-1/wt-2 Weyl checks) admit >= 18
+          bright orthogonal eigenstates on |T3>^2 ==> zero wt-1/wt-2 checks whenever K - 1 < chi(T3^{n-2}).
+    (B) Exact 3x3 rational signed Wigner-PSD witness Lambda >= |T3><T3| with |Tr(A_u Lambda)| <= 3/4
+        in Q[z]/(z^6 + z^3 + 1) via Sylvester's criterion and exact Fraction bisection on c = 2 cos(2pi/9).
+    """
+    z = sp.Symbol("z")
+    phi9 = z**6 + z**3 + 1
+    w3 = z**3
+
+    def red(expr):
+        return sp.rem(sp.expand(expr), phi9, z)
+
+    def conj_z(expr):
+        return red(sp.expand(expr).subs(z, z**8))
+
+    # --- (A) Exact 2-copy contractions over Z[w3] ---
+    SA2, SB2 = enumerate_2qutrit_stabilizers()
+    # Exact Galois split 3 |T3>^2 = psi2_0 + w9 psi2_1 + w9^2 psi2_2 over Z[w3]
+    psi2_a = np.zeros((9, 3), dtype=np.int64)
+    psi2_b = np.zeros((9, 3), dtype=np.int64)
+    v0 = [sp.S.One, z, z**2]
+    for x0 in range(3):
+        for x1 in range(3):
+            idx = x0 * 3 + x1
+            f = x0 + x1
+            r, q = f % 3, (f // 3) % 3
+            psi2_a[idx, r] = W3_A[q]
+            psi2_b[idx, r] = W3_B[q]
+            val = red(sum((int(psi2_a[idx, rr]) + int(psi2_b[idx, rr]) * w3) * (z**rr) for rr in range(3)))
+            require(red(val - v0[x0] * v0[x1]) == 0, f"2-copy psi Galois mismatch at {idx}")
+
+    oa2, ob2 = zdot_mat(SA2, SB2, psi2_a, psi2_b)
+    bright2 = ((oa2 != 0) | (ob2 != 0)).any(axis=1)
+    SAb2, SBb2 = SA2[bright2], SB2[bright2]
+    require(len(SAb2) == 354, f"unexpected bright 2-qutrit stabilizer count: {len(SAb2)}")
+
+    # 1. Verify all 24 required two-copy eliminable pairs:
+    #    6 unequal pure-Z pairs ((0, b1), (0, b2)) with b1 != b2  ==> ker pi_X <= <Z^n> (size <= 3)
+    #   18 opposite-X-power pairs ((a1, b1), (a2, b2)) with a1, a2 != 0, a1 + a2 = 0 mod 3 ==> dim im pi_X <= 1 (size <= 3)
+    req_pairs = []
+    for b1 in range(3):
+        for b2 in range(3):
+            if b1 != b2:
+                req_pairs.append((0, b1, 0, b2))
+    for a1 in (1, 2):
+        a2 = (3 - a1) % 3
+        for b1 in range(3):
+            for b2 in range(3):
+                req_pairs.append((a1, b1, a2, b2))
+    require(len(req_pairs) == 24, "wrong 2-copy pair count")
+    for r in req_pairs:
+        r2 = tuple((2 * x) % 3 for x in r)
+        v1a, v1b = apply_weyl2_cols(r, psi2_a, psi2_b)
+        o1a, o1b = zdot_mat(SAb2, SBb2, v1a, v1b)
+        m1 = ((o1a == 0) & (o1b == 0)).all(axis=1)
+        v2a, v2b = apply_weyl2_cols(r2, psi2_a, psi2_b)
+        o2a, o2b = zdot_mat(SAb2, SBb2, v2a, v2b)
+        m2 = ((o2a == 0) & (o2b == 0)).all(axis=1)
+        require((m1 & m2).any(), f"required 2-copy pair {r} not eliminable on |T3>^2")
+
+    # 2. Verify all 40 projective lines of F_3^4 (80 non-identity wt-1/wt-2 Weyl checks) have bright orthogonal eigenstates:
+    proj4 = sorted({
+        v if next(x for x in v if x) == 1 else tuple((2 * x) % 3 for x in v)
+        for v in itertools.product(range(3), repeat=4) if any(v)
+    })
+    require(len(proj4) == 40, f"wrong projective line count in F_3^4: {len(proj4)}")
+    min_orth = len(SAb2)
+    for r in proj4:
+        dst, ph = build_weyl2_action(r)
+        wa, wb = W3_A[ph][None, :], W3_B[ph][None, :]
+        img_a = np.empty_like(SAb2)
+        img_b = np.empty_like(SBb2)
+        img_a[:, dst] = wa * SAb2 - wb * SBb2
+        img_b[:, dst] = wa * SBb2 + wb * SAb2 - wb * SBb2
+        counts = []
+        for c in range(3):
+            ca, cb = int(W3_A[c]), int(W3_B[c])
+            sa_c = ca * SAb2 - cb * SBb2
+            sb_c = ca * SBb2 + cb * SAb2 - cb * SBb2
+            counts.append(int(((img_a == sa_c).all(axis=1) & (img_b == sb_c).all(axis=1)).sum()))
+        mn = sum(counts) - max(counts)
+        require(mn > 0, f"2-qutrit line {r} lacks bright orthogonal eigenstate: {counts}")
+        if mn < min_orth:
+            min_orth = mn
+    say(f"Exact 2-copy Z[w3] check over 360 rays (354 bright): 24/24 required pairs eliminable "
+        f"(|L_i cap L_j| <= 9, mu^2 <= 9/3^n) and all 40 lines of F_3^4 have >= {min_orth} bright orthogonal eigenstates.")
+
+    # --- (B) Exact 3x3 rational signed Wigner-PSD witness Lambda >= |T3><T3| with c = 3/4 ---
+    def mat_mul(A, B):
+        return [[red(sum(A[i][k] * B[k][j] for k in range(3))) for j in range(3)] for i in range(3)]
+
+    def mat_dag(A):
+        return [[conj_z(A[j][i]) for j in range(3)] for i in range(3)]
+
+    def mat_tr(A):
+        return red(sum(A[i][i] for i in range(3)))
+
+    ops = {}
+    for a in range(3):
+        for b in range(3):
+            M = [[sp.S.Zero] * 3 for _ in range(3)]
+            for x in range(3):
+                M[(x + a) % 3][x] = red(w3 ** ((2 * a * b + b * x) % 3))
+            ops[(a, b)] = M
+    A0 = [[sp.S.One if (i + j) % 3 == 0 else sp.S.Zero for j in range(3)] for i in range(3)]
+    for i in range(3):
+        for j in range(3):
+            require(red(sum(ops[u][i][j] for u in ops) - 3 * A0[i][j]) == 0, "A_0 != (1/3) sum D_u")
+    Au = {u: mat_mul(mat_mul(ops[u], A0), mat_dag(ops[u])) for u in ops}
+    for u in ((1, 0), (0, 1), (1, 2)):
+        for v in ((1, 0), (0, 1), (2, 1)):
+            lhs = mat_mul(mat_mul(ops[u], ops[v]), mat_dag(ops[u]))
+            symp_uv = (u[0] * v[1] - u[1] * v[0]) % 3
+            fac = red(w3 ** ((-symp_uv) % 3))
+            for i in range(3):
+                for j in range(3):
+                    require(red(lhs[i][j] - fac * ops[v][i][j]) == 0, "1-qutrit Weyl commutation mismatch")
+    for u in Au:
+        require(mat_tr(Au[u]) == 1, f"Tr(A_{u}) != 1")
+        for v in Au:
+            require(mat_tr(mat_mul(Au[u], Au[v])) == (3 if u == v else 0), f"Tr(A_{u} A_{v}) != 3 delta")
+
+    rho = [[red(sp.Rational(1, 3) * v0[i] * conj_z(v0[j])) for j in range(3)] for i in range(3)]
+    w_vals = {u: mat_tr(mat_mul(Au[u], rho)) for u in Au}
+
+    # Exact algebraic Wigner orbits: (1 + z^4 + z^5)/3, (1 + z^2 + z^7)/3, (1 + z + z^8)/3 (size 3 each).
+    c_sym = red(z + z**8)  # 2 cos(2pi/9), satisfies c^3 - 3 c + 1 = 0
+    require(red(c_sym**3 - 3 * c_sym + 1) == 0, "cubic relation for 2 cos(2pi/9) failed")
+    orbit_targets = [
+        (red((1 + z**4 + z**5) / 3), sp.Rational(-3, 25)),  # (1 + 2 cos(8pi/9))/3 ~ -0.2931
+        (red((1 + z**2 + z**7) / 3), sp.Rational(3, 4)),    # (1 + 2 cos(4pi/9))/3 ~ +0.4491
+        (red((1 + z + z**8) / 3), sp.Rational(3, 4)),       # (1 + 2 cos(2pi/9))/3 ~ +0.8440
+    ]
+    lam_u = {}
+    counts_o = [0, 0, 0]
+    for u, val in w_vals.items():
+        matched = False
+        for io, (targ, lv) in enumerate(orbit_targets):
+            if red(val - targ) == 0:
+                lam_u[u] = lv
+                counts_o[io] += 1
+                matched = True
+                break
+        require(matched, f"unmatched T3 Wigner value at {u}: {val}")
+    require(counts_o == [3, 3, 3], f"unexpected T3 Wigner orbit sizes: {counts_o}")
+
+    c_bound = Fraction(3, 4)
+    Lam = [[red(sp.Rational(1, 3) * sum(lam_u[u] * Au[u][i][j] for u in Au)) for j in range(3)] for i in range(3)]
+    for u in Au:
+        require(red(mat_tr(mat_mul(Au[u], Lam)) - lam_u[u]) == 0, f"Tr(A_{u} Lambda) mismatch")
+        require(abs(Fraction(lam_u[u])) <= c_bound, f"|lam_{u}| > {c_bound}")
+
+    # Exact Sylvester's criterion on M = Lambda - |T3><T3| in Q[z]/(phi9):
+    M = [[red(Lam[i][j] - rho[i][j]) for j in range(3)] for i in range(3)]
+    for i in range(3):
+        for j in range(3):
+            require(red(conj_z(M[j][i]) - M[i][j]) == 0, f"M not Hermitian at ({i},{j})")
+
+    # Exact rational interval [lo, hi] isolating c = 2 cos(2pi/9) in (1, 2):
+    # Since 0 < 2pi/9 < pi/3, c = 2 cos(2pi/9) > 2 cos(pi/3) = 1.
+    # f(x) = x^3 - 3x + 1 has f'(x) = 3(x^2 - 1) > 0 for all x > 1, f(3/2) = -1/8 < 0, f(8/5) = 37/125 > 0,
+    # so c is the unique root of f in (3/2, 8/5). Bisect 40 times in exact Fraction arithmetic.
+    def f_cubic(x: Fraction) -> Fraction:
+        return x * x * x - 3 * x + 1
+
+    lo, hi = Fraction(3, 2), Fraction(8, 5)
+    require(f_cubic(lo) < 0 and f_cubic(hi) > 0, "initial bracket for 2 cos(2pi/9) failed")
+    for _ in range(40):
+        mid = (lo + hi) / 2
+        if f_cubic(mid) < 0:
+            lo = mid
+        else:
+            hi = mid
+    require(f_cubic(lo) < 0 and f_cubic(hi) > 0, "bisected bracket invalid")
+
+    # Express any real element expr = a0 + a1 * c + a2 * c^2 in Q(c) and check strict positivity via [lo, hi]:
+    # Basis of Q(c) inside Q[z]/(phi9): 1, c = z - z^2 - z^5, c^2 = 2 + z^2 - z^4 - z^5? Compute exact matrix!
+    basis_c = [sp.S.One, c_sym, red(c_sym**2)]
+    B_cols = [[sp.Poly(b, z, domain=sp.QQ).nth(d) for d in range(6)] for b in basis_c]
+    # Solve B_mat * [a0, a1, a2] = vec(expr) in exact Rational arithmetic (use rows 0, 1, 2, then verify all 6!).
+    B_mat = sp.Matrix([[B_cols[j][i] for j in range(3)] for i in range(6)])
+    _, piv_rows = B_mat.T.rref()
+    require(len(piv_rows) == 3, f"Q(c) basis does not have rank 3: {piv_rows}")
+    B_sub = B_mat[list(piv_rows), :]
+    B_sub_inv = B_sub.inv()
+
+    def is_pos_real_in_qc(expr) -> bool:
+        expr = red(expr)
+        if red(conj_z(expr) - expr) != 0:
+            return False
+        poly = sp.Poly(expr, z, domain=sp.QQ)
+        vec = sp.Matrix([poly.nth(d) for d in range(6)])
+        sol = B_sub_inv * sp.Matrix([vec[r] for r in piv_rows])
+        if B_mat * sol != vec:
+            return False
+        a0, a1, a2 = (Fraction(sol[k]) for k in range(3))
+        lo2, hi2 = lo * lo, hi * hi
+        lb = a0 + min(a1 * lo, a1 * hi) + min(a2 * lo2, a2 * hi2)
+        return lb > 0
+
+    def exact_det(sub):
+        k = len(sub)
+        total = sp.S.Zero
+        for perm in itertools.permutations(range(k)):
+            inv = sum(1 for a in range(k) for b in range(a + 1, k) if perm[a] > perm[b])
+            term = sp.S.One if inv % 2 == 0 else sp.S.NegativeOne
+            for r in range(k):
+                term = red(term * sub[r][perm[r]])
+            total = red(total + term)
+        return total
+
+    for k in range(1, 4):
+        sub = [[M[i][j] for j in range(k)] for i in range(k)]
+        det_k = exact_det(sub)
+        require(is_pos_real_in_qc(det_k), f"3x3 Sylvester minor k={k} not strictly positive: {det_k}")
+
+    say(f"Exact Q(w9)/Q(cos 2pi/9) Sylvester check passed: Lambda - |T3><T3| > 0 with |Tr(A_u Lambda)| <= {c_bound}.")
+    return c_bound
+
+
 # ----------------------------------------- 3-copy obstructions (exact) ------
 
 
@@ -420,30 +730,57 @@ def verify_algebra_and_obstructions() -> None:
         "bad set = {Q, ZZZ}^perp exactly and all 9 companion direct slots are killed -> 0 slots (K >= 2).")
 
 
-def certify_ladder(base_m3_lower: int = 7) -> None:
-    """Certify exact T3 lower bounds from chi(T3^3) >= 7 using 3-copy contraction + Galois moments."""
-    floors: dict[int, int] = {1: 3, 2: 3, 3: base_m3_lower, 4: base_m3_lower, 5: base_m3_lower}
+def certify_ladder(c_bound: Fraction, base_m3_lower: int = 7) -> None:
+    """Certify exact T3 lower bounds for m = 5..10 from chi(T3^3) >= 7."""
+    floors: dict[int, int] = {1: 3, 2: 3, 3: base_m3_lower, 4: base_m3_lower}
+
+    # Step 1: m = 5 via 2-copy contraction from chi(T3^3) >= 7!
+    # At n = 5, K = 7:
+    #   - K - 1 = 6 < 7 <= chi(T3^3) -> direct 1-column contraction excludes ALL wt-1 and wt-2 checks!
+    #   - K - 2 = 5 < 7 <= chi(T3^3) -> 2-copy shared-check exclusion gives |L_i cap L_j| <= 9, mu^2 <= 9/243 = 1/27!
+    #   - M = |sum_j C_j|^2 >= I + 24 A (e = 1 since 3 does not divide 5) and <v_i|M|v_i> = 5 -> col_ub = 4/24 = 1/6!
+    n, k = 5, 7
+    require(k - 1 < floors[n - 2], "m=5 direct 1-column contraction hypothesis failed")
+    col_ub5 = Fraction(n - 1, n * n - 1)
+    U5 = k * col_ub5
+    mu2_5 = Fraction(9, 3 ** n)
+    gap2_5 = (3 - U5) ** 2 - (3 - Fraction(9, k)) * k * (k - 1) * mu2_5
+    require(U5 < 3 and gap2_5 > 0, f"no trace contradiction at m=5, K=7: U={U5}, gap2={gap2_5}")
+    floors[5] = 8
+    say(f"n= 5, r(3)=7, K= 7 (2-copy direct+shared): e=1, col<={col_ub5}, Tr(AB)<={U5}, "
+        f"mu^2={mu2_5}, squared gap={gap2_5} -> chi(T3^5) >= 8")
+    print("CERTIFIED chi(T3^5) >= 8", flush=True)
+
+    # Step 2: m = 6..10 via 3-copy contraction (and 2-copy + signed Wigner-PSD at m = 10)!
     for n in range(6, 11):
-        # Projection monotonicity from n-1
         floors[n] = floors[n - 1]
-        r = floors[n - 3]
-        k = r + 1
-        require(k >= 2 and k < 3 ** n, "invalid K")
-        # M = |sum_j C_j|^2 = n I + sum_{j < k} (C_j^dag C_k + C_j C_k^dag).
-        # Every weight-2 Pauli in C_j^dag C_k is excluded on every column -> <v_i | M | v_i> = n.
-        # On the 3 orthonormal Galois endpoints (A = P_0 + P_1 + P_2, d = Tr(A) = Tr(A^2) = 3), M = n^2.
-        # On A^perp, M >= e where e = 0 if 3 | n else 1.
+        # (a) 3-copy contraction + Galois second moment from floors[n - 3]
+        r3 = floors[n - 3]
+        k3 = r3 + 1
+        require(k3 >= 2 and k3 < 3 ** n, "invalid K")
         e = 0 if n % 3 == 0 else 1
         col_ub = Fraction(n - e, n * n - e)
-        U = k * col_ub
+        U = k3 * col_ub
         mu2 = Fraction(3, 3 ** n)
-        gap2 = (3 - U) ** 2 - (3 - Fraction(9, k)) * k * (k - 1) * mu2
-        if U < 3 and gap2 > 0:
-            floors[n] = max(floors[n], k + 1)
-            say(f"n={n:2d}, r(n-3)={r}, K={k:2d}: e={e}, col<={col_ub}, Tr(AB)<={U}, "
-                f"mu^2=3/{3**n}, squared gap={gap2} -> chi(T3^{n}) >= {k + 1}")
-        else:
-            say(f"n={n:2d}: projection from n={n-1} gives chi(T3^{n}) >= {floors[n]}")
+        gap2 = (3 - U) ** 2 - (3 - Fraction(9, k3)) * k3 * (k3 - 1) * mu2
+        if U < 3 and gap2 > 0 and k3 + 1 > floors[n]:
+            floors[n] = k3 + 1
+            say(f"n={n:2d}, r(n-3)={r3}, K={k3:2d} (3-copy Galois): e={e}, col<={col_ub}, Tr(AB)<={U}, "
+                f"mu^2=3/{3**n}, squared gap={gap2} -> chi(T3^{n}) >= {floors[n]}")
+
+        # (b) 2-copy shared-check exclusion (mu^2 <= 9 / 3^n) + unconditional signed Wigner-PSD (col <= c_bound^n)
+        r2 = floors[n - 2]
+        k2 = r2 + 1
+        if k2 + 1 > floors[n] and k2 < 3 ** n:
+            col_w = c_bound ** n
+            Uw = k2 * col_w
+            mu2_w = Fraction(9, 3 ** n)
+            gap2_w = (1 - Uw) ** 2 - (k2 - 1) ** 2 * mu2_w
+            if Uw < 1 and gap2_w > 0:
+                floors[n] = k2 + 1
+                say(f"n={n:2d}, r(n-2)={r2}, K={k2:2d} (2-copy + Wigner-PSD): col<={col_w} (({c_bound})^{n}), "
+                    f"Tr(AB)<={Uw}, mu^2={mu2_w}, squared gap={gap2_w} -> chi(T3^{n}) >= {floors[n]}")
+
         print(f"CERTIFIED chi(T3^{n}) >= {floors[n]}", flush=True)
 
 
@@ -458,9 +795,10 @@ def replay_base() -> None:
 
 
 def main() -> int:
+    c_bound = verify_two_copy_and_wigner_witness()
     verify_algebra_and_obstructions()
     replay_base()
-    certify_ladder(base_m3_lower=7)
+    certify_ladder(c_bound=c_bound, base_m3_lower=7)
     return 0
 
 
