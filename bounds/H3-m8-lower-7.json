@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "orbit": "H3",
+  "m": 8,
+  "direction": "lower",
+  "rank": 7,
+  "certificate": {
+    "script": "verify_challenge/cert_h3_bell_moments.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(H3^8) >= 7"
+  },
+  "provenance": {
+    "author": "Xo1otl",
+    "reference": "research/h3_bell_moments/proof.md",
+    "method": "Three-copy qutrit Bell contraction and disjoint-matching Galois second-moment Gram bound from replayed chi(H3^4) >= 5 (and projection from m=7).",
+    "date": "2026-12-05",
+    "github": [
+      "Xo1otl"
+    ],
+    "compute": {
+      "llm": [
+        {
+          "model": "gemini-3-pro",
+          "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+        }
+      ]
+    }
+  },
+  "notes": "First verified lower bound on H3 m=8. From replayed chi(H3^4) >= 5 (hence chi(H3^5) >= 5 by projection), at n=8, K=6 the exact three-copy Bell-contraction and matching second-moment bound gives U = 3/4 < 2, mu^2 = 1/6561, and squared Gram gap 163385/104976 > 0 (also implied by projection from H3 m=7 >= 7). Shared discovery cost is reported on H3-m7-lower-7."
+}

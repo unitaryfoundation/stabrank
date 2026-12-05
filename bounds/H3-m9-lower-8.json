@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "orbit": "H3",
+  "m": 9,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_h3_bell_moments.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(H3^9) >= 8"
+  },
+  "provenance": {
+    "author": "Xo1otl",
+    "reference": "research/h3_bell_moments/proof.md",
+    "method": "Iterated three-copy qutrit Bell contraction and disjoint-matching Galois second-moment Gram bound (m=3 -> m=6 -> m=9).",
+    "date": "2026-12-05",
+    "github": [
+      "Xo1otl"
+    ],
+    "compute": {
+      "llm": [
+        {
+          "model": "gemini-3-pro",
+          "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+        }
+      ]
+    }
+  },
+  "notes": "First verified lower bound on H3 m=9. Replayed chi(H3^3) >= 4 gives chi(H3^6) >= 6 (n=6, K=5, squared gap 1291/972 > 0); iterating the exact three-copy Bell contraction to n=9, K=7 gives U = 7/9 < 2, mu^2 = 1/19683, and squared Gram gap 9781/6561 > 0, excluding rank 7 in exact Z[omega_3] and rational arithmetic. Shared discovery cost is reported on H3-m7-lower-7."
+}
