@@ -1,7 +1,7 @@
 {
  "generated_from": "bounds/",
- "head": "88cb221d6fcdce3baea7d4e438d48c2c98037480",
- "generated": "2026-12-01",
+ "head": "c5acb3964ef092c6dfcc85ff10b42ec23e224465",
+ "generated": "2026-12-04",
  "since": "2026-09-15",
  "exponents": [
   {
@@ -1051,7 +1051,7 @@
    "m": 5,
    "lower": {
     "rank": 6,
-    "tier": "attested",
+    "tier": "verified",
     "slug": "qubit_T-m5-lower-6",
     "date": "2026-09-24",
     "board_date": "2026-09-24",
@@ -1073,7 +1073,7 @@
    "m": 6,
    "lower": {
     "rank": 6,
-    "tier": "attested",
+    "tier": "verified",
     "slug": "qubit_T-m6-lower-6",
     "date": "2026-09-24",
     "board_date": "2026-09-24",
@@ -1094,11 +1094,11 @@
    "orbit": "qubit_T",
    "m": 7,
    "lower": {
-    "rank": 6,
-    "tier": "attested",
-    "slug": "qubit_T-m7-lower-6",
-    "date": "2026-10-17",
-    "board_date": "2026-10-21",
+    "rank": 8,
+    "tier": "verified",
+    "slug": "qubit_T-m7-lower-8",
+    "date": "2026-12-04",
+    "board_date": "2026-12-04",
     "moved_since": true
    },
    "upper": {
@@ -1116,11 +1116,11 @@
    "orbit": "qubit_T",
    "m": 8,
    "lower": {
-    "rank": 6,
-    "tier": "attested",
-    "slug": "qubit_T-m8-lower-6",
-    "date": "2026-10-17",
-    "board_date": "2026-10-21",
+    "rank": 8,
+    "tier": "verified",
+    "slug": "qubit_T-m8-lower-8",
+    "date": "2026-12-04",
+    "board_date": "2026-12-04",
     "moved_since": true
    },
    "upper": {
@@ -1138,11 +1138,11 @@
    "orbit": "qubit_T",
    "m": 9,
    "lower": {
-    "rank": 6,
-    "tier": "attested",
-    "slug": "qubit_T-m9-lower-6",
-    "date": "2026-10-17",
-    "board_date": "2026-10-21",
+    "rank": 10,
+    "tier": "verified",
+    "slug": "qubit_T-m9-lower-10",
+    "date": "2026-12-04",
+    "board_date": "2026-12-04",
     "moved_since": true
    },
    "upper": {
@@ -1160,11 +1160,11 @@
    "orbit": "qubit_T",
    "m": 10,
    "lower": {
-    "rank": 6,
-    "tier": "attested",
-    "slug": "qubit_T-m10-lower-6",
-    "date": "2026-10-17",
-    "board_date": "2026-10-21",
+    "rank": 10,
+    "tier": "verified",
+    "slug": "qubit_T-m10-lower-10",
+    "date": "2026-12-04",
+    "board_date": "2026-12-04",
     "moved_since": true
    },
    "upper": {
@@ -1293,7 +1293,7 @@
    "m": 6,
    "lower": {
     "rank": 7,
-    "tier": "attested",
+    "tier": "verified",
     "slug": "qubit_sqrtT-m6-lower-7",
     "date": "2026-10-23",
     "board_date": "2026-10-24",
@@ -1314,11 +1314,11 @@
    "orbit": "qubit_sqrtT",
    "m": 7,
    "lower": {
-    "rank": 7,
-    "tier": "attested",
-    "slug": "qubit_sqrtT-m7-lower-7",
-    "date": "2026-10-23",
-    "board_date": "2026-10-24",
+    "rank": 8,
+    "tier": "verified",
+    "slug": "qubit_sqrtT-m7-lower-8",
+    "date": "2026-12-04",
+    "board_date": "2026-12-04",
     "moved_since": true
    },
    "upper": {
@@ -1336,11 +1336,11 @@
    "orbit": "qubit_sqrtT",
    "m": 8,
    "lower": {
-    "rank": 7,
-    "tier": "attested",
-    "slug": "qubit_sqrtT-m8-lower-7",
-    "date": "2026-11-29",
-    "board_date": "2026-12-01",
+    "rank": 9,
+    "tier": "verified",
+    "slug": "qubit_sqrtT-m8-lower-9",
+    "date": "2026-12-04",
+    "board_date": "2026-12-04",
     "moved_since": true
    },
    "upper": {
@@ -1358,11 +1358,11 @@
    "orbit": "qubit_sqrtT",
    "m": 9,
    "lower": {
-    "rank": 7,
-    "tier": "attested",
-    "slug": "qubit_sqrtT-m9-lower-7",
-    "date": "2026-11-29",
-    "board_date": "2026-12-01",
+    "rank": 10,
+    "tier": "verified",
+    "slug": "qubit_sqrtT-m9-lower-10",
+    "date": "2026-12-04",
+    "board_date": "2026-12-04",
     "moved_since": true
    },
    "upper": {
@@ -1380,11 +1380,11 @@
    "orbit": "qubit_sqrtT",
    "m": 10,
    "lower": {
-    "rank": 7,
-    "tier": "attested",
-    "slug": "qubit_sqrtT-m10-lower-7",
-    "date": "2026-11-29",
-    "board_date": "2026-12-01",
+    "rank": 11,
+    "tier": "verified",
+    "slug": "qubit_sqrtT-m10-lower-11",
+    "date": "2026-12-04",
+    "board_date": "2026-12-04",
     "moved_since": true
    },
    "upper": {
@@ -1754,11 +1754,11 @@
    "orbit": "cat",
    "m": 9,
    "lower": {
-    "rank": 6,
+    "rank": 8,
     "tier": "verified",
-    "slug": "cat-m9-lower-6",
-    "date": "2026-12-01",
-    "board_date": "2026-12-01",
+    "slug": "cat-m9-lower-8",
+    "date": "2026-12-04",
+    "board_date": "2026-12-04",
     "moved_since": true
    },
    "upper": {
@@ -1776,11 +1776,11 @@
    "orbit": "cat",
    "m": 10,
    "lower": {
-    "rank": 6,
+    "rank": 8,
     "tier": "verified",
-    "slug": "cat-m10-lower-6",
-    "date": "2026-12-01",
-    "board_date": "2026-12-01",
+    "slug": "cat-m10-lower-8",
+    "date": "2026-12-04",
+    "board_date": "2026-12-04",
     "moved_since": true
    },
    "upper": {
@@ -3233,18 +3233,18 @@
    "orbit": "qubit_T",
    "m": 5,
    "rank": 6,
-   "runs": 2,
+   "runs": 1,
    "log_runs": 0,
-   "cpu_hours": 36.400999999999996,
+   "cpu_hours": 0.001,
    "solutions": 2,
-   "cpu_hours_per_solution": 18.200499999999998,
+   "cpu_hours_per_solution": 0.0005,
    "bounds": [
     "qubit_T-m5-upper-6",
     "qubit_T-m5-lower-6"
    ],
    "board": [
     "lean",
-    "attested"
+    "verified"
    ]
   },
   {
@@ -3293,7 +3293,7 @@
    ],
    "board": [
     "lean",
-    "attested"
+    "verified"
    ]
   },
   {
@@ -3326,6 +3326,22 @@
    ],
    "board": [
     "attested"
+   ]
+  },
+  {
+   "orbit": "qubit_T",
+   "m": 7,
+   "rank": 8,
+   "runs": 10,
+   "log_runs": 0,
+   "cpu_hours": 0.0286,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0286,
+   "bounds": [
+    "qubit_T-m7-lower-8"
+   ],
+   "board": [
+    "verified"
    ]
   },
   {
@@ -3383,10 +3399,14 @@
    "runs": 3,
    "log_runs": 3,
    "cpu_hours": 0.46291666666666664,
-   "solutions": 0,
-   "cpu_hours_per_solution": null,
-   "bounds": [],
-   "board": []
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.46291666666666664,
+   "bounds": [
+    "qubit_T-m8-lower-8"
+   ],
+   "board": [
+    "verified"
+   ]
   },
   {
    "orbit": "qubit_T",
@@ -3439,6 +3459,22 @@
   {
    "orbit": "qubit_T",
    "m": 9,
+   "rank": 10,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "qubit_T-m9-lower-10"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "qubit_T",
+   "m": 9,
    "rank": 15,
    "runs": 1,
    "log_runs": 0,
@@ -3482,6 +3518,22 @@
    ],
    "board": [
     "attested"
+   ]
+  },
+  {
+   "orbit": "qubit_T",
+   "m": 10,
+   "rank": 10,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "qubit_T-m10-lower-10"
+   ],
+   "board": [
+    "verified"
    ]
   },
   {
@@ -3637,16 +3689,16 @@
    "orbit": "qubit_sqrtT",
    "m": 6,
    "rank": 7,
-   "runs": 1,
+   "runs": 0,
    "log_runs": 0,
-   "cpu_hours": 47.0,
+   "cpu_hours": 0.0,
    "solutions": 1,
-   "cpu_hours_per_solution": 47.0,
+   "cpu_hours_per_solution": 0.0,
    "bounds": [
     "qubit_sqrtT-m6-lower-7"
    ],
    "board": [
-    "attested"
+    "verified"
    ]
   },
   {
@@ -3700,6 +3752,22 @@
   {
    "orbit": "qubit_sqrtT",
    "m": 7,
+   "rank": 8,
+   "runs": 5,
+   "log_runs": 0,
+   "cpu_hours": 0.0108,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0108,
+   "bounds": [
+    "qubit_sqrtT-m7-lower-8"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "qubit_sqrtT",
+   "m": 7,
    "rank": 12,
    "runs": 37,
    "log_runs": 0,
@@ -3747,6 +3815,22 @@
   },
   {
    "orbit": "qubit_sqrtT",
+   "m": 8,
+   "rank": 9,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "qubit_sqrtT-m8-lower-9"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "qubit_sqrtT",
    "m": 9,
    "rank": 6,
    "runs": 0,
@@ -3779,6 +3863,22 @@
   },
   {
    "orbit": "qubit_sqrtT",
+   "m": 9,
+   "rank": 10,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "qubit_sqrtT-m9-lower-10"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "qubit_sqrtT",
    "m": 10,
    "rank": 6,
    "runs": 0,
@@ -3807,6 +3907,22 @@
    ],
    "board": [
     "attested"
+   ]
+  },
+  {
+   "orbit": "qubit_sqrtT",
+   "m": 10,
+   "rank": 11,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "qubit_sqrtT-m10-lower-11"
+   ],
+   "board": [
+    "verified"
    ]
   },
   {
@@ -4280,6 +4396,22 @@
   {
    "orbit": "cat",
    "m": 9,
+   "rank": 8,
+   "runs": 8,
+   "log_runs": 0,
+   "cpu_hours": 0.1865,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.1865,
+   "bounds": [
+    "cat-m9-lower-8"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "cat",
+   "m": 9,
    "rank": 9,
    "runs": 1,
    "log_runs": 0,
@@ -4320,6 +4452,22 @@
    "cpu_hours_per_solution": 0.0,
    "bounds": [
     "cat-m10-lower-6"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "cat",
+   "m": 10,
+   "rank": 8,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "cat-m10-lower-8"
    ],
    "board": [
     "verified"
@@ -4511,10 +4659,10 @@
   {
    "date": "2026-09-24",
    "seeded": false,
-   "cpu_hours": 87.004,
+   "cpu_hours": 50.604000000000006,
    "discoveries": 12,
-   "median_declared": 0.001,
-   "cum_cpu_hours": 755.4206111111109,
+   "median_declared": 0.0005,
+   "cum_cpu_hours": 719.020611111111,
    "cum_discoveries": 116
   },
   {
@@ -4523,7 +4671,7 @@
    "cpu_hours": 121.5,
    "discoveries": 1,
    "median_declared": 121.5,
-   "cum_cpu_hours": 876.9206111111109,
+   "cum_cpu_hours": 840.520611111111,
    "cum_discoveries": 117
   },
   {
@@ -4532,7 +4680,7 @@
    "cpu_hours": 110.4,
    "discoveries": 3,
    "median_declared": 28.9,
-   "cum_cpu_hours": 987.3206111111109,
+   "cum_cpu_hours": 950.9206111111109,
    "cum_discoveries": 120
   },
   {
@@ -4541,7 +4689,7 @@
    "cpu_hours": 0.0,
    "discoveries": 1,
    "median_declared": null,
-   "cum_cpu_hours": 987.3206111111109,
+   "cum_cpu_hours": 950.9206111111109,
    "cum_discoveries": 121
   },
   {
@@ -4550,7 +4698,7 @@
    "cpu_hours": 0.001,
    "discoveries": 1,
    "median_declared": 0.001,
-   "cum_cpu_hours": 987.3216111111109,
+   "cum_cpu_hours": 950.9216111111109,
    "cum_discoveries": 122
   },
   {
@@ -4559,7 +4707,7 @@
    "cpu_hours": 8.809999999999999,
    "discoveries": 5,
    "median_declared": 0.01,
-   "cum_cpu_hours": 996.1316111111108,
+   "cum_cpu_hours": 959.7316111111109,
    "cum_discoveries": 127
   },
   {
@@ -4568,7 +4716,7 @@
    "cpu_hours": 223.41000000000005,
    "discoveries": 29,
    "median_declared": 0.0,
-   "cum_cpu_hours": 1219.5416111111108,
+   "cum_cpu_hours": 1183.141611111111,
    "cum_discoveries": 156
   },
   {
@@ -4577,7 +4725,7 @@
    "cpu_hours": 0.001,
    "discoveries": 1,
    "median_declared": 0.001,
-   "cum_cpu_hours": 1219.5426111111108,
+   "cum_cpu_hours": 1183.142611111111,
    "cum_discoveries": 157
   },
   {
@@ -4586,16 +4734,16 @@
    "cpu_hours": 0.05300000000000001,
    "discoveries": 9,
    "median_declared": 0.003,
-   "cum_cpu_hours": 1219.5956111111109,
+   "cum_cpu_hours": 1183.195611111111,
    "cum_discoveries": 166
   },
   {
    "date": "2026-10-23",
    "seeded": false,
-   "cpu_hours": 7269.807200000002,
+   "cpu_hours": 7222.807200000002,
    "discoveries": 12,
-   "median_declared": 11.3826,
-   "cum_cpu_hours": 8489.402811111113,
+   "median_declared": 0.02,
+   "cum_cpu_hours": 8406.002811111113,
    "cum_discoveries": 178
   },
   {
@@ -4604,7 +4752,7 @@
    "cpu_hours": 0.0,
    "discoveries": 1,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8489.402811111113,
+   "cum_cpu_hours": 8406.002811111113,
    "cum_discoveries": 179
   },
   {
@@ -4613,7 +4761,7 @@
    "cpu_hours": 1.07,
    "discoveries": 9,
    "median_declared": 0.08,
-   "cum_cpu_hours": 8490.472811111113,
+   "cum_cpu_hours": 8407.072811111113,
    "cum_discoveries": 188
   },
   {
@@ -4622,7 +4770,7 @@
    "cpu_hours": 0.18,
    "discoveries": 22,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8490.652811111113,
+   "cum_cpu_hours": 8407.252811111113,
    "cum_discoveries": 210
   },
   {
@@ -4631,7 +4779,7 @@
    "cpu_hours": 0.0,
    "discoveries": 1,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8490.652811111113,
+   "cum_cpu_hours": 8407.252811111113,
    "cum_discoveries": 211
   },
   {
@@ -4640,7 +4788,7 @@
    "cpu_hours": 0.0,
    "discoveries": 2,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8490.652811111113,
+   "cum_cpu_hours": 8407.252811111113,
    "cum_discoveries": 213
   },
   {
@@ -4649,7 +4797,7 @@
    "cpu_hours": 0.0,
    "discoveries": 3,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8490.652811111113,
+   "cum_cpu_hours": 8407.252811111113,
    "cum_discoveries": 216
   },
   {
@@ -4658,8 +4806,17 @@
    "cpu_hours": 0.0,
    "discoveries": 4,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8490.652811111113,
+   "cum_cpu_hours": 8407.252811111113,
    "cum_discoveries": 220
+  },
+  {
+   "date": "2026-12-04",
+   "seeded": false,
+   "cpu_hours": 0.22590000000000002,
+   "discoveries": 10,
+   "median_declared": 0.0,
+   "cum_cpu_hours": 8407.478711111113,
+   "cum_discoveries": 230
   }
  ],
  "bounds": [
@@ -8441,6 +8598,43 @@
    }
   },
   {
+   "slug": "cat-m10-lower-8",
+   "file": "bounds/cat-m10-lower-8.json",
+   "orbit": "cat",
+   "m": 10,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Xo1otl",
+   "reference": "research/cat_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Fixed-parity Bell peeling, a rank-one endpoint moment, and a diagonally dominant weighted Gram matrix at nine sites.",
+   "pull_request": 215,
+   "merge_commit": "82e034a2091574094c6f967947436809388b4320",
+   "merge_date": "2026-12-04",
+   "added_commit": "ea35714fed29cd164d3235003c84d73ea2f5671f",
+   "added_date": "2026-12-04",
+   "added_subject": "Magic cats: verify stabilizer rank at least 8 at nine and ten qubits",
+   "receipt": "certs/cat-m10-lower-8.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_cat_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
+   }
+  },
+  {
    "slug": "cat-m10-upper-9",
    "file": "bounds/cat-m10-upper-9.json",
    "orbit": "cat",
@@ -9233,6 +9427,47 @@
     "wall_clock_hours": 0.0,
     "runs": 0,
     "hardware": "none beyond the m=8 certificate, which this cell re-runs"
+   }
+  },
+  {
+   "slug": "cat-m9-lower-8",
+   "file": "bounds/cat-m9-lower-8.json",
+   "orbit": "cat",
+   "m": 9,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Xo1otl",
+   "reference": "research/cat_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Fixed-parity Bell peeling, a rank-one endpoint moment, and a diagonally dominant weighted Gram matrix at nine sites.",
+   "pull_request": 215,
+   "merge_commit": "82e034a2091574094c6f967947436809388b4320",
+   "merge_date": "2026-12-04",
+   "added_commit": "ea35714fed29cd164d3235003c84d73ea2f5671f",
+   "added_date": "2026-12-04",
+   "added_subject": "Magic cats: verify stabilizer rank at least 8 at nine and ten qubits",
+   "receipt": "certs/cat-m9-lower-8.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_cat_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.1865,
+    "wall_clock_hours": 0.1866,
+    "runs": 8,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
    }
   },
   {
@@ -10613,6 +10848,43 @@
    }
   },
   {
+   "slug": "qubit_T-m10-lower-10",
+   "file": "bounds/qubit_T-m10-lower-10.json",
+   "orbit": "qubit_T",
+   "m": 10,
+   "direction": "lower",
+   "rank": 10,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Xo1otl",
+   "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Exact five-copy exclusion with projection to six copies; apply a cyclic-Clifford Bell and conjugate-plane Gram induction.",
+   "pull_request": 214,
+   "merge_commit": "c5acb3964ef092c6dfcc85ff10b42ec23e224465",
+   "merge_date": "2026-12-04",
+   "added_commit": "75dbc40951af622dbc25269422bf49af1ad08260",
+   "added_date": "2026-12-04",
+   "added_subject": "Verify face-state base at five copies and strengthen lower bounds through ten",
+   "receipt": "certs/qubit_T-m10-lower-10.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_t_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
+   }
+  },
+  {
    "slug": "qubit_T-m10-lower-5",
    "file": "bounds/qubit_T-m10-lower-5.json",
    "orbit": "qubit_T",
@@ -11072,12 +11344,12 @@
    "m": 5,
    "direction": "lower",
    "rank": 6,
-   "tier": "attested",
+   "tier": "verified",
    "ok": true,
    "date": "2026-09-24",
-   "author": "this repository",
-   "reference": "stabrank research/t5_rank5",
-   "method": "two-qubit base slice at 00: every rank-5 decomposition of |T>^5 has three, four or five terms visible at 00 along qubits 1, 2 (chi(T^3) = 3), so its base is a full 3-, 4- or 5-cover of |T>^3 and the invisible terms lie on the six flats missing 00; every base is completed slice by slice under the slice structure lemma for every flat choice, modulo 65521 over Q(zeta_24) with exact re-decision",
+   "author": "this repository (original bound); Xo1otl (new certificate)",
+   "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Force a weight-four stabilizer check, regenerate the full four-qubit parity-branch covers of the Gaussian plane, and test every two-slice Pauli lift.",
    "pull_request": 132,
    "merge_commit": "385fd48af6aee9cebb524faa3254799d619a8499",
    "merge_date": "2026-09-24",
@@ -11085,26 +11357,21 @@
    "added_date": "2026-09-24",
    "added_subject": "chi(T^5) >= 6 and chi(T^6) >= 6: the rank-5 exclusion run, its batch manifest, and the attested bounds",
    "receipt": "certs/qubit_T-m5-lower-6.json",
-   "receipt_matches": false,
-   "certificate_script": "verify_challenge/cert_qubit_t_m5_rank5_attested.py",
-   "certificate_budget_s": 3600,
-   "certificate_attested": {
-    "batches": "research/t5_rank5/batch_manifest.json",
-    "recomputed": 2,
-    "compute_hours": 36.4,
-    "hardware": "RunPod CPU pod, 16 vCPU AMD EPYC 4564P on a shared host (load 30 to 40), fifteen batches in parallel at nice 19, 2026-09-24 07:37 to 10:04 UTC (the gamma smoke batch 159 at 07:37, the 160-batch loop 07:40 to 10:04); the aggregate's two seeded re-runs (batches 10 and 58) on the same pod at 10:05 UTC",
-    "note": "The exclusion of every rank-5 decomposition of |T>^5 lives in the stored batch outputs under research/t5_rank5/results/ (partition.json: stage A batches over the 6,115,136 full 5-covers of |T>^3 with distinct independent base states, stage B batches over the 20,653 dependent covers, stage C batches over the 23,120 covers with a repeated state, the 4,308 cancel-at-base multisets included, stage beta batches over the 4,709 full 4-covers, each with the invisible term on every one of the six flats missing 00, and one stage gamma batch over the 4 full 3-covers with every one of the 21 flat pairs), every base matched at the base point 00 along qubits 1, 2 and every candidate re-decided mod 2013265921 and numerically: 0 hits, 0 refused, 0 undecided. The certificate checks the partition against the enumerator and the census hash, re-enumerates the 3-covers, the 4-covers and the degenerate 5-multisets, verifies the hashes and geometry of every output, re-decides every stored hit, fails on any refusal or undecided run, and re-runs two batches from scratch; completeness rests on the stored outputs and on research/t5_rank5/batch.py, which regenerates any batch (batch.py K).",
-    "total": 160
-   },
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_face5_exact.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
    "lean_module": null,
    "lean_theorem": null,
    "lean_receipt": null,
    "lean_receipt_ok": null,
    "compute": {
-    "cpu_hours": 36.4,
-    "wall_clock_hours": 2.5,
-    "runs": 1,
-    "hardware": "RunPod CPU pod, 16 vCPU AMD EPYC 4564P on a shared host (load 30 to 40), fifteen batches in parallel at nice 19, 2026-09-24 07:37 to 10:04 UTC (the gamma smoke batch 159 at 07:37, the 160-batch loop 07:40 to 10:04); the aggregate's two seeded re-runs (batches 10 and 58) on the same pod at 10:05 UTC"
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
    }
   },
   {
@@ -11219,12 +11486,12 @@
    "m": 6,
    "direction": "lower",
    "rank": 6,
-   "tier": "attested",
+   "tier": "verified",
    "ok": true,
    "date": "2026-09-24",
-   "author": "this repository",
-   "reference": "stabrank research/t5_rank5",
-   "method": "projection monotonicity applied to the attested exact rank-5 exclusion at m=5",
+   "author": "this repository (original bound); Xo1otl (new certificate)",
+   "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Force a weight-four stabilizer check, regenerate the full four-qubit parity-branch covers of the Gaussian plane, and test every two-slice Pauli lift.",
    "pull_request": 132,
    "merge_commit": "385fd48af6aee9cebb524faa3254799d619a8499",
    "merge_date": "2026-09-24",
@@ -11232,26 +11499,21 @@
    "added_date": "2026-09-24",
    "added_subject": "chi(T^5) >= 6 and chi(T^6) >= 6: the rank-5 exclusion run, its batch manifest, and the attested bounds",
    "receipt": "certs/qubit_T-m6-lower-6.json",
-   "receipt_matches": false,
-   "certificate_script": "verify_challenge/cert_qubit_t_m5_rank5_attested.py",
-   "certificate_budget_s": 3600,
-   "certificate_attested": {
-    "batches": "research/t5_rank5/batch_manifest.json",
-    "recomputed": 2,
-    "compute_hours": 36.4,
-    "hardware": "RunPod CPU pod, 16 vCPU AMD EPYC 4564P on a shared host (load 30 to 40), fifteen batches in parallel at nice 19, 2026-09-24 07:37 to 10:04 UTC (the gamma smoke batch 159 at 07:37, the 160-batch loop 07:40 to 10:04); the aggregate's two seeded re-runs (batches 10 and 58) on the same pod at 10:05 UTC",
-    "note": "The exclusion of every rank-5 decomposition of |T>^5 lives in the stored batch outputs under research/t5_rank5/results/ (the full 5-covers, 4-covers and 3-covers of |T>^3 up to symmetry, each matched at the base point 00 along qubits 1, 2 with the invisible terms on every flat missing 00 and every candidate re-decided mod 2013265921 and numerically): 0 hits, 0 refused, 0 undecided. The certificate re-enumerates the lists, verifies the hashes and geometry of every output, re-decides every stored hit, fails on any refusal or undecided run, and re-runs two batches from scratch; completeness rests on the stored outputs and on research/t5_rank5/batch.py, which regenerates any batch (batch.py K).",
-    "total": 160
-   },
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_face5_exact.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
    "lean_module": null,
    "lean_theorem": null,
    "lean_receipt": null,
    "lean_receipt_ok": null,
    "compute": {
-    "cpu_hours": 0.0,
-    "wall_clock_hours": 0.0,
-    "runs": 0,
-    "hardware": "none beyond the m=5 certificate, which this cell re-runs"
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
    }
   },
   {
@@ -11365,6 +11627,47 @@
     "wall_clock_hours": 0.0,
     "runs": 0,
     "hardware": "none beyond the m=5 certificate, which this cell re-runs"
+   }
+  },
+  {
+   "slug": "qubit_T-m7-lower-8",
+   "file": "bounds/qubit_T-m7-lower-8.json",
+   "orbit": "qubit_T",
+   "m": 7,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Xo1otl",
+   "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Exact five-copy exclusion with projection to six copies; apply a cyclic-Clifford Bell and conjugate-plane Gram induction.",
+   "pull_request": 214,
+   "merge_commit": "c5acb3964ef092c6dfcc85ff10b42ec23e224465",
+   "merge_date": "2026-12-04",
+   "added_commit": "75dbc40951af622dbc25269422bf49af1ad08260",
+   "added_date": "2026-12-04",
+   "added_subject": "Verify face-state base at five copies and strengthen lower bounds through ten",
+   "receipt": "certs/qubit_T-m7-lower-8.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_t_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.0286,
+    "wall_clock_hours": 0.0201,
+    "runs": 10,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
    }
   },
   {
@@ -11486,6 +11789,43 @@
    }
   },
   {
+   "slug": "qubit_T-m8-lower-8",
+   "file": "bounds/qubit_T-m8-lower-8.json",
+   "orbit": "qubit_T",
+   "m": 8,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Xo1otl",
+   "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Exact five-copy exclusion with projection to six copies; apply a cyclic-Clifford Bell and conjugate-plane Gram induction.",
+   "pull_request": 214,
+   "merge_commit": "c5acb3964ef092c6dfcc85ff10b42ec23e224465",
+   "merge_date": "2026-12-04",
+   "added_commit": "75dbc40951af622dbc25269422bf49af1ad08260",
+   "added_date": "2026-12-04",
+   "added_subject": "Verify face-state base at five copies and strengthen lower bounds through ten",
+   "receipt": "certs/qubit_T-m8-lower-8.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_t_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
+   }
+  },
+  {
    "slug": "qubit_T-m8-upper-9",
    "file": "bounds/qubit_T-m8-upper-9.json",
    "orbit": "qubit_T",
@@ -11518,6 +11858,43 @@
     "wall_clock_hours": 0.001,
     "runs": 1,
     "hardware": "Apple silicon laptop, one core; direct construction, no search"
+   }
+  },
+  {
+   "slug": "qubit_T-m9-lower-10",
+   "file": "bounds/qubit_T-m9-lower-10.json",
+   "orbit": "qubit_T",
+   "m": 9,
+   "direction": "lower",
+   "rank": 10,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Xo1otl",
+   "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Exact five-copy exclusion with projection to six copies; apply a cyclic-Clifford Bell and conjugate-plane Gram induction.",
+   "pull_request": 214,
+   "merge_commit": "c5acb3964ef092c6dfcc85ff10b42ec23e224465",
+   "merge_date": "2026-12-04",
+   "added_commit": "75dbc40951af622dbc25269422bf49af1ad08260",
+   "added_date": "2026-12-04",
+   "added_subject": "Verify face-state base at five copies and strengthen lower bounds through ten",
+   "receipt": "certs/qubit_T-m9-lower-10.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_t_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
    }
   },
   {
@@ -11712,6 +12089,43 @@
     "wall_clock_hours": 0.001,
     "runs": 1,
     "hardware": "Apple silicon laptop, one core; direct construction, no search"
+   }
+  },
+  {
+   "slug": "qubit_sqrtT-m10-lower-11",
+   "file": "bounds/qubit_sqrtT-m10-lower-11.json",
+   "orbit": "qubit_sqrtT",
+   "m": 10,
+   "direction": "lower",
+   "rank": 11,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Xo1otl",
+   "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Replay the exact four- and five-copy Galois census; a two-axis Bell/Gram induction excludes two further ranks per two copies.",
+   "pull_request": 214,
+   "merge_commit": "c5acb3964ef092c6dfcc85ff10b42ec23e224465",
+   "merge_date": "2026-12-04",
+   "added_commit": "8487c002fdc58e0f5bb09f3c863a5916bcdaecdb",
+   "added_date": "2026-12-04",
+   "added_subject": "Raise exact lower bounds on magic product states by Bell moments",
+   "receipt": "certs/qubit_sqrtT-m10-lower-11.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_sqrtt_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
    }
   },
   {
@@ -12214,12 +12628,12 @@
    "m": 6,
    "direction": "lower",
    "rank": 7,
-   "tier": "attested",
+   "tier": "verified",
    "ok": true,
    "date": "2026-10-23",
-   "author": "Vincent Russo",
-   "reference": "this repository (stabrank-research, round 33)",
-   "method": "slice-and-lift from the complete rank-6 census of |sqrtT>^5 through the Galois-forced subspace: no six-term decomposition of |sqrtT>^5 lifts to six copies",
+   "author": "Vincent Russo (original bound); Xo1otl (new certificate)",
+   "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Replay the exact four- and five-copy Galois census; a two-axis Bell/Gram induction excludes two further ranks per two copies.",
    "pull_request": 189,
    "merge_commit": "68e582eb026329fdea029935db0edc444c4792d2",
    "merge_date": "2026-10-24",
@@ -12228,29 +12642,18 @@
    "added_subject": "sqrt(T): chi(R^4) = 5, chi(R^5) = 6, chi(R^6) >= 7 through the Galois-forced subspace (exact census and attested rank-6 census), and chi(R^7) <= 12 from the annealer",
    "receipt": "certs/qubit_sqrtT-m6-lower-7.json",
    "receipt_matches": true,
-   "certificate_script": "verify_challenge/cert_sqrtt_m6_rank6_attested.py",
-   "certificate_budget_s": 3600,
-   "certificate_attested": {
-    "batches": "research/sqrtt_m5_rank6/batch_manifest.json",
-    "recomputed": 2,
-    "compute_hours": 46.3,
-    "hardware": "Perlmutter CPU node (two AMD EPYC 7763, 128 worker processes), NERSC job 60159879, 2026-10-23 16:04 to 16:41 UTC; the representatives stage single-threaded (846 s), the pivot census 46.1 CPU-h over 128 workers (about 23 min wall)",
-    "note": "The complete list of six-term stabilizer decompositions of |sqrtT>^5 lives in the stored batch outputs under research/sqrtt_m5_rank6/results/: for each of the 8,585 orbit representatives of the five-qubit stabilizer states under S_5 x <S^(x)5>, the residue classes modulo V4 + span(pivot) under two primes and every class that could carry a decomposition (one candidate set in all, the 18 symmetric states). The certificate re-enumerates the dictionary and checks its hash, verifies that the stored pivots meet every orbit exactly once, re-runs two blocks from scratch (seed printed) and compares them byte for byte, re-decides the candidate set exactly over Q(zeta_16) (3,375 decompositions, their exact coefficients), closes the list under the group, and runs the lift to six copies in full; completeness rests on the stored outputs and on research/sqrtt_m5_rank6/census.py, which regenerates any block (census.py run 5 OUT --pivots ...).",
-    "total": 859
-   },
+   "certificate_script": "verify_challenge/cert_sqrtt_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
    "lean_module": null,
    "lean_theorem": null,
    "lean_receipt": null,
    "lean_receipt_ok": null,
    "compute": {
-    "cpu_hours": 47.0,
-    "wall_clock_hours": 0.7,
-    "runs": 1,
-    "hardware": "Perlmutter CPU node, 128 workers (job 60159879); controls and the collection and lift stages on an Apple silicon laptop",
     "llm": [
      {
-      "model": "claude-fable-5-1",
-      "role": "designed the plane census and the lift, wrote the runner and the certificate"
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
      }
     ]
    }
@@ -12398,6 +12801,47 @@
    }
   },
   {
+   "slug": "qubit_sqrtT-m7-lower-8",
+   "file": "bounds/qubit_sqrtT-m7-lower-8.json",
+   "orbit": "qubit_sqrtT",
+   "m": 7,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Xo1otl",
+   "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Replay the exact four- and five-copy Galois census; a two-axis Bell/Gram induction excludes two further ranks per two copies.",
+   "pull_request": 214,
+   "merge_commit": "c5acb3964ef092c6dfcc85ff10b42ec23e224465",
+   "merge_date": "2026-12-04",
+   "added_commit": "8487c002fdc58e0f5bb09f3c863a5916bcdaecdb",
+   "added_date": "2026-12-04",
+   "added_subject": "Raise exact lower bounds on magic product states by Bell moments",
+   "receipt": "certs/qubit_sqrtT-m7-lower-8.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_sqrtt_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.0108,
+    "wall_clock_hours": 0.0108,
+    "runs": 5,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
+   }
+  },
+  {
    "slug": "qubit_sqrtT-m7-upper-12",
    "file": "bounds/qubit_sqrtT-m7-upper-12.json",
    "orbit": "qubit_sqrtT",
@@ -12516,6 +12960,43 @@
    }
   },
   {
+   "slug": "qubit_sqrtT-m8-lower-9",
+   "file": "bounds/qubit_sqrtT-m8-lower-9.json",
+   "orbit": "qubit_sqrtT",
+   "m": 8,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Xo1otl",
+   "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Replay the exact four- and five-copy Galois census; a two-axis Bell/Gram induction excludes two further ranks per two copies.",
+   "pull_request": 214,
+   "merge_commit": "c5acb3964ef092c6dfcc85ff10b42ec23e224465",
+   "merge_date": "2026-12-04",
+   "added_commit": "8487c002fdc58e0f5bb09f3c863a5916bcdaecdb",
+   "added_date": "2026-12-04",
+   "added_subject": "Raise exact lower bounds on magic product states by Bell moments",
+   "receipt": "certs/qubit_sqrtT-m8-lower-9.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_sqrtt_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
+   }
+  },
+  {
    "slug": "qubit_sqrtT-m8-upper-15",
    "file": "bounds/qubit_sqrtT-m8-upper-15.json",
    "orbit": "qubit_sqrtT",
@@ -12544,6 +13025,43 @@
    "lean_receipt": null,
    "lean_receipt_ok": null,
    "compute": null
+  },
+  {
+   "slug": "qubit_sqrtT-m9-lower-10",
+   "file": "bounds/qubit_sqrtT-m9-lower-10.json",
+   "orbit": "qubit_sqrtT",
+   "m": 9,
+   "direction": "lower",
+   "rank": 10,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Xo1otl",
+   "reference": "research/product_bell_moments/proof.md; Bell peeling adapted from Jonas Helsen, research/h7_h9_bell/proof.md",
+   "method": "Replay the exact four- and five-copy Galois census; a two-axis Bell/Gram induction excludes two further ranks per two copies.",
+   "pull_request": 214,
+   "merge_commit": "c5acb3964ef092c6dfcc85ff10b42ec23e224465",
+   "merge_date": "2026-12-04",
+   "added_commit": "8487c002fdc58e0f5bb09f3c863a5916bcdaecdb",
+   "added_date": "2026-12-04",
+   "added_subject": "Raise exact lower bounds on magic product states by Bell moments",
+   "receipt": "certs/qubit_sqrtT-m9-lower-10.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_sqrtt_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
+   }
   },
   {
    "slug": "qubit_sqrtT-m9-lower-6",
