@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "orbit": "N",
+  "m": 9,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_n_bell_moments.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(N^9) >= 8"
+  },
+  "provenance": {
+    "author": "Xo1otl",
+    "reference": "research/n_bell_moments/proof.md",
+    "method": "Iterated three-copy qutrit Bell contraction and disjoint-matching quadratic second-moment Gram bound (m=3 -> m=6 -> m=9).",
+    "date": "2026-12-05",
+    "github": [
+      "Xo1otl"
+    ],
+    "compute": {
+      "llm": [
+        {
+          "model": "gemini-3-pro",
+          "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching second-moment proof for Norrell and wrote the exact Z[omega_3] certificate."
+        }
+      ]
+    }
+  },
+  "notes": "First verified lower bound on N m=9. Replayed chi(N^3) >= 4 gives chi(N^6) >= 6 (n=6, K=5, squared gap 36683/248832 > 0); iterating the exact three-copy Bell contraction to n=9, K=7 with (a,b)=(3,3) gives col <= 11/162, Tr <= 77/162, mu^2 <= 3/19683, and squared Gram gap 7081/26244 > 0, excluding rank 7 in exact Z[omega_3] and rational arithmetic. Shared discovery cost is reported on N-m7-lower-7."
+}
