@@ -1,7 +1,7 @@
 {
  "generated_from": "bounds/",
- "head": "c5acb3964ef092c6dfcc85ff10b42ec23e224465",
- "generated": "2026-12-04",
+ "head": "a0cfbcd61a4812af8f02f867759288af365d3f9d",
+ "generated": "2026-12-06",
  "since": "2026-09-15",
  "exponents": [
   {
@@ -831,7 +831,7 @@
    "m": 5,
    "lower": {
     "rank": 6,
-    "tier": "attested",
+    "tier": "verified",
     "slug": "qubit_H-m5-lower-6",
     "date": "2026-09-24",
     "board_date": "2026-09-23",
@@ -853,7 +853,7 @@
    "m": 6,
    "lower": {
     "rank": 6,
-    "tier": "attested",
+    "tier": "verified",
     "slug": "qubit_H-m6-lower-6",
     "date": "2026-09-23",
     "board_date": "2026-09-22",
@@ -1468,11 +1468,11 @@
    "orbit": "CS",
    "m": 4,
    "lower": {
-    "rank": 5,
+    "rank": 7,
     "tier": "verified",
-    "slug": "CS-m4-lower-5",
-    "date": "2026-11-16",
-    "board_date": "2026-11-17",
+    "slug": "CS-m4-lower-7",
+    "date": "2026-12-04",
+    "board_date": "2026-12-06",
     "moved_since": true
    },
    "upper": {
@@ -2798,16 +2798,16 @@
    "rank": 6,
    "runs": 2,
    "log_runs": 0,
-   "cpu_hours": 37.220000000000006,
+   "cpu_hours": 0.05,
    "solutions": 2,
-   "cpu_hours_per_solution": 18.610000000000003,
+   "cpu_hours_per_solution": 0.025,
    "bounds": [
     "qubit_H-m5-upper-6",
     "qubit_H-m5-lower-6"
    ],
    "board": [
     "lean",
-    "attested"
+    "verified"
    ]
   },
   {
@@ -2846,17 +2846,17 @@
    "orbit": "qubit_H",
    "m": 6,
    "rank": 6,
-   "runs": 2,
+   "runs": 0,
    "log_runs": 0,
-   "cpu_hours": 74.7,
+   "cpu_hours": 0.0,
    "solutions": 1,
-   "cpu_hours_per_solution": 74.7,
+   "cpu_hours_per_solution": 0.0,
    "bounds": [
     "qubit_H-m6-lower-6"
    ],
    "board": [
     "lean",
-    "attested"
+    "verified"
    ]
   },
   {
@@ -4650,19 +4650,19 @@
   {
    "date": "2026-09-23",
    "seeded": false,
-   "cpu_hours": 124.005,
+   "cpu_hours": 49.30499999999999,
    "discoveries": 8,
    "median_declared": 0.001,
-   "cum_cpu_hours": 668.4166111111109,
+   "cum_cpu_hours": 593.7166111111109,
    "cum_discoveries": 104
   },
   {
    "date": "2026-09-24",
    "seeded": false,
-   "cpu_hours": 50.604000000000006,
+   "cpu_hours": 13.434,
    "discoveries": 12,
    "median_declared": 0.0005,
-   "cum_cpu_hours": 719.020611111111,
+   "cum_cpu_hours": 607.1506111111108,
    "cum_discoveries": 116
   },
   {
@@ -4671,7 +4671,7 @@
    "cpu_hours": 121.5,
    "discoveries": 1,
    "median_declared": 121.5,
-   "cum_cpu_hours": 840.520611111111,
+   "cum_cpu_hours": 728.6506111111108,
    "cum_discoveries": 117
   },
   {
@@ -4680,7 +4680,7 @@
    "cpu_hours": 110.4,
    "discoveries": 3,
    "median_declared": 28.9,
-   "cum_cpu_hours": 950.9206111111109,
+   "cum_cpu_hours": 839.0506111111108,
    "cum_discoveries": 120
   },
   {
@@ -4689,7 +4689,7 @@
    "cpu_hours": 0.0,
    "discoveries": 1,
    "median_declared": null,
-   "cum_cpu_hours": 950.9206111111109,
+   "cum_cpu_hours": 839.0506111111108,
    "cum_discoveries": 121
   },
   {
@@ -4698,7 +4698,7 @@
    "cpu_hours": 0.001,
    "discoveries": 1,
    "median_declared": 0.001,
-   "cum_cpu_hours": 950.9216111111109,
+   "cum_cpu_hours": 839.0516111111108,
    "cum_discoveries": 122
   },
   {
@@ -4707,7 +4707,7 @@
    "cpu_hours": 8.809999999999999,
    "discoveries": 5,
    "median_declared": 0.01,
-   "cum_cpu_hours": 959.7316111111109,
+   "cum_cpu_hours": 847.8616111111107,
    "cum_discoveries": 127
   },
   {
@@ -4716,7 +4716,7 @@
    "cpu_hours": 223.41000000000005,
    "discoveries": 29,
    "median_declared": 0.0,
-   "cum_cpu_hours": 1183.141611111111,
+   "cum_cpu_hours": 1071.2716111111108,
    "cum_discoveries": 156
   },
   {
@@ -4725,7 +4725,7 @@
    "cpu_hours": 0.001,
    "discoveries": 1,
    "median_declared": 0.001,
-   "cum_cpu_hours": 1183.142611111111,
+   "cum_cpu_hours": 1071.2726111111108,
    "cum_discoveries": 157
   },
   {
@@ -4734,7 +4734,7 @@
    "cpu_hours": 0.05300000000000001,
    "discoveries": 9,
    "median_declared": 0.003,
-   "cum_cpu_hours": 1183.195611111111,
+   "cum_cpu_hours": 1071.325611111111,
    "cum_discoveries": 166
   },
   {
@@ -4743,7 +4743,7 @@
    "cpu_hours": 7222.807200000002,
    "discoveries": 12,
    "median_declared": 0.02,
-   "cum_cpu_hours": 8406.002811111113,
+   "cum_cpu_hours": 8294.132811111112,
    "cum_discoveries": 178
   },
   {
@@ -4752,7 +4752,7 @@
    "cpu_hours": 0.0,
    "discoveries": 1,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8406.002811111113,
+   "cum_cpu_hours": 8294.132811111112,
    "cum_discoveries": 179
   },
   {
@@ -4761,7 +4761,7 @@
    "cpu_hours": 1.07,
    "discoveries": 9,
    "median_declared": 0.08,
-   "cum_cpu_hours": 8407.072811111113,
+   "cum_cpu_hours": 8295.202811111112,
    "cum_discoveries": 188
   },
   {
@@ -4770,7 +4770,7 @@
    "cpu_hours": 0.18,
    "discoveries": 22,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8407.252811111113,
+   "cum_cpu_hours": 8295.382811111112,
    "cum_discoveries": 210
   },
   {
@@ -4779,7 +4779,7 @@
    "cpu_hours": 0.0,
    "discoveries": 1,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8407.252811111113,
+   "cum_cpu_hours": 8295.382811111112,
    "cum_discoveries": 211
   },
   {
@@ -4788,7 +4788,7 @@
    "cpu_hours": 0.0,
    "discoveries": 2,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8407.252811111113,
+   "cum_cpu_hours": 8295.382811111112,
    "cum_discoveries": 213
   },
   {
@@ -4797,7 +4797,7 @@
    "cpu_hours": 0.0,
    "discoveries": 3,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8407.252811111113,
+   "cum_cpu_hours": 8295.382811111112,
    "cum_discoveries": 216
   },
   {
@@ -4806,17 +4806,17 @@
    "cpu_hours": 0.0,
    "discoveries": 4,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8407.252811111113,
+   "cum_cpu_hours": 8295.382811111112,
    "cum_discoveries": 220
   },
   {
    "date": "2026-12-04",
    "seeded": false,
    "cpu_hours": 0.22590000000000002,
-   "discoveries": 10,
+   "discoveries": 11,
    "median_declared": 0.0,
-   "cum_cpu_hours": 8407.478711111113,
-   "cum_discoveries": 230
+   "cum_cpu_hours": 8295.608711111112,
+   "cum_discoveries": 231
   }
  ],
  "bounds": [
@@ -5191,6 +5191,36 @@
      }
     ]
    }
+  },
+  {
+   "slug": "CS-m4-lower-7",
+   "file": "bounds/CS-m4-lower-7.json",
+   "orbit": "CS",
+   "m": 4,
+   "direction": "lower",
+   "rank": 7,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Mizar-107",
+   "reference": "research/cs_m4_bell/proof.md; one-copy Bell peeling adapted from research/h7_h9_bell/proof.md",
+   "method": "One-copy Bell peeling, 91-subgroup local obstruction closure at K = 4, 16,384-cocycle off-diagonal bound, and strict diagonal dominance of the filtered Gram matrix.",
+   "pull_request": 219,
+   "merge_commit": "13425fddb1f749ba5cf8e1af0cf79ea1d57ab02f",
+   "merge_date": "2026-12-06",
+   "added_commit": "cd4069a3a27858d615b474e09389bc53bcb34e0d",
+   "added_date": "2026-12-04",
+   "added_subject": "Raise four-copy controlled-S lower bound to 7 by one-copy Bell peeling",
+   "receipt": "certs/CS-m4-lower-7.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_cs_m4_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": null
   },
   {
    "slug": "CS-m4-upper-9",
@@ -10036,12 +10066,12 @@
    "m": 5,
    "direction": "lower",
    "rank": 6,
-   "tier": "attested",
+   "tier": "verified",
    "ok": true,
    "date": "2026-09-24",
-   "author": "this repository",
-   "reference": "stabrank research/h5_rank5",
-   "method": "two-qubit base slice: every rank-5 decomposition of |H>^5 has, along qubits 1, 2 at a base point in {00, 01}, either all five terms visible (a full 5-cover of |H>^3, the H^6 census) or four visible and one line term on the diagonal missing the base point (a full 4-cover of |H>^3); every base is completed slice by slice under the slice structure lemma, modulo 65521 with exact re-decision",
+   "author": "this repository (original attested bound); Jonas Helsen (exact base certificate); Xo1otl (tier upgrade submission)",
+   "reference": "research/h7_h9_bell/proof.md; verify_challenge/cert_qubit_h5_gaussian_base.py",
+   "method": "Exact five-copy Pauli-projection and Gaussian-plane rank-5 exclusion over F_65537 (replaying Jonas Helsen's verified base certificate from PR #205)",
    "pull_request": 125,
    "merge_commit": "e99761ff5ccfde8e454bd6353f59c57509d4b786",
    "merge_date": "2026-09-23",
@@ -10049,26 +10079,25 @@
    "added_date": "2026-09-23",
    "added_subject": "chi(H^5) >= 6: the rank-5 exclusion run, its batch manifest, and the attested bound",
    "receipt": "certs/qubit_H-m5-lower-6.json",
-   "receipt_matches": false,
-   "certificate_script": "verify_challenge/cert_qubit_h_m5_rank5_attested.py",
-   "certificate_budget_s": 3600,
-   "certificate_attested": {
-    "batches": "research/h5_rank5/batch_manifest.json",
-    "recomputed": 2,
-    "compute_hours": 37.2,
-    "hardware": "RunPod CPU pod, 16 vCPU AMD EPYC 4564P on a shared host (load 25 to 40), fifteen batches in parallel at nice 19, 2026-09-23 21:56 to 2026-09-24 00:28 UTC (stage A probe batch 0 at 21:56, the 323-batch run 22:02 to 00:28); the aggregate's two seeded re-runs (batches 19 and 319) on the same pod at 00:28 UTC",
-    "note": "The exclusion of every rank-5 decomposition of |H>^5 lives in the stored batch outputs under research/h5_rank5/results/ (partition.json: 16 stage A batches over the 5,939,465 full 5-covers of |H>^3 with distinct independent base states, 293 stage B batches over the 12,390 dependent covers, 9 stage C batches over the 16,006 covers with a repeated state, including the cancel-at-base multisets, and 5 stage beta batches over the 3,466 full 4-covers, 6 of them with a repeated state), each cover matched at the base points 00 and 01 along qubits 1, 2 and every candidate re-decided mod 2013265921 and numerically: 0 hits, 0 refused, 0 undecided. The certificate checks the partition against the enumerator and the census hash, re-enumerates the degenerate covers and the stage beta bases, verifies the hashes and geometry of every output, re-decides every stored hit, fails on any refusal or undecided run, and re-runs two batches from scratch; completeness rests on the stored outputs and on research/h5_rank5/batch.py, which regenerates any batch (batch.py K).",
-    "total": 323
-   },
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_h5_gaussian_base.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
    "lean_module": null,
    "lean_theorem": null,
    "lean_receipt": null,
    "lean_receipt_ok": null,
    "compute": {
-    "cpu_hours": 37.2,
-    "wall_clock_hours": 2.5,
+    "cpu_hours": 0.03,
+    "wall_clock_hours": 0.018,
     "runs": 1,
-    "hardware": "RunPod CPU pod, 16 vCPU AMD EPYC 4564P on a shared host (load 25 to 40), fifteen batches in parallel at nice 19, 2026-09-23 21:56 to 2026-09-24 00:28 UTC (stage A probe batch 0 at 21:56, the 323-batch run 22:02 to 00:28); the aggregate's two seeded re-runs (batches 19 and 319) on the same pod at 00:28 UTC"
+    "hardware": "local replay of existing verify_challenge/cert_qubit_h5_gaussian_base.py",
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Verified replay and prepared the verified-tier upgrade submission."
+     }
+    ]
    }
   },
   {
@@ -10189,12 +10218,12 @@
    "m": 6,
    "direction": "lower",
    "rank": 6,
-   "tier": "attested",
+   "tier": "verified",
    "ok": true,
    "date": "2026-09-23",
-   "author": "this repository",
-   "reference": "stabrank research/h6_rank5",
-   "method": "all-visible base slice: every rank-5 decomposition of |H>^6 restricts, along some three qubits at some base point, to a full 5-cover of |H>^3 with all five terms nonzero; every such cover is enumerated up to symmetry and completed slice by slice under the slice structure lemma, modulo 65521 with exact re-decision",
+   "author": "this repository (original attested bound); Jonas Helsen (exact five-copy base); Xo1otl (projection wrapper and tier upgrade)",
+   "reference": "research/h7_h9_bell/proof.md; verify_challenge/cert_qubit_h5_gaussian_base.py",
+   "method": "Projection monotonicity (<0|H> = cos(pi/8) != 0) applied to Jonas Helsen's exact five-copy Gaussian-plane exclusion chi(H^5) >= 6",
    "pull_request": 89,
    "merge_commit": "24d020a3b430892a00411065b01e3f33757d8fa0",
    "merge_date": "2026-09-22",
@@ -10202,26 +10231,25 @@
    "added_date": "2026-09-22",
    "added_subject": "chi(H^6) = 6: the rank-5 exclusion run, its batch manifest, and the attested bound",
    "receipt": "certs/qubit_H-m6-lower-6.json",
-   "receipt_matches": false,
-   "certificate_script": "verify_challenge/cert_qubit_h_m6_rank5_attested.py",
-   "certificate_budget_s": 3600,
-   "certificate_attested": {
-    "batches": "research/h6_rank5/batch_manifest.json",
-    "recomputed": 2,
-    "compute_hours": 74.7,
-    "hardware": "187 batches on a RunPod CPU pod (16 vCPU AMD EPYC 4564P, shared host at load 30 to 45, ten batches in parallel, nice 19), 2026-09-22 01:37 to 08:31 UTC; batches 14, 15, and 173 on an Apple silicon laptop (one core, nice 19) during the pipeline test on 2026-09-21; the aggregate's two seeded re-runs (batches 11 and 148) on the pod; the stage C repair batches 190 to 196 on the same pod (seven in parallel, nice 19), 2026-09-23 09:17 to 09:32 UTC, and the aggregate's two seeded re-runs (batches 10 and 140) on the pod afterwards",
-    "note": "The exclusion of every rank-5 decomposition of |H>^6 lives in 180 stored batch outputs under research/h6_rank5/results/: 15 stage A batches over the 5,939,465 full 5-covers of |H>^3 with distinct independent base states, 158 stage B batches over the 12,390 dependent covers (partition.json, batches 0 to 172), and the 7 stage C repair batches 190 to 196 (partition_stage_c_v2.json) over the 16,006 covers with a repeated state of the regenerated list degenerate_covers_v2.json, which supersede the 17 original stage C batches 173 to 189 over 13,852 covers (docs/notes/h6_rank5_stagec_repair.md: the original list missed the 2,154 multisets T + (b, b) with b outside span(T), and the block reconstruction missed cancelling copies). Each batch matches its covers at the four base points and re-decides every candidate mod 2013265921 and numerically. The certificate checks both partitions against the enumerator, re-enumerates the degenerate covers into the regenerated list, verifies the hashes and geometry of every output, re-decides every stored hit, and re-runs two batches from scratch; completeness rests on the stored outputs and on research/h6_rank5/batch.py, which regenerates any batch (`batch.py K`, with --partition research/h6_rank5/partition_stage_c_v2.json for 190 to 196): 74.7 CPU-hours on the pod, stage A 2.8, stage B 69.6, stage C 1.3.",
-    "total": 180
-   },
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_h_m6_from_m5.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
    "lean_module": null,
    "lean_theorem": null,
    "lean_receipt": null,
    "lean_receipt_ok": null,
    "compute": {
-    "cpu_hours": 74.7,
-    "wall_clock_hours": 7.2,
-    "runs": 2,
-    "hardware": "187 batches on a RunPod CPU pod (16 vCPU AMD EPYC 4564P, shared host at load 30 to 45, ten batches in parallel, nice 19), 2026-09-22 01:37 to 08:31 UTC; batches 14, 15, and 173 on an Apple silicon laptop (one core, nice 19) during the pipeline test on 2026-09-21; the aggregate's two seeded re-runs (batches 11 and 148) on the pod; the stage C repair batches 190 to 196 on the same pod (seven in parallel, nice 19), 2026-09-23 09:17 to 09:32 UTC, and the aggregate's two seeded re-runs (batches 10 and 140) on the pod afterwards"
+    "cpu_hours": 0.0,
+    "wall_clock_hours": 0.0,
+    "runs": 0,
+    "hardware": "none beyond replaying verify_challenge/cert_qubit_h5_gaussian_base.py",
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Wrote the projection wrapper and prepared the verified-tier upgrade submission."
+     }
+    ]
    }
   },
   {
