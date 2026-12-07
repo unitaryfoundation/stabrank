@@ -1799,38 +1799,6 @@
    }
   },
   {
-   "slug": "T3-m5-lower-8",
-   "orbit": "T3",
-   "m": 5,
-   "direction": "lower",
-   "rank": 8,
-   "tier": "attested",
-   "ok": true,
-   "gamma": null,
-   "date": "2026-09-20",
-   "author": "this repository",
-   "github": [
-    "vprusso"
-   ],
-   "method": "projection monotonicity applied to the attested exact rank-7 exclusion at m=3",
-   "reference": "stabrank research/t3_rank7",
-   "compute": {
-    "cpu_hours": 0.0,
-    "wall_clock_hours": 0.0,
-    "runs": 0,
-    "hardware": "none beyond the m=3 certificate, which this cell re-runs"
-   },
-   "budget_s": 3600,
-   "attested": {
-    "batches": "research/t3_rank7/batch_manifest.json",
-    "recomputed": 2,
-    "compute_hours": 80.1,
-    "hardware": "Apple silicon laptop (18 cores), four batches at a time at nice 19 under a shared load; 2026-09-19 13:33 to 2026-09-20 11:33 UTC",
-    "note": "The enumeration of every rank-7 candidate class set (1.31e13 inner steps, 1.21e9 class sets, all decided exactly) lives in the 459 stored batch outputs; the certificate verifies their hashes, geometry and totals and re-runs two of them from scratch, so completeness rests on the stored outputs and on the committed runner that regenerates any batch.",
-    "total": 459
-   }
-  },
-  {
    "slug": "T5-m1-upper-3",
    "orbit": "T5",
    "m": 1,
@@ -6053,6 +6021,304 @@
      {
       "model": "gpt-6.2-astra",
       "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "N-m10-lower-9",
+   "orbit": "N",
+   "m": 10,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Iterated three-copy qutrit Bell contraction and disjoint-matching quadratic second-moment Gram bound (m=4 -> m=7 -> m=10).",
+   "reference": "research/n_bell_moments/proof.md",
+   "compute": {
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching second-moment proof for Norrell and wrote the exact Z[omega_3] certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "N-m7-lower-7",
+   "orbit": "N",
+   "m": 7,
+   "direction": "lower",
+   "rank": 7,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Three-copy qutrit Bell contraction over Z[omega_3], exhaustive F_3^6 coisotropic exclusion of (X x X) U (O x O) weight-2 checks, and disjoint-matching quadratic second-moment Gram bound from replayed chi(N^4) >= 5.",
+   "reference": "research/n_bell_moments/proof.md",
+   "compute": {
+    "cpu_hours": 0.08,
+    "wall_clock_hours": 0.042,
+    "runs": 2,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching second-moment proof for Norrell and wrote the exact Z[omega_3] certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "N-m8-lower-7",
+   "orbit": "N",
+   "m": 8,
+   "direction": "lower",
+   "rank": 7,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Three-copy qutrit Bell contraction and disjoint-matching quadratic second-moment Gram bound from replayed chi(N^4) >= 5 (and projection from m=7).",
+   "reference": "research/n_bell_moments/proof.md",
+   "compute": {
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching second-moment proof for Norrell and wrote the exact Z[omega_3] certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "N-m9-lower-8",
+   "orbit": "N",
+   "m": 9,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Iterated three-copy qutrit Bell contraction and disjoint-matching quadratic second-moment Gram bound (m=3 -> m=6 -> m=9).",
+   "reference": "research/n_bell_moments/proof.md",
+   "compute": {
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching second-moment proof for Norrell and wrote the exact Z[omega_3] certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "T3-m10-lower-12",
+   "orbit": "T3",
+   "m": 10,
+   "direction": "lower",
+   "rank": 12,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Two-copy and three-copy qutrit Bell contractions over Z[omega_3], Galois second moment M = |sum_j C_j|^2, and exact 3x3 rational signed Wigner-PSD witness (c = 3/4) from replayed chi(T3^3) >= 7.",
+   "reference": "research/t3_bell_moments/proof.md",
+   "compute": {
+    "cpu_hours": 0.12,
+    "wall_clock_hours": 0.12,
+    "runs": 2,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the two-copy/three-copy qutrit Bell-contraction, Galois second-moment, and 3x3 signed Wigner-PSD proofs and wrote the exact Z[omega_3]/Q(omega_9) certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "T3-m5-lower-8",
+   "orbit": "T3",
+   "m": 5,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Two-copy and three-copy qutrit Bell contractions over Z[omega_3], Galois second moment M = |sum_j C_j|^2, and exact 3x3 rational signed Wigner-PSD witness (c = 3/4) from replayed chi(T3^3) >= 7.",
+   "reference": "research/t3_bell_moments/proof.md",
+   "compute": {
+    "cpu_hours": 0.12,
+    "wall_clock_hours": 0.12,
+    "runs": 2,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the two-copy/three-copy qutrit Bell-contraction, Galois second-moment, and 3x3 signed Wigner-PSD proofs and wrote the exact Z[omega_3]/Q(omega_9) certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "T3-m6-lower-9",
+   "orbit": "T3",
+   "m": 6,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Two-copy and three-copy qutrit Bell contractions over Z[omega_3], Galois second moment M = |sum_j C_j|^2, and exact 3x3 rational signed Wigner-PSD witness (c = 3/4) from replayed chi(T3^3) >= 7.",
+   "reference": "research/t3_bell_moments/proof.md",
+   "compute": {
+    "cpu_hours": 0.12,
+    "wall_clock_hours": 0.12,
+    "runs": 2,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the two-copy/three-copy qutrit Bell-contraction, Galois second-moment, and 3x3 signed Wigner-PSD proofs and wrote the exact Z[omega_3]/Q(omega_9) certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "T3-m7-lower-9",
+   "orbit": "T3",
+   "m": 7,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Two-copy and three-copy qutrit Bell contractions over Z[omega_3], Galois second moment M = |sum_j C_j|^2, and exact 3x3 rational signed Wigner-PSD witness (c = 3/4) from replayed chi(T3^3) >= 7.",
+   "reference": "research/t3_bell_moments/proof.md",
+   "compute": {
+    "cpu_hours": 0.12,
+    "wall_clock_hours": 0.12,
+    "runs": 2,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the two-copy/three-copy qutrit Bell-contraction, Galois second-moment, and 3x3 signed Wigner-PSD proofs and wrote the exact Z[omega_3]/Q(omega_9) certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "T3-m8-lower-10",
+   "orbit": "T3",
+   "m": 8,
+   "direction": "lower",
+   "rank": 10,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Two-copy and three-copy qutrit Bell contractions over Z[omega_3], Galois second moment M = |sum_j C_j|^2, and exact 3x3 rational signed Wigner-PSD witness (c = 3/4) from replayed chi(T3^3) >= 7.",
+   "reference": "research/t3_bell_moments/proof.md",
+   "compute": {
+    "cpu_hours": 0.12,
+    "wall_clock_hours": 0.12,
+    "runs": 2,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the two-copy/three-copy qutrit Bell-contraction, Galois second-moment, and 3x3 signed Wigner-PSD proofs and wrote the exact Z[omega_3]/Q(omega_9) certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "T3-m9-lower-11",
+   "orbit": "T3",
+   "m": 9,
+   "direction": "lower",
+   "rank": 11,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Two-copy and three-copy qutrit Bell contractions over Z[omega_3], Galois second moment M = |sum_j C_j|^2, and exact 3x3 rational signed Wigner-PSD witness (c = 3/4) from replayed chi(T3^3) >= 7.",
+   "reference": "research/t3_bell_moments/proof.md",
+   "compute": {
+    "cpu_hours": 0.12,
+    "wall_clock_hours": 0.12,
+    "runs": 2,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the two-copy/three-copy qutrit Bell-contraction, Galois second-moment, and 3x3 signed Wigner-PSD proofs and wrote the exact Z[omega_3]/Q(omega_9) certificate."
      }
     ]
    },

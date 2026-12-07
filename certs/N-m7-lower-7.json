@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "tier": "verified",
+  "detail": "certificate script asserted: CERTIFIED chi(N^7) >= 7, by an argument declared exact throughout (no floating-point margin)",
+  "gamma": null,
+  "content_hash": "5ac778ca6c20cf5b"
+}
