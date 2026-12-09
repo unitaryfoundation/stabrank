@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.1",
+  "orbit": "N",
+  "m": 10,
+  "direction": "upper",
+  "rank": 92,
+  "lean": {
+    "module": "LeanProofs.NorrellProductFamily",
+    "theorem": "norrell_m10_stabRankP_le_92"
+  },
+  "provenance": {
+    "author": "Aditya Reddy Pullagurla (Lean 4 formalization: Chris Hunt)",
+    "reference": "doi:10.5281/zenodo.24829791; Lean 4 & R(t,s) note: doi:10.5281/zenodo.24994447",
+    "method": "deduplicated F_3 phase averaging over single-qutrit product stabilizers (R(3,1) = 92)",
+    "date": "2026-12-04",
+    "github": [
+      "CoderofTheWest"
+    ]
+  },
+  "notes": "First published by A. R. Pullagurla on 2026-12-04 (doi:10.5281/zenodo.24829791), giving chi_prod(|N>^10) <= 92 (gamma <= log_3(92)/10 = 0.411591). Omitting the raw 92-term witness array matches N-m2-upper-3.json, N-m3-upper-4.json, and N-m4-upper-7.json, because evaluating 3^10 = 59,049 amplitudes in SymPy exceeds the schema's interactive verification budget (a standalone exact Z[omega] Python script checks all 59,049 entries in <1s). LeanProofs.NorrellProductFamily machine-checks both norrell_m10_stabRankP_le_92 and norrell_m10_prodStabRank_le_92 with zero sorry and standard axioms only."
+}
