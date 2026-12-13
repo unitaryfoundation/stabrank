@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1",
+  "orbit": "qubit_H",
+  "m": 7,
+  "direction": "lower",
+  "rank": 9,
+  "certificate": {
+    "script": "verify_challenge/cert_qubit_h_m7_rank9.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(qubit_H^7) >= 9",
+    "budget_s": 3600
+  },
+  "provenance": {
+    "author": "Terra Colvin, Jr.",
+    "github": [
+      "zentraed"
+    ],
+    "date": "2026-12-13",
+    "reference": "research/h7_rank9/proof.md",
+    "method": "Parity Gram lower bound (H >= 10) vs. exact two-slice joins of the complete five-copy six-term dictionary and physical Z-check lifts (H <= 9).",
+    "compute": {
+      "hardware": "Apple Silicon (arm64)",
+      "llm": [
+        {
+          "model": "OpenAI Codex",
+          "role": "Assisted with the proof argument, C++/Python kernels, and verification."
+        }
+      ]
+    }
+  },
+  "notes": "Together with bounds/qubit_H-m7-upper-9.json this establishes chi(qubit_H^7) = 9. All arithmetic is exact (Gaussian integers and exact modular/rational checks with no floating-point margins). The certificate replays cert_qubit_h_m7_m9_bell.py (which replays cert_qubit_h5_gaussian_base.py) and cert_cat_m7_rank5_exact.py, verifies all 36 mixed and 6 diagonal seven-qubit slice charts, regenerates all 21,967 nonsparse five-copy six-term bases from both exhaustive sources (expanding to 1,792 orbits, 196,672 summands, and 1,488,480 bases), runs the diagonal two-slice join and physical Z-check lift bounds (proving H <= 9), and runs all 15 nondiagonal commuting two-slice joins with an independent full-Pauli audit."
+}
