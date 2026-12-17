@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1",
+  "orbit": "cat",
+  "m": 10,
+  "direction": "lower",
+  "rank": 9,
+  "certificate": {
+    "script": "verify_challenge/cert_cat_m10_rank9.py",
+    "expect": "CERTIFIED chi(cat_10) >= 9",
+    "exact": true,
+    "budget_s": 3600
+  },
+  "provenance": {
+    "author": "Dev D. Goyal",
+    "date": "2026-12-13",
+    "github": [
+      "dvgyl"
+    ],
+    "reference": "https://doi.org/10.5281/zenodo.25143695; research/cat_m10_rank9/proof.md",
+    "method": "Exact Pauli-census, four-term quartet catalog, and plane-lift exhaustion over Z[i] excluding eight-term decompositions of |cat_10>.",
+    "compute": {
+      "cpu_hours": 1.5,
+      "wall_clock_hours": 0.085,
+      "hardware": "Apple M5 Max, 18 cores (full certificate replay in 305.7s)"
+    }
+  },
+  "notes": "Settles chi(cat_10) = 9 together with bounds/cat-m10-upper-9.json, showing that the contracted cat-state exponent log_2(chi(cat_10))/(10-2) = log_2(3)/4 cannot be improved at ten qubits. Every step is exact over Z and Z[i] with no floating-point margins and no stored search outputs: six- and eight-site bases, real Gram cases, exact Pauli census over all 2,800 commuting-pair orbits, four-term classification, unshared six-qubit and rank-three local check exclusions, all 52 weighted quartet catalogs, and exact lift exclusion of all 110,166 candidate six-term sums across 133 plane classes (1,934 + 97,620 + 10,612)."
+}
