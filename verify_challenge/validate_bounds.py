@@ -24,10 +24,15 @@ SCHEMA = os.path.join(ROOT, "schema", "bound.schema.json")
 
 # The schema's `maximum` of 10 copies is a verification budget for single
 # qubits, 2^10 amplitudes. A ququint bound has 5^m amplitudes, so the same
-# budget stops at m = 5 (3125; m = 6 would be 15625), and a CS bound has
-# 4^m (two qubits per copy), so it stops at m = 4 (256; m = 8 would be
-# 65,536). The schema cannot say so because its cap is global.
-M_CAP = {"T5": (5, "5^m amplitudes"), "CS": (4, "two qubits per copy, 4^m amplitudes")}
+# budget stops at m = 5 (3125; m = 6 would be 15625), a CS bound has 4^m
+# (two qubits per copy, stopping at m = 4), and a CCZ bound has 8^m (three
+# qubits per copy, stopping at m = 3: 512 amplitudes on 9 qubits; m = 4 would
+# be 4096). The schema cannot say so because its cap is global.
+M_CAP = {
+    "T5": (5, "5^m amplitudes"),
+    "CS": (4, "two qubits per copy, 4^m amplitudes"),
+    "CCZ": (3, "three qubits per copy, 8^m amplitudes"),
+}
 
 # Family tracks are indexed by the qubit count, and the smallest members are
 # stabilizer states or empty: |cat_1> = |0>, so the cat track starts at m = 2.

@@ -92,19 +92,20 @@ BASELINE = {
     # Pashayan, and Gosset, Theorem 2), which is the published value for the
     # sqrt(T) orbit until something sharper appears.
     "qubit_sqrtT": (0.5, "1/2"),
-    # No exponent has been published for the two-qubit CS orbit; the baseline
-    # is the single-copy product bound from chi(CS) = 2, per copy.
+    # No exponent has been published for the two-qubit CS or three-qubit CCZ
+    # orbits; each baseline is the single-copy product bound from chi = 2.
     "CS": (1.0, "log₂2"),
+    "CCZ": (1.0, "log₂2"),
     # The cat family is measured against the qubit exponent it implies:
     # log_2 chi(cat_m)/(m - 2), see exponent_copies in stabrank_verify.
     "cat": (math.log(3, 2) / 4, "log₂3/4"),
 }
 # Orbits whose baseline is a product bound rather than a published exponent.
-UNPUBLISHED = {"T5", "CS"}
-ORBIT_ORDER = ["S", "N", "H3", "T3", "qubit_H", "qubit_T", "qubit_sqrtT", "CS", "T5", "cat"]
+UNPUBLISHED = {"T5", "CS", "CCZ"}
+ORBIT_ORDER = ["S", "N", "H3", "T3", "qubit_H", "qubit_T", "qubit_sqrtT", "CS", "CCZ", "T5", "cat"]
 SYSTEM = {"S": "qutrit", "N": "qutrit", "H3": "qutrit", "T3": "qutrit",
           "qubit_H": "qubit", "qubit_T": "qubit", "qubit_sqrtT": "qubit",
-          "CS": "two-qubit", "T5": "ququint",
+          "CS": "two-qubit", "CCZ": "three-qubit", "T5": "ququint",
           "cat": "m qubits"}
 
 
@@ -141,6 +142,8 @@ ORBIT_TEX = {
  "CS": r"\left|\mathrm{CS}\right\rangle = \mathrm{CS}\left|{+}{+}\right\rangle = "
        r"\frac{\left|00\right\rangle + \left|01\right\rangle + \left|10\right\rangle + "
        r"i\left|11\right\rangle}{2}",
+ "CCZ": r"\left|\mathrm{CCZ}\right\rangle = \mathrm{CCZ}\left|{+}{+}{+}\right\rangle = "
+        r"\frac{1}{2\sqrt{2}} \sum_{a,b,c \in \mathbb{F}_2} (-1)^{abc} \left|abc\right\rangle",
  # A tuple renders as stacked displays: one line would overflow the box.
  "cat": (r"\left|\text{cat}_m\right\rangle = \frac{\left|T\right\rangle^{\otimes m} + "
          r"\left|T_\perp\right\rangle^{\otimes m}}{\sqrt{2}} = 2^{-(m-1)/2} "
@@ -159,6 +162,7 @@ BASE_TEX = {
  "T5": r"\gamma \le \log_5 3 \approx 0.6826",
  "qubit_sqrtT": r"\gamma \le \tfrac{1}{2} = 0.5000",
  "CS": r"\gamma \le \log_2 2 = 1",
+ "CCZ": r"\gamma \le \log_2 2 = 1",
  "cat": r"\gamma \le \tfrac{\log_2 3}{4} \approx 0.3963",
 }
 
@@ -281,6 +285,19 @@ ORBIT_DEF = {
    "Clifford-magic-state theorem of arXiv:1808.00128, an approximate-rank "
    "exponent, not a bound on &chi;), and 3&nbsp;log&#8322;3/4 = 1.19 for "
    "synthesising CS from three T gates."),
+ "CCZ": ("8<sup>&minus;1/2</sup> &sum;<sub>abc</sub> (&minus;1)<sup>abc</sup> |abc&rang;",
+   "The controlled-controlled-Z magic state CCZ|+++&rang;, local-Clifford "
+   "equivalent to Toffoli|++0&rang; and the first three-qubit orbit on the "
+   "board: m copies live on 3m qubits and &gamma; = log&#8322;(rank)/m is per "
+   "copy. Its phase (&minus;1)<sup>abc</sup> is cubic, so |CCZ&rang; is not a "
+   "stabilizer state; |CCZ&rang; = |+++&rang; &minus; 2<sup>&minus;1/2</sup>"
+   "|111&rang; gives &chi;(CCZ) = 2.",
+   "No exact exponent has been published for this orbit; the baseline is the "
+   "single-copy product bound log&#8322;2 = 1 from &chi;(CCZ) = 2. Comparison "
+   "lines from the literature: the extent exponent log&#8322;(16/9) &approx; "
+   "0.830 (Bravyi et al., arXiv:1808.00128, F(CCZ) = 9/16 and &xi;(CCZ) = 16/9, "
+   "an approximate-rank exponent rather than a bound on &chi;), and "
+   "4&nbsp;log&#8322;3/4 &approx; 1.585 for synthesising CCZ from four T gates."),
  "cat": ("(|T&rang;<sup>&otimes;m</sup> + |T<sub>&perp;</sub>&rang;<sup>&otimes;m</sup>)/&radic;2",
    "The magic cat state of Qassim, Pashayan, and Gosset (arXiv:2106.07740, "
    "Eq. 3): the equal superposition of |T&rang;<sup>&otimes;m</sup> and "
@@ -309,7 +326,7 @@ ORBIT_DEF = {
 
 COLOR = {"S": "#6d28d9", "N": "#0369a1", "H3": "#059669",
          "T3": "#b45309", "qubit_H": "#be185d", "qubit_T": "#128081",
-         "qubit_sqrtT": "#a21caf", "CS": "#1d4ed8",
+         "qubit_sqrtT": "#a21caf", "CS": "#1d4ed8", "CCZ": "#0f766e",
          "T5": "#b91c1c", "cat": "#7c2d12"}
 TIER_RANK = {"lean": 5, "verified": 4, "reproduced": 3, "attested": 2, "cited": 1, None: 0}
 # `attested` holds records: the pipeline checked every stored batch output
@@ -1152,7 +1169,7 @@ TENS = "<span class=tp>&otimes;</span>"
 
 ORB_TEX_NAME = {"S": "S", "N": "N", "H3": "H_3", "T3": "T_3",
                 "qubit_H": r"H", "qubit_T": r"T", "T5": "T_5",
-                "qubit_sqrtT": r"\sqrt{T}", "CS": r"\mathrm{CS}"}
+                "qubit_sqrtT": r"\sqrt{T}", "CS": r"\mathrm{CS}", "CCZ": r"\mathrm{CCZ}"}
 
 # A family cell is one m-qubit state, so its ket carries m as an index
 # rather than as a tensor power: |cat_6>, not |cat>^{(x) 6}.
@@ -1471,8 +1488,10 @@ def build(no_verify=False, jobs=None):
     # ---- exponent table
     o.append("<h2>Exponents</h2>")
     unpub = [ORBIT_LABEL[ob] for ob in ORBIT_ORDER if ob in UNPUBLISHED]
+    unpub_str = (", ".join(unpub[:-1]) + " and " + unpub[-1]
+                 if len(unpub) > 1 else (unpub[0] if unpub else ""))
     o.append("<p class=h2sub>Every &gamma; below is published"
-             + (", except for " + " and ".join(unpub) + ", where no exponent has been "
+             + (", except for " + unpub_str + ", where no exponent has been "
                 "published for the orbit and the single-copy product bound stands in"
                 if unpub else "")
              + f". {len(moved)} of the {published_n} published exponents have been beaten here.</p>"
