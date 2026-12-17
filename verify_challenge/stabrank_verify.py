@@ -143,17 +143,23 @@ def orbit_state(orbit):
         # why |CS> is not a stabilizer state; CS = ((1+i)/2) I + ((1-i)/2) CZ
         # gives chi(|CS>) = 2.
         return sp.Matrix([1, 1, 1, sp.I]) / 2
+    if orbit == "CCZ":                    # three-qubit controlled-controlled-Z magic state
+        # CCZ|+++> = 8^(-1/2) sum_{abc in F_2^3} (-1)^{abc} |abc>, width 3:
+        # m copies live on 3m qubits (ORBIT_WIDTH). The phase (-1)^{abc} is
+        # cubic, so |CCZ> is not a stabilizer state; |CCZ> = |+++> - 2^(-1/2)|111>
+        # gives chi(|CCZ>) = 2. Local-Clifford equivalent to Toffoli|++0>.
+        return sp.Matrix([1, 1, 1, 1, 1, 1, 1, -1]) / (2 * sp.sqrt(2))
     raise ValueError(f"unknown orbit {orbit!r}")
 
 
 ORBIT_P = {"S": 3, "N": 3, "H3": 3, "T3": 3, "qubit_H": 2, "qubit_T": 2, "T5": 5,
-           "qubit_sqrtT": 2, "CS": 2, "cat": 2}
+           "qubit_sqrtT": 2, "CS": 2, "CCZ": 2, "cat": 2}
 
 # Qudits per copy. A width-w orbit state lives on w qudits, so m copies live
 # on n = w m qudits and every witness term is parametrized over F_p^n; the
 # exponent gamma = log_p(rank)/m stays per copy. Orbits absent here have
 # width 1.
-ORBIT_WIDTH = {"CS": 2}
+ORBIT_WIDTH = {"CS": 2, "CCZ": 3}
 
 
 def orbit_qudits(orbit, m):
@@ -164,7 +170,7 @@ def orbit_qudits(orbit, m):
 ORBIT_LABEL = {
     "S": "Strange", "N": "Norrell", "H3": "H₃", "T3": "T₃",
     "qubit_H": "H-type", "qubit_T": "BK T-type", "T5": "T₅",
-    "qubit_sqrtT": "√T", "CS": "CS",
+    "qubit_sqrtT": "√T", "CS": "CS", "CCZ": "CCZ",
     "cat": "magic cat",
 }
 
