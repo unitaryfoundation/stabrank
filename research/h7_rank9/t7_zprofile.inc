@@ -1,5 +1,6 @@
 // Compute the diagonal stabilizer directly from the union of the two
 // supports. Low five bits are the remaining sites, high bit is physical k.
+#include <cstdint>
 #include <map>
 using Masks=array<unsigned long long,2>;
 #include "t7_zphysical.hpp"
