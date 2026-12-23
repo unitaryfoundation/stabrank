@@ -5626,6 +5626,37 @@
    }
   },
   {
+   "slug": "CS-m3-lower-6",
+   "orbit": "CS",
+   "m": 3,
+   "direction": "lower",
+   "rank": 6,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-11-30",
+   "author": "Yuchen Liu",
+   "github": [
+    "xiaoxiaoy0819"
+   ],
+   "method": "Pauli postselection, affine stabilizer census, exact Gram constraints and finite-field incidence certificates",
+   "reference": "Yuchen Liu (2026), The exact stabilizer rank of three controlled-S magic states. https://github.com/xiaoxiaoy0819/cs-stabilizer-rank/releases/tag/cs3-2026-12-01 . English proof: research/cs_cube_lower_six/README.md.",
+   "compute": {
+    "gpu_hours": 0,
+    "wall_clock_hours": 6.54,
+    "runs": 16,
+    "hardware": "Apple silicon (arm64), macOS, local CPU for search and replay; remote model inference.",
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Recorded model of unattended Codex research sessions. Codex developed the reductions and certificate under the author's direction."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
    "slug": "cat-m10-lower-6",
    "orbit": "cat",
    "m": 10,
@@ -5741,6 +5772,46 @@
    ],
    "method": "One-copy Bell peeling, 91-subgroup local obstruction closure at K = 4, 16,384-cocycle off-diagonal bound, and strict diagonal dominance of the filtered Gram matrix.",
    "reference": "research/cs_m4_bell/proof.md; one-copy Bell peeling adapted from research/h7_h9_bell/proof.md",
+   "compute": null,
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "N-m10-upper-92",
+   "orbit": "N",
+   "m": 10,
+   "direction": "upper",
+   "rank": 92,
+   "tier": "lean",
+   "ok": true,
+   "gamma": 0.4115909337343186,
+   "date": "2026-12-04",
+   "author": "Aditya Reddy Pullagurla (Lean 4 formalization: Chris Hunt)",
+   "github": [
+    "CoderofTheWest"
+   ],
+   "method": "deduplicated F_3 phase averaging over single-qutrit product stabilizers (R(3,1) = 92)",
+   "reference": "doi:10.5281/zenodo.24829791; Lean 4 & R(t,s) note: doi:10.5281/zenodo.24994447",
+   "compute": null,
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "N-m8-upper-36",
+   "orbit": "N",
+   "m": 8,
+   "direction": "upper",
+   "rank": 36,
+   "tier": "lean",
+   "ok": true,
+   "gamma": 0.4077324383928644,
+   "date": "2026-12-04",
+   "author": "Aditya Reddy Pullagurla (Lean 4 formalization: Chris Hunt)",
+   "github": [
+    "CoderofTheWest"
+   ],
+   "method": "deduplicated F_3 phase averaging over single-qutrit product stabilizers (R(2,2) = 36)",
+   "reference": "doi:10.5281/zenodo.24829791; Lean 4 & R(t,s) note: doi:10.5281/zenodo.24994447",
    "compute": null,
    "budget_s": null,
    "attested": null
@@ -6021,6 +6092,118 @@
      {
       "model": "gpt-6.2-astra",
       "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "H3-m10-lower-9",
+   "orbit": "H3",
+   "m": 10,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Iterated three-copy qutrit Bell contraction and disjoint-matching Galois second-moment Gram bound (m=4 -> m=7 -> m=10).",
+   "reference": "research/h3_bell_moments/proof.md",
+   "compute": {
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "H3-m7-lower-7",
+   "orbit": "H3",
+   "m": 7,
+   "direction": "lower",
+   "rank": 7,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Three-copy qutrit Bell contraction over Z[omega_3], exhaustive F_3^6 coisotropic exclusion of (A x A) U (B x B) weight-2 checks, and disjoint-matching Galois second-moment Gram bound from replayed chi(H3^4) >= 5.",
+   "reference": "research/h3_bell_moments/proof.md",
+   "compute": {
+    "cpu_hours": 0.009,
+    "wall_clock_hours": 0.009,
+    "runs": 2,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "H3-m8-lower-7",
+   "orbit": "H3",
+   "m": 8,
+   "direction": "lower",
+   "rank": 7,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Three-copy qutrit Bell contraction and disjoint-matching Galois second-moment Gram bound from replayed chi(H3^4) >= 5 (and projection from m=7).",
+   "reference": "research/h3_bell_moments/proof.md",
+   "compute": {
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "H3-m9-lower-8",
+   "orbit": "H3",
+   "m": 9,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "github": [
+    "Xo1otl"
+   ],
+   "method": "Iterated three-copy qutrit Bell contraction and disjoint-matching Galois second-moment Gram bound (m=3 -> m=6 -> m=9).",
+   "reference": "research/h3_bell_moments/proof.md",
+   "compute": {
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
      }
     ]
    },
