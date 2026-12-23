@@ -130,6 +130,18 @@ jobs:
               git checkout "$head" -- $added
               echo "fork pull request: certificate scripts added by the PR run from the PR: $added"
             fi
+            # A bound claiming the lean tier names a module that only exists in
+            # the PR. Nothing in this job builds or runs it: verify_lean reads
+            # the source to find the theorem's declaration, and with no receipt
+            # it falls back to the bound's witness or certificate. So the Lean
+            # sources the PR adds are staged, additions only, and without them
+            # the bound fails as "Lean module not found".
+            lean_count=$(git diff --name-only --diff-filter=A "$BASE" "$head" -- 'lean_proofs/LeanProofs/*.lean' | wc -l)
+            if [ "$lean_count" -gt 0 ]; then
+              git diff -z --name-only --diff-filter=A "$BASE" "$head" -- 'lean_proofs/LeanProofs/*.lean' \
+                | xargs -0 -r git checkout "$head" --
+              echo "fork pull request: $lean_count Lean sources added by the PR are staged"
+            fi
             # The tree is at the base commit here, so this is the base branch's
             # copy of the check. Its output is dropped because the Submission
             # footprint workflow already reports the details.

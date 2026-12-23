@@ -240,8 +240,9 @@ Receipts, which the site trusts instead of rebuilding:
 make lean-certify
 ```
 
-This collects every module named in a `lean` block under `bounds/`, runs
-`lake build MODULE` for each with a 5400 s timeout, and writes
+This collects every module named in a `lean` block under `bounds/`, fetches
+mathlib's prebuilt files with `lake exe cache get` if no mathlib build is in
+the tree, runs `lake build MODULE` for each with a 5400 s timeout, and writes
 `certs/lean-<module>.json` with `ok: true` only when the build exits zero
 (`verify_challenge/lean_certify.py`). Sixteen bounds name a module at
 `3570405`; the receipt log lines read "Build completed successfully (3301
