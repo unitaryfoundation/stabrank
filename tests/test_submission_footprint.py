@@ -130,6 +130,28 @@ def test_collect_diffs_against_the_merge_base(tmp_path: Path) -> None:
     assert [c.path for c in fp.collect("main", "submission", str(repo))] == ["research/mine.md"]
 
 
+def test_collect_on_a_test_merge_counts_from_its_first_parent(tmp_path: Path) -> None:
+    """CI runs on the test merge of a pull request into the tip of the base branch."""
+    repo = _repo_with_branch(tmp_path)
+    branched_from = subprocess.run(
+        ["git", "-C", str(repo), "rev-parse", "HEAD"], check=True, capture_output=True, text=True,
+    ).stdout.strip()
+    (repo / "research" / "mine.md").write_text("mine")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-q", "-m", "submission")
+    _git(repo, "checkout", "-q", "main")
+    (repo / "research" / "theirs.md").write_text("landed on main meanwhile")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-q", "-m", "other work")
+    _git(repo, "merge", "-q", "--no-ff", "-m", "test merge", "submission")
+
+    assert [c.path for c in fp.collect("HEAD^1", "HEAD", str(repo))] == ["research/mine.md"]
+    # The commit the branch started from is an ancestor of the merge, so a diff
+    # from there also shows what reached main after the branch was cut.
+    assert sorted(c.path for c in fp.collect(branched_from, "HEAD", str(repo))) == [
+        "research/mine.md", "research/theirs.md"]
+
+
 def test_main_exit_code(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
     repo = _repo_with_branch(tmp_path)
     (repo / "research" / "proof.md").write_text("fine")
