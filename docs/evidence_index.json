@@ -1,6 +1,6 @@
 {
  "generated_from": "bounds/",
- "head": "eb0794bf2a027e4f4286f95998f81f7d3e19de9a",
+ "head": "fdaa7748933aeff00794074d1b6d4c3db2a86941",
  "generated": "2026-12-23",
  "since": "2026-09-15",
  "exponents": [
@@ -1743,7 +1743,14 @@
   {
    "orbit": "CCZ",
    "m": 3,
-   "lower": null,
+   "lower": {
+    "rank": 8,
+    "tier": "verified",
+    "slug": "CCZ-m3-lower-8",
+    "date": "2026-12-13",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
    "upper": {
     "rank": 8,
     "tier": "verified",
@@ -1752,7 +1759,7 @@
     "board_date": "2026-12-23",
     "moved_since": true
    },
-   "settled": false,
+   "settled": true,
    "moved_since": true
   },
   {
@@ -4575,10 +4582,11 @@
    "rank": 8,
    "runs": 1,
    "log_runs": 0,
-   "cpu_hours": 0.001,
-   "solutions": 1,
-   "cpu_hours_per_solution": 0.001,
+   "cpu_hours": 1.1509999999999998,
+   "solutions": 2,
+   "cpu_hours_per_solution": 0.5754999999999999,
    "bounds": [
+    "CCZ-m3-lower-8",
     "CCZ-m3-upper-8"
    ],
    "board": [
@@ -5370,11 +5378,11 @@
   {
    "date": "2026-12-13",
    "seeded": false,
-   "cpu_hours": 1.507,
-   "discoveries": 7,
-   "median_declared": 0.001,
-   "cum_cpu_hours": 8297.92471111111,
-   "cum_discoveries": 254
+   "cpu_hours": 2.657,
+   "discoveries": 8,
+   "median_declared": 0.0015,
+   "cum_cpu_hours": 8299.07471111111,
+   "cum_discoveries": 255
   }
  ],
  "bounds": [
@@ -5516,6 +5524,40 @@
     "wall_clock_hours": 0.001,
     "runs": 1,
     "hardware": "Direct algebraic construction, no search"
+   }
+  },
+  {
+   "slug": "CCZ-m3-lower-8",
+   "file": "bounds/CCZ-m3-lower-8.json",
+   "orbit": "CCZ",
+   "m": 3,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m3_rank8/proof.md",
+   "method": "Exact cut-bound, 30-class Pauli-projection exhaustion, non-circular phased extension proof, and support-boundary analysis over Z and Z[i] excluding seven-term decompositions of |CCZ>^{ot 3}.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "fdaa7748933aeff00794074d1b6d4c3db2a86941",
+   "added_date": "2026-12-23",
+   "added_subject": "Add verified lower bound chi(|CCZ>^3) >= 8 (#236)",
+   "receipt": "certs/CCZ-m3-lower-8.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_ccz_m3_rank8.py",
+   "certificate_budget_s": 3600,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 1.15,
+    "wall_clock_hours": 0.3,
+    "hardware": "Apple M5 Max, 18 cores (full exact replay ~1.1 CPU-hours across all 5 stages; ~15-18 min on 18 threads or 4-vCPU CI)"
    }
   },
   {
