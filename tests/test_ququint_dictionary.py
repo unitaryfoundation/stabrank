@@ -180,21 +180,19 @@ def test_t5_m_cap():
     assert tier_requirements(sub)[0] == []
 
 
-@pytest.mark.parametrize("name, script", [
-    ("T5-m1-lower-3", "cert_t5_m1_rank2.py"),
-    ("T5-m2-lower-5", "cert_t5_m2_rank4.py"),
-])
-def test_t5_certificate_claims_match(name, script):
+@pytest.mark.parametrize("name", [n for n in T5_BOUNDS if "lower" in n])
+def test_t5_certificate_claims_match(name):
     """The claim each certificate prints is the one its bound file expects,
     and the script names it in its docstring."""
     import json
     sub = json.load(open(os.path.join(ROOT, "bounds", name + ".json")))
     cert = sub["certificate"]
-    assert cert["script"] == "verify_challenge/" + script
+    expect = cert["expect"]
+    assert expect == f"CERTIFIED chi(T5^{sub['m']}) >= {sub['rank']}"
     src = open(os.path.join(ROOT, cert["script"])).read()
-    assert f'print("{cert["expect"]}")' in src
-    assert (f"Printed claim: {cert['expect']}" in src
-            or f"Printed claims: {cert['expect']}" in src)
+    assert expect in src.split('"""')[1], "the docstring must list the claim"
+    assert (f'print("{expect}")' in src
+            or f'print(f"CERTIFIED chi(T5^{{m}}) >= {sub["rank"]}")' in src)
 
 
 def test_t5_m1_exact_exclusion():
