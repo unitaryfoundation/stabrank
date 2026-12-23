@@ -6708,6 +6708,186 @@
    },
    "budget_s": 3600,
    "attested": null
+  },
+  {
+   "slug": "H3-m7-upper-32",
+   "orbit": "H3",
+   "m": 7,
+   "direction": "upper",
+   "rank": 32,
+   "tier": "verified",
+   "ok": true,
+   "gamma": 0.45066410969389814,
+   "date": "2026-12-23",
+   "author": "this repository",
+   "github": [
+    "vprusso"
+   ],
+   "method": "structured construction",
+   "reference": "stabrank research/constructions/product_witness.py",
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "AMD Ryzen 9 8945HS, one core; direct construction, no search"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "H3-m8-upper-48",
+   "orbit": "H3",
+   "m": 8,
+   "direction": "upper",
+   "rank": 48,
+   "tier": "verified",
+   "ok": true,
+   "gamma": 0.4404648767857287,
+   "date": "2026-12-23",
+   "author": "this repository",
+   "github": [
+    "vprusso"
+   ],
+   "method": "structured construction",
+   "reference": "stabrank research/constructions/product_witness.py",
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "AMD Ryzen 9 8945HS, one core; direct construction, no search"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "T3-m7-upper-54",
+   "orbit": "T3",
+   "m": 7,
+   "direction": "upper",
+   "rank": 54,
+   "tier": "verified",
+   "ok": true,
+   "gamma": 0.5187042505102082,
+   "date": "2026-12-23",
+   "author": "this repository",
+   "github": [
+    "vprusso"
+   ],
+   "method": "structured construction",
+   "reference": "stabrank research/constructions/product_witness.py",
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "AMD Ryzen 9 8945HS, one core; direct construction, no search"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "T3-m8-upper-81",
+   "orbit": "T3",
+   "m": 8,
+   "direction": "upper",
+   "rank": 81,
+   "tier": "verified",
+   "ok": true,
+   "gamma": 0.5,
+   "date": "2026-12-23",
+   "author": "this repository",
+   "github": [
+    "vprusso"
+   ],
+   "method": "structured construction",
+   "reference": "stabrank research/constructions/product_witness.py",
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "AMD Ryzen 9 8945HS, one core; direct construction, no search"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "qubit_H-m10-lower-11",
+   "orbit": "qubit_H",
+   "m": 10,
+   "direction": "lower",
+   "rank": 11,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-23",
+   "author": "Terra Colvin, Jr.",
+   "github": [
+    "zentraed"
+   ],
+   "method": "Apply Jonas Helsen's Bell contraction and Gram estimate to the strengthened 8-copy lower bound of nine.",
+   "reference": "bounds/qubit_H-m8-lower-9.json, research/h7_h9_bell/proof.md (Jonas Helsen)",
+   "compute": {
+    "llm": [
+     {
+      "model": "OpenAI Codex",
+      "role": "Assisted with the certificate, proof and checks."
+     }
+    ]
+   },
+   "budget_s": 3600,
+   "attested": null
+  },
+  {
+   "slug": "qubit_H-m8-lower-9",
+   "orbit": "qubit_H",
+   "m": 8,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-23",
+   "author": "Terra Colvin, Jr. (exact seven-copy base); this repository (projection wrapper)",
+   "github": [
+    "zentraed",
+    "vprusso"
+   ],
+   "method": "Projection monotonicity (<0|H> = cos(pi/8) != 0) applied to the exact bound chi(|H>^7) >= 9",
+   "reference": "bounds/qubit_H-m7-lower-9.json; research/h7_rank9/proof.md",
+   "compute": {
+    "cpu_hours": 0.0,
+    "wall_clock_hours": 0.0,
+    "runs": 0,
+    "hardware": "none beyond the m=7 certificate, which this cell re-runs"
+   },
+   "budget_s": 3600,
+   "attested": null
+  },
+  {
+   "slug": "qubit_H-m9-lower-11",
+   "orbit": "qubit_H",
+   "m": 9,
+   "direction": "lower",
+   "rank": 11,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-23",
+   "author": "Terra Colvin, Jr.",
+   "github": [
+    "zentraed"
+   ],
+   "method": "Apply Jonas Helsen's Bell contraction and Gram estimate to the strengthened 7-copy lower bound of nine.",
+   "reference": "bounds/qubit_H-m7-lower-9.json, research/h7_h9_bell/proof.md (Jonas Helsen)",
+   "compute": {
+    "llm": [
+     {
+      "model": "OpenAI Codex",
+      "role": "Assisted with the certificate, proof and checks."
+     }
+    ]
+   },
+   "budget_s": 3600,
+   "attested": null
   }
  ]
 }
