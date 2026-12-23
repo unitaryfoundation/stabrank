@@ -1,6 +1,6 @@
 {
  "generated_from": "bounds/",
- "head": "fdaa7748933aeff00794074d1b6d4c3db2a86941",
+ "head": "bcc30635eb8802c151f78fee673e3b4bd3721904",
  "generated": "2026-12-23",
  "since": "2026-09-15",
  "exponents": [
@@ -707,7 +707,14 @@
     "board_date": "2026-12-23",
     "moved_since": true
    },
-   "upper": null,
+   "upper": {
+    "rank": 32,
+    "tier": "verified",
+    "slug": "H3-m7-upper-32",
+    "date": "2026-12-23",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
    "settled": false,
    "moved_since": true
   },
@@ -722,7 +729,14 @@
     "board_date": "2026-12-23",
     "moved_since": true
    },
-   "upper": null,
+   "upper": {
+    "rank": 48,
+    "tier": "verified",
+    "slug": "H3-m8-upper-48",
+    "date": "2026-12-23",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
    "settled": false,
    "moved_since": true
   },
@@ -899,7 +913,14 @@
     "board_date": "2026-12-07",
     "moved_since": true
    },
-   "upper": null,
+   "upper": {
+    "rank": 54,
+    "tier": "verified",
+    "slug": "T3-m7-upper-54",
+    "date": "2026-12-23",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
    "settled": false,
    "moved_since": true
   },
@@ -914,7 +935,14 @@
     "board_date": "2026-12-07",
     "moved_since": true
    },
-   "upper": null,
+   "upper": {
+    "rank": 81,
+    "tier": "verified",
+    "slug": "T3-m8-upper-81",
+    "date": "2026-12-23",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
    "settled": false,
    "moved_since": true
   },
@@ -1106,11 +1134,11 @@
    "orbit": "qubit_H",
    "m": 8,
    "lower": {
-    "rank": 8,
+    "rank": 9,
     "tier": "verified",
-    "slug": "qubit_H-m8-lower-8",
-    "date": "2026-12-01",
-    "board_date": "2026-12-01",
+    "slug": "qubit_H-m8-lower-9",
+    "date": "2026-12-23",
+    "board_date": "2026-12-23",
     "moved_since": true
    },
    "upper": {
@@ -1128,11 +1156,11 @@
    "orbit": "qubit_H",
    "m": 9,
    "lower": {
-    "rank": 10,
+    "rank": 11,
     "tier": "verified",
-    "slug": "qubit_H-m9-lower-10",
-    "date": "2026-11-25",
-    "board_date": "2026-11-26",
+    "slug": "qubit_H-m9-lower-11",
+    "date": "2026-12-23",
+    "board_date": "2026-12-23",
     "moved_since": true
    },
    "upper": {
@@ -1150,11 +1178,11 @@
    "orbit": "qubit_H",
    "m": 10,
    "lower": {
-    "rank": 10,
+    "rank": 11,
     "tier": "verified",
-    "slug": "qubit_H-m10-lower-10",
-    "date": "2026-12-01",
-    "board_date": "2026-12-01",
+    "slug": "qubit_H-m10-lower-11",
+    "date": "2026-12-23",
+    "board_date": "2026-12-23",
     "moved_since": true
    },
    "upper": {
@@ -2834,6 +2862,22 @@
   },
   {
    "orbit": "H3",
+   "m": 7,
+   "rank": 32,
+   "runs": 1,
+   "log_runs": 0,
+   "cpu_hours": 0.001,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.001,
+   "bounds": [
+    "H3-m7-upper-32"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "H3",
    "m": 8,
    "rank": 7,
    "runs": 0,
@@ -2843,6 +2887,22 @@
    "cpu_hours_per_solution": 0.0,
    "bounds": [
     "H3-m8-lower-7"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "H3",
+   "m": 8,
+   "rank": 48,
+   "runs": 1,
+   "log_runs": 0,
+   "cpu_hours": 0.001,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.001,
+   "bounds": [
+    "H3-m8-upper-48"
    ],
    "board": [
     "verified"
@@ -3119,6 +3179,22 @@
   },
   {
    "orbit": "T3",
+   "m": 7,
+   "rank": 54,
+   "runs": 1,
+   "log_runs": 0,
+   "cpu_hours": 0.001,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.001,
+   "bounds": [
+    "T3-m7-upper-54"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "T3",
    "m": 8,
    "rank": 10,
    "runs": 2,
@@ -3128,6 +3204,22 @@
    "cpu_hours_per_solution": 0.12,
    "bounds": [
     "T3-m8-lower-10"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "T3",
+   "m": 8,
+   "rank": 81,
+   "runs": 1,
+   "log_runs": 0,
+   "cpu_hours": 0.001,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.001,
+   "bounds": [
+    "T3-m8-upper-81"
    ],
    "board": [
     "verified"
@@ -3476,6 +3568,22 @@
   {
    "orbit": "qubit_H",
    "m": 8,
+   "rank": 9,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "qubit_H-m8-lower-9"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "qubit_H",
+   "m": 8,
    "rank": 12,
    "runs": 1,
    "log_runs": 0,
@@ -3540,6 +3648,22 @@
   {
    "orbit": "qubit_H",
    "m": 9,
+   "rank": 11,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "qubit_H-m9-lower-11"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "qubit_H",
+   "m": 9,
    "rank": 18,
    "runs": 1,
    "log_runs": 0,
@@ -3596,6 +3720,22 @@
    "cpu_hours_per_solution": 0.0,
    "bounds": [
     "qubit_H-m10-lower-10"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "qubit_H",
+   "m": 10,
+   "rank": 11,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "qubit_H-m10-lower-11"
    ],
    "board": [
     "verified"
@@ -5383,6 +5523,15 @@
    "median_declared": 0.0015,
    "cum_cpu_hours": 8299.07471111111,
    "cum_discoveries": 255
+  },
+  {
+   "date": "2026-12-23",
+   "seeded": false,
+   "cpu_hours": 0.004,
+   "discoveries": 7,
+   "median_declared": 0.001,
+   "cum_cpu_hours": 8299.078711111111,
+   "cum_discoveries": 262
   }
  ],
  "bounds": [
@@ -6809,6 +6958,41 @@
    }
   },
   {
+   "slug": "H3-m7-upper-32",
+   "file": "bounds/H3-m7-upper-32.json",
+   "orbit": "H3",
+   "m": 7,
+   "direction": "upper",
+   "rank": 32,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-23",
+   "author": "this repository",
+   "reference": "stabrank research/constructions/product_witness.py",
+   "method": "structured construction",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "6256c30ba672d1e7ff79f3a6b6d575a9b5ba3e18",
+   "added_date": "2026-12-23",
+   "added_subject": "Add first upper witnesses for H3 and T3 at seven and eight copies (#241)",
+   "receipt": "certs/H3-m7-upper-32.json",
+   "receipt_matches": true,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "AMD Ryzen 9 8945HS, one core; direct construction, no search"
+   }
+  },
+  {
    "slug": "H3-m8-lower-7",
    "file": "bounds/H3-m8-lower-7.json",
    "orbit": "H3",
@@ -6843,6 +7027,41 @@
       "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
      }
     ]
+   }
+  },
+  {
+   "slug": "H3-m8-upper-48",
+   "file": "bounds/H3-m8-upper-48.json",
+   "orbit": "H3",
+   "m": 8,
+   "direction": "upper",
+   "rank": 48,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-23",
+   "author": "this repository",
+   "reference": "stabrank research/constructions/product_witness.py",
+   "method": "structured construction",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "6256c30ba672d1e7ff79f3a6b6d575a9b5ba3e18",
+   "added_date": "2026-12-23",
+   "added_subject": "Add first upper witnesses for H3 and T3 at seven and eight copies (#241)",
+   "receipt": "certs/H3-m8-upper-48.json",
+   "receipt_matches": true,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "AMD Ryzen 9 8945HS, one core; direct construction, no search"
    }
   },
   {
@@ -9342,6 +9561,41 @@
    }
   },
   {
+   "slug": "T3-m7-upper-54",
+   "file": "bounds/T3-m7-upper-54.json",
+   "orbit": "T3",
+   "m": 7,
+   "direction": "upper",
+   "rank": 54,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-23",
+   "author": "this repository",
+   "reference": "stabrank research/constructions/product_witness.py",
+   "method": "structured construction",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "6256c30ba672d1e7ff79f3a6b6d575a9b5ba3e18",
+   "added_date": "2026-12-23",
+   "added_subject": "Add first upper witnesses for H3 and T3 at seven and eight copies (#241)",
+   "receipt": "certs/T3-m7-upper-54.json",
+   "receipt_matches": true,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "AMD Ryzen 9 8945HS, one core; direct construction, no search"
+   }
+  },
+  {
    "slug": "T3-m8-lower-10",
    "file": "bounds/T3-m8-lower-10.json",
    "orbit": "T3",
@@ -9380,6 +9634,41 @@
       "role": "Derived the two-copy/three-copy qutrit Bell-contraction, Galois second-moment, and 3x3 signed Wigner-PSD proofs and wrote the exact Z[omega_3]/Q(omega_9) certificate."
      }
     ]
+   }
+  },
+  {
+   "slug": "T3-m8-upper-81",
+   "file": "bounds/T3-m8-upper-81.json",
+   "orbit": "T3",
+   "m": 8,
+   "direction": "upper",
+   "rank": 81,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-23",
+   "author": "this repository",
+   "reference": "stabrank research/constructions/product_witness.py",
+   "method": "structured construction",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "6256c30ba672d1e7ff79f3a6b6d575a9b5ba3e18",
+   "added_date": "2026-12-23",
+   "added_subject": "Add first upper witnesses for H3 and T3 at seven and eight copies (#241)",
+   "receipt": "certs/T3-m8-upper-81.json",
+   "receipt_matches": true,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "AMD Ryzen 9 8945HS, one core; direct construction, no search"
    }
   },
   {
@@ -11060,6 +11349,43 @@
    }
   },
   {
+   "slug": "qubit_H-m10-lower-11",
+   "file": "bounds/qubit_H-m10-lower-11.json",
+   "orbit": "qubit_H",
+   "m": 10,
+   "direction": "lower",
+   "rank": 11,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-23",
+   "author": "Terra Colvin, Jr.",
+   "reference": "bounds/qubit_H-m8-lower-9.json, research/h7_h9_bell/proof.md (Jonas Helsen)",
+   "method": "Apply Jonas Helsen's Bell contraction and Gram estimate to the strengthened 8-copy lower bound of nine.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "bcc30635eb8802c151f78fee673e3b4bd3721904",
+   "added_date": "2026-12-23",
+   "added_subject": "Raise the qubit_H lower bound at 10 copies to 11 (#250)",
+   "receipt": "certs/qubit_H-m10-lower-11.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_h_m10_rank11.py",
+   "certificate_budget_s": 3600,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "OpenAI Codex",
+      "role": "Assisted with the certificate, proof and checks."
+     }
+    ]
+   }
+  },
+  {
    "slug": "qubit_H-m10-lower-5",
    "file": "bounds/qubit_H-m10-lower-5.json",
    "orbit": "qubit_H",
@@ -12047,6 +12373,41 @@
    }
   },
   {
+   "slug": "qubit_H-m8-lower-9",
+   "file": "bounds/qubit_H-m8-lower-9.json",
+   "orbit": "qubit_H",
+   "m": 8,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-23",
+   "author": "Terra Colvin, Jr. (exact seven-copy base); this repository (projection wrapper)",
+   "reference": "bounds/qubit_H-m7-lower-9.json; research/h7_rank9/proof.md",
+   "method": "Projection monotonicity (<0|H> = cos(pi/8) != 0) applied to the exact bound chi(|H>^7) >= 9",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "f91d612340d293a1e989e57500e0fdff248e7e9f",
+   "added_date": "2026-12-23",
+   "added_subject": "Add verified lower bound chi(qubit_H^8) >= 9 (#242)",
+   "receipt": "certs/qubit_H-m8-lower-9.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_h_m8_from_m7_rank9.py",
+   "certificate_budget_s": 3600,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.0,
+    "wall_clock_hours": 0.0,
+    "runs": 0,
+    "hardware": "none beyond the m=7 certificate, which this cell re-runs"
+   }
+  },
+  {
    "slug": "qubit_H-m8-upper-12",
    "file": "bounds/qubit_H-m8-upper-12.json",
    "orbit": "qubit_H",
@@ -12114,6 +12475,43 @@
      {
       "model": "OpenAI Codex",
       "role": "Assisted with the lower-bound argument, implementation and independent checks."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "qubit_H-m9-lower-11",
+   "file": "bounds/qubit_H-m9-lower-11.json",
+   "orbit": "qubit_H",
+   "m": 9,
+   "direction": "lower",
+   "rank": 11,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-23",
+   "author": "Terra Colvin, Jr.",
+   "reference": "bounds/qubit_H-m7-lower-9.json, research/h7_h9_bell/proof.md (Jonas Helsen)",
+   "method": "Apply Jonas Helsen's Bell contraction and Gram estimate to the strengthened 7-copy lower bound of nine.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "8ce98372f094b09fcac5a521037e9b9e4f5f1df1",
+   "added_date": "2026-12-23",
+   "added_subject": "Raise the qubit_H lower bound at 9 copies to 11 (#249)",
+   "receipt": "certs/qubit_H-m9-lower-11.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_h_m9_rank11.py",
+   "certificate_budget_s": 3600,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "OpenAI Codex",
+      "role": "Assisted with the certificate, proof and checks."
      }
     ]
    }
