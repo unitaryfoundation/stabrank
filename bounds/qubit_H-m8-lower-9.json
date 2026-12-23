@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "orbit": "qubit_H",
+  "m": 8,
+  "direction": "lower",
+  "rank": 9,
+  "certificate": {
+    "script": "verify_challenge/cert_qubit_h_m8_from_m7_rank9.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(qubit_H^8) >= 9",
+    "budget_s": 3600
+  },
+  "provenance": {
+    "author": "Terra Colvin, Jr. (exact seven-copy base); this repository (projection wrapper)",
+    "reference": "bounds/qubit_H-m7-lower-9.json; research/h7_rank9/proof.md",
+    "method": "Projection monotonicity (<0|H> = cos(pi/8) != 0) applied to the exact bound chi(|H>^7) >= 9",
+    "date": "2026-12-23",
+    "github": [
+      "zentraed",
+      "vprusso"
+    ],
+    "compute": {
+      "cpu_hours": 0.0,
+      "wall_clock_hours": 0.0,
+      "runs": 0,
+      "hardware": "none beyond the m=7 certificate, which this cell re-runs"
+    }
+  },
+  "notes": "chi(psi (x) phi) >= chi(psi) when phi has a nonzero computational amplitude (here <0|H> = cos(pi/8)), applied once to chi(|H>^7) >= 9, the bound of bounds/qubit_H-m7-lower-9.json (Terra Colvin, Jr., PR #230). The certificate is a thin wrapper, verify_challenge/cert_qubit_h_m8_from_m7_rank9.py, that checks the amplitude symbolically against stabrank_verify.orbit_state('qubit_H'), runs cert_qubit_h_m7_rank9.py afresh, requires its claim line, and prints the derived one; the exactness is the source's, and so is the declared 3600 s budget. Puts the cell at 9 <= chi <= 12 (the recorded upper bound, bounds/qubit_H-m8-upper-12.json), one above the lower bound of 8 in bounds/qubit_H-m8-lower-8.json. The nine- and ten-copy cells already hold lower bounds of 10, so the same step does not move them."
+}
