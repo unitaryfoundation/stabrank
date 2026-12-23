@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1",
+  "orbit": "CCZ",
+  "m": 3,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_ccz_m3_rank8.py",
+    "expect": "CERTIFIED chi(CCZ^3) >= 8",
+    "exact": true,
+    "budget_s": 3600
+  },
+  "provenance": {
+    "author": "Dev D. Goyal",
+    "date": "2026-12-13",
+    "github": [
+      "dvgyl"
+    ],
+    "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m3_rank8/proof.md",
+    "method": "Exact cut-bound, 30-class Pauli-projection exhaustion, real six-qubit branch lifting, and support-boundary proof over Z and Z[i] excluding seven-term decompositions of |CCZ>^{ot 3}.",
+    "compute": {
+      "cpu_hours": 1.15,
+      "wall_clock_hours": 0.88,
+      "hardware": "Apple M5 Max, 18 cores (full exact replay: 1.14 CPU-hours total across all 5 stages; ~17-20 min wall time on a 4-vCPU runner)"
+    }
+  },
+  "notes": "Settles chi(|CCZ>^{ot 3}) = 8 together with bounds/CCZ-m3-upper-8.json, proving exact stabilizer rank is multiplicative through three copies of |CCZ>. Uses chi(|CCZ>) >= 2 (bounds/CCZ-m1-lower-2.json) and chi(|CCZ>^{ot 2}) >= 4 (bounds/CCZ-m2-lower-4.json). Every remaining finite step is rebuilt and asserted from scratch over Z, Z[i], and prime fields with no floating-point margins and no stored search outputs: 1,080 three-qubit rays, 15 one-copy pairs, 44 auxiliary CCC/CCO/COO rank>=4 bounds, all 39,453 four-term |CCZ>^{ot 2} identities (27,556 distinct scaled terms), cut-bound exclusion of all 424 five-product orbits and 15,168 joint line-cut assignments, dynamic enumeration of all 877 signed joint orbits and 30 independent-flip classes (6,473,908,224 outcomes), all 26,387 affine flats of F_2^6 for the two-ray boundary lemma, rank>=5 lower bounds on seven key classes, 26-class seven-qubit projection exclusion (24 direct plus opposite-branch obstructions for classes 5 and 28), 1,649 odd-label exclusions and 2,069 six-qubit real branch tests across classes {1, 6, 12, 20} (784 empty, 776 framed, 509 undecided retained and excluded by residual span), exact orbit reduction of all 1,783 lifts to 90 orbits, branch/sieve exclusions across all 90 orbits, and an independent 276-case cross-check over all 92 orbits of {1, 5, 6, 20, 28}."
+}
