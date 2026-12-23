@@ -26,11 +26,12 @@ We use these earlier results, all replayed by `verify_challenge/cert_qubit_h_m7_
 
 * `verify_challenge/cert_qubit_h5_gaussian_base.py` and `verify_challenge/cert_cat_m7_rank5_exact.py` give $\chi(T^{\otimes5})\ge6$ and rank at least six for each seven-copy cat (either parity column). We also use the **branch classification** from the five-copy certificate: rank at least five in each of nine specified four-qubit projections, and precisely 224 of the 2,423,520 five-qubit rays lack a bad check.
 * The five-copy branch enumeration (`t7_branch.py`, `t7_branch.cpp`, `t7_lower.py`) supplies the exhaustive six-ray input described below, including incompatible bases.
-* The positive-pair lemma (`research/h7_h9_bell/proof.md`, replayed by `verify_challenge/cert_qubit_h_m7_m9_bell.py`) forbids the same positive two-site equatorial Pauli on two atoms. Here and below equatorial letters are X and Y.
+
+The cat certificate treats $E_7$. On any one site the Clifford $J=XS^\dagger$ sends $|x\rangle$ to $(-i)^x|1-x\rangle$. Substitution in the weight formula gives $JE_7=O_7$ and $JO_7=-iE_7$, so the two columns have equal stabilizer rank. We call X and Y equatorial letters.
 
 Assume a stabilizer span of dimension at most eight contains the target. Choose an independent list, padding by computational states to eight if needed. Call its members atoms. A check is a signed Hermitian Pauli fixing an atom. A shared check fixes two atoms. We exclude identity from counts.
 
-No two atoms have the same signed global parity. The projection of the span to either parity has dimension at least six, so the intersection with the opposite parity space has dimension at most two. It contains the cat, which cannot lie in the span of two stabilizers.
+No two atoms have the same signed global parity. The projection of the span to either parity has dimension at least six, so the intersection with the opposite parity space has dimension at most two. If two atoms had that parity, their independence would make them a basis of this intersection. They would then span its cat column, which has rank at least six.
 
 No other signed check fixes three atoms. To see this, let $P$ be such a check. Twist individual sites by $C=(X+Y)/\sqrt2$, which fixes T, interchanges X and Y and negates Z. Unless the word is identity or global parity we can arrange unequal letters on two sites. Project onto $-P$, then contract these sites with the singlet acted on by those two letters. Its direct amplitude on TT is nonzero and the translated one vanishes by antisymmetry. Thus at most five stabilizers would span the five-copy target, contradicting $\chi(T^{\otimes 5}) \ge 6$.
 
@@ -49,6 +50,8 @@ For a mixed pair each commuting stabilizer subgroup maps isomorphically to its p
 ## The common five-copy dictionary
 
 Write $[E_5\ O_5]=\sum_i X_i$ where $X_i$ is a ray times its two coefficients. Each summand is invariant under a rescaling of that ray. Represent a basis by its six unordered matrices $8X_i$.
+
+Before either search, `replay_five_and_bell` runs the three five-copy kernels in one temporary directory. `compare_inputs` checks that the nine rank-five lower bounds in `branch_table.txt` match the search schedule and tests `bad` on every signed nonidentity Pauli against the opposite outcome. A local C on a Z site reverses the sign, so both signs use the same table row there. The replay decodes the retained indices in `vocabulary.txt` with the base dictionary, normalizes the first nonzero amplitude to one and compares the full set of 224 rays with `t7_lower.rays()`. It also verifies that none of their stabilizers is bad.
 
 The generator (`t7_peel_profiles.py`) uses two exhaustive sources:
 
@@ -81,7 +84,7 @@ The join (`t7_zslice.cpp`) groups actual summands after the displayed transforma
 | 5 | 8,736 | 0 |
 | 6 | 1,427,808 | 46,560 |
 
-For $m=2$ the projected target factors as $(|00\rangle+i|11\rangle)\otimes[E_5,O_5]$ on the block and its complement. Taking this product with any dictionary decomposition on the complement realizes every first slice (relabel $k$ as the other block site and apply S there). The unique second slice therefore forces that product term by term. Equivalently the second dictionary basis is the local C image of the first, checked in the code. All six projected atoms have positive XY on the block. Before projection each atom must have positive XY or its product with ZZ, positive YX. This contradicts the positive-pair lemma. Only weights four and six remain diagonal.
+For $m=2$ the projected target factors as $(|00\rangle+i|11\rangle)\otimes[E_5,O_5]$ on the block and its complement. Taking this product with any dictionary decomposition on the complement realizes every first slice (relabel $k$ as the other block site and apply S there). The unique second slice therefore forces that product term by term. Equivalently the second dictionary basis is the local C image of the first, checked in the code. Write $j,l$ for the block sites. All six projected atoms are fixed by $+X_jY_l$. Under Pauli projection the new stabilizer group is generated by the retained signed check and the old stabilizers commuting with it. Thus each original survivor carried $+X_jY_l$ or its product with $+Z_jZ_l$, namely $+Y_jX_l$. By the no-three rule each signed check covers at most two atoms. Together they cover at most four of the six, a contradiction. Only weights four and six remain diagonal.
 
 ## Two anticommuting slices for a nondiagonal check
 
@@ -115,7 +118,7 @@ For a surviving atom let X be its dictionary summand in B and Y its summand in A
 * If the projected atom is fixed by G then $Y=MX$.
 * Otherwise $Y=MX+LMX$ for a Pauli L including a fourth-root phase.
 
-To justify this, $V_B$ and $FV_B$ parametrize the two G eigenspaces within the sector. In the second case a stabilizer of the projected atom interchanges those spaces. Composing that stabilizer with F preserves the B code and therefore acts on its five logical qubits as a Pauli with fourth-root phase. Both components enter the A projection via the same matrix since $V_A^\dagger F=V_A^\dagger$. Conjugate the logical Pauli by M. A purely negative G outcome is impossible because the B term must survive. The additional summand in the second case cannot vanish.
+To justify this, $V_B$ and $FV_B$ parametrize the two G eigenspaces within the sector. In the second case G has both outcomes, so some stabilizer of the projected atom anticommutes with G and interchanges those spaces. It commutes with P because $-P$ also stabilizes the projected atom. Composing that stabilizer with F preserves the B code and therefore acts on its five logical qubits as a Pauli with fourth-root phase. Both components enter the A projection via the same matrix since $V_A^\dagger F=V_A^\dagger$. Conjugate the logical Pauli by M. A purely negative G outcome is impossible because the B term must survive. The additional summand in the second case cannot vanish.
 
 The mixed join (`t7_slice.cpp`) computes all possible Y terms for each X. A stabilizer supported on an affine space with linear part L needs only one shift per coset of L, one sign character per restriction to L, and four phases. This gives 128 translates, plus the fixed choice. Double the formula to avoid fractions. The audit (`t7_pauli_audit.hpp`) independently tests all 4,096 signed translations per X by a linear hash and Walsh transform, comparing full entries on hits. Each adjacency list and each fixed choice must agree. For a B basis choose the row with the fewest candidate basis occurrences, visit every A basis containing a possible match, and try all bijections of the other five rows. This needs no assumption on matching directions.
 
@@ -127,7 +130,9 @@ The mixed join (`t7_slice.cpp`) computes all possible Y terms for each X. A stab
 | $+X^6 I$ | 0 | |
 | $+X^a Z^b I^{7-a-b}$, $a=2,4,6$ and $1\le b\le7-a$ | 0 | |
 
-The first row is already forbidden. The second row must have **three** G-fixed survivors for every choice of $j,l$ on the block. Each such survivor before projection has either G or $-PG$, since a check after Pauli projection lifts to itself or its product with the retained signed check. The diagonal weight-two result allows G on at most one atom. Thus $-PG$, the positive word changing X to Y on $j,l$, occurs on two survivors. Its pair is disjoint from the original pair. Conjugating back by C gives the same two-letter flip rule for every positive equatorial four-site word.
+For $+XXI^5$, `t7_slice.cpp` checks `hist[6]==sol`, so all six survivors in every match are fixed by $G=+Z_jZ_l$ after projection. The retained check is $-P=-X_jX_l$. Each survivor therefore carried $G$ or $-PG=+Y_jY_l$ before projection. The weight-two diagonal exclusion allows $G$ on at most one atom and the no-three rule allows $+Y_jY_l$ on at most two. This accounts for at most three of the six survivors.
+
+For $+X^4I^3$, `t7_slice.cpp` checks `sol==256` and `hist[3]==sol`. Each of the 256 matches has exactly three G-fixed survivors. By permutation symmetry this holds for every choice of $j,l$ on the block. Each such survivor before projection has either G or $-PG$, since a check after Pauli projection lifts to itself or its product with the retained signed check. The diagonal weight-two result allows G on at most one atom. Thus $-PG$, the positive word changing X to Y on $j,l$, occurs on two survivors. Its pair is disjoint from the original pair. Conjugating back by C gives the same two-letter flip rule for every positive equatorial four-site word.
 
 Consequently all eight words in one even-flip class occur twice, with disjoint pairs at Hamming distance two. The only other distinct words are complements. Each atom is on at most two words and there are 16 incidences, so every atom has a complementary pair. Their product is the same signed Z on the four sites for all atoms (the sign is constant on the flip class). This violates the no-three rule. We have proved that **all H shared checks are diagonal, of weight four or six**.
 
@@ -165,6 +170,8 @@ A pair sharing seven checks uses a three-dimensional constant-weight code. Each 
 If all pairs contribute at most one, choosing any shared check gives $H\le1+1+6=8$. Otherwise choose a pair with three checks. Any disjoint edge is impossible because projecting through it would leave those three checks among its survivors. Hence $N=0$. If one survivor shares three with each endpoint, the triangle has nine and any further edge would be disjoint from a triangle edge. Otherwise each survivor can contribute at most four, giving $H\le3+6=9$. Every case contradicts $H\ge10$. This concludes the proof that $\chi(H^{\otimes 7}) \ge 9$.
 
 ## Verification
+
+`verify_charts` and `export_catalog` use NumPy `complex128` for Gaussian integers. Chart products have inner dimension at most 128 and input components bounded by four. Scaled coefficient components are at most 48, reconstruction sums six terms with unit phases or zeros, and cross products and squared moduli have components bounded by $2\cdot48^2$. These integer operations stay well within the exact binary64 range $[-2^{53},2^{53}]$. The checks use exact equality and compare squared magnitudes directly.
 
 Run from the repository root:
 

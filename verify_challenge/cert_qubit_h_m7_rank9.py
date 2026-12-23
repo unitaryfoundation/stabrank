@@ -27,8 +27,8 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 SRC_DIR = ROOT / "research" / "h7_rank9"
 
-BELL_SCRIPT = Path(__file__).with_name("cert_qubit_h_m7_m9_bell.py")
-BELL_CLAIM = "CERTIFIED chi(qubit_H^7) >= 8"
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(SRC_DIR))
 CAT7_SCRIPT = Path(__file__).with_name("cert_cat_m7_rank5_exact.py")
 CAT7_CLAIM = "CERTIFIED chi(cat_7) >= 6"
 
@@ -42,16 +42,95 @@ def find_cxx() -> str:
     cxx = os.environ.get("CXX")
     if cxx:
         return cxx
-    for candidate in ("c++", "g++", "clang++"):
+    for candidate in ("g++", "c++", "clang++"):
         path = shutil.which(candidate)
         if path:
             return path
     raise RuntimeError("no C++17 compiler found; set CXX")
 
 
+# The base filter writes dictionary indices. Decode them with the very same
+# enumeration and remove the global fourth-root phase at the first support bit.
+DUMP_RAYS = r'''#include "stabilizer_dictionary.hpp"
+#include <fstream>
+
+int main() {
+    const auto rays = certificate::dictionary(5);
+    std::ifstream in("vocabulary.txt");
+    int id, owner;
+    while (in >> id >> owner) {
+        const auto ray = certificate::canonical(rays.at(id));
+        for (int j = 0; j < 32; ++j) std::cout << ray.phase(j) << ' ';
+        std::cout << '\n';
+    }
+}
+'''
+
+
+def compare_inputs(table: str, phases: str) -> None:
+    import t7_branch as branch
+    import t7_lower as lower
+
+    rows = [tuple(map(int, line.split())) for line in table.splitlines()]
+    ranks = {(a, b, sign): rank for a, b, sign, rank in rows}
+    require(len(rows) == len(ranks) == 25, "incomplete five-copy branch table")
+    excluded = {key for key, rank in ranks.items() if rank == 5}
+    scheduled = {(a, b, 1) for a, b in branch.STAGES}
+    require(len(excluded) == 9 and excluded == scheduled, "bad branch schedule mismatch")
+    # bad() takes the killed check. The table indexes the opposite outcome.
+    # With a Z site either outcome is equivalent by a local C.
+    for x, z, negative in product(range(32), range(32), range(2)):
+        if not (x or z):
+            continue
+        a, b = x.bit_count(), (z & ~x).bit_count()
+        sign = 1 if b or negative else -1
+        require(lower.bad((x, z, negative)) == (ranks[a, b, sign] == 5),
+                f"bad check mismatch at {(x, z, negative)}")
+
+    retained = [tuple(map(int, line.split())) for line in phases.splitlines()]
+    codes = [lower.phase_code(ray) for ray in lower.rays()]
+    require(len(retained) == len(codes) == len(set(codes)) == 224 and None not in codes,
+            "invalid five-copy vocabulary")
+    require(set(retained) == set(codes), "five-copy rays differ up to phase")
+    require(not any(lower.bad(g) for code in codes for g in lower.stabilizers(code)),
+            "bad check in five-copy vocabulary")
+    print("Verified all 9 bad branches and 224 retained rays.", flush=True)
+
+
+def replay_five_and_bell(cxx: str) -> None:
+    """Run the upstream kernels once and inspect their outputs before cleanup."""
+    import cert_qubit_h5_gaussian_base as base
+    import cert_qubit_h_m7_m9_bell as bell
+
+    with tempfile.TemporaryDirectory(prefix="h7-base-") as directory:
+        build = Path(directory)
+        env = dict(os.environ, OMP_NUM_THREADS="2", OMP_DYNAMIC="FALSE", TMPDIR=directory)
+        (build / "stabilizer_dictionary.hpp").write_text(base.DICTIONARY)
+
+        def run(name: str, source: str) -> str:
+            path = build / (name + ".cpp")
+            path.write_text(source)
+            flags = ["-std=c++17", "-O3"]
+            if name == "classify_branches":
+                flags.append("-fopenmp")
+            exe = build / name
+            subprocess.run([cxx, *flags, str(path), "-o", str(exe)], cwd=build, env=env, check=True)
+            return subprocess.check_output([str(exe)], cwd=build, env=env, text=True)
+
+        for name, source, expected in base.KERNELS:
+            require(expected in run(name, source).splitlines(), f"{name} failed its count check")
+            print(expected, flush=True)
+        compare_inputs((build / "branch_table.txt").read_text(), run("dump_rays", DUMP_RAYS))
+
+    bell.check_peeling()
+    bell.check_local_obstruction()
+    lower7 = bell.certify_increment(7, 6)
+    require((lower7, bell.certify_increment(9, lower7)) == (8, 10), "Bell increment failed")
+
+
 def run_prerequisite(script: Path, expected_claim: str) -> None:
     result = subprocess.run(
-        [sys.executable, str(script)],
+        [sys.executable, "-B", str(script)],
         stdout=subprocess.PIPE,
         text=True,
         check=True,
@@ -140,12 +219,8 @@ def verify_charts() -> None:
 
 def export_catalog(paths: list[Path], out_path: Path) -> None:
     """Export the 21,967 nonsparse five-copy rank-one summands scaled by 8."""
-    sys.path.insert(0, str(SRC_DIR))
-    try:
-        from t7_branch import TARGET, coefficients
-        from t7_lower import P, UNITS
-    finally:
-        sys.path.remove(str(SRC_DIR))
+    from t7_branch import TARGET, coefficients
+    from t7_lower import P, UNITS
 
     small = {(a + b * UNITS[1]) % P: complex(a, b) for a, b in product(range(-48, 49), repeat=2)}
     phases = [1, 1j, -1, -1j, 0]
@@ -168,7 +243,7 @@ def export_catalog(paths: list[Path], out_path: Path) -> None:
                     if any(sum(a * d == b * u for u, d in parts.T) > 2 for a, b in parts.T):
                         continue
                     x = parts.T[:, :, None] * exact[:, None, :]
-                    require(np.abs(x).max() <= 64, "summand bound exceeded")
+                    require(np.all(x.real**2 + x.imag**2 <= 64**2), "summand bound exceeded")
                     print(*x.copy().view(np.float64).astype(int).ravel(), file=out)
                     count += 1
     require(count == 21967, f"expected 21967 nonsparse bases, got {count}")
@@ -176,16 +251,14 @@ def export_catalog(paths: list[Path], out_path: Path) -> None:
 
 
 def main() -> None:
-    require(__debug__, "Python assertions must remain enabled (do not run with -O)")
-
     # 1. Replay upstream certificates for chi(H^5) >= 6, Bell peeling, and chi(cat_7) >= 6.
-    run_prerequisite(BELL_SCRIPT, BELL_CLAIM)
+    cxx = find_cxx()
+    replay_five_and_bell(cxx)
     run_prerequisite(CAT7_SCRIPT, CAT7_CLAIM)
 
     # 2. Verify all mixed and diagonal seven-qubit slice charts.
     verify_charts()
 
-    cxx = find_cxx()
     env = dict(os.environ)
     env.setdefault("OMP_NUM_THREADS", "1")
     env.setdefault("OPENBLAS_NUM_THREADS", "1")

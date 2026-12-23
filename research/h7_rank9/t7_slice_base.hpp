@@ -1,4 +1,5 @@
 // T5 decompositions as unordered lists of six exact rank-one summands.
+#undef NDEBUG
 #include <algorithm>
 #include <array>
 #include <cassert>
