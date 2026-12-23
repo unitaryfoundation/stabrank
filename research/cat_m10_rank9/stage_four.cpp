@@ -23,13 +23,16 @@ static void run_four(int jobs, bool first_only) {
                 if (idx >= items.size()) break;
                 auto [ia, ib] = items[idx];
                 V v = project10(ia, ib);
-                if (!norm(v)) continue;
+                assert(norm(v) > 0);
                 vector<Split> gc;
                 V h = compress(v, gc);
                 simplify(h);
-                if (h.size() < 64) continue;
+                assert(h.size() == 64 || h.size() == 128);
                 Learn L(h);
                 auto r = search(L, first_only);
+                if (r.sol.empty() && !r.triple) {
+                    assert(L.yes < 3 * ((int)h.size() - 1));
+                }
                 ostringstream os;
                 os << ia << " " << ib << " " << lg(h.size()) << " " << L.ct << " " << L.yes << " "
                    << L.row.size() << " " << r.sol.size() << " " << int(r.triple) << " "
@@ -40,7 +43,13 @@ static void run_four(int jobs, bool first_only) {
         });
     }
     for (auto& w : workers) w.join();
-    for (auto& s : out) fputs(s.c_str(), stdout);
+    size_t printed = 0;
+    for (auto& s : out) {
+        assert(!s.empty());
+        fputs(s.c_str(), stdout);
+        ++printed;
+    }
+    assert(printed == items.size());
 }
 
 static mutex io_mu;

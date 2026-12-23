@@ -1,4 +1,4 @@
-// Stage 1: eight-qubit base, real Gram exclusion, joint pair census, and unshared-check exclusion.
+// Stage 1: real Gram exclusion, joint pair census, and unshared-check exclusion.
 #include "four.hpp"
 #include "tri.hpp"
 #include <atomic>
@@ -6,123 +6,6 @@
 #include <mutex>
 #include <sstream>
 #include <thread>
-
-namespace base8_mod {
-using namespace lift4;
-
-Decomp triples(const V& v, long long& matched) {
-    Decomp out;
-    int d = v.size();
-    assert(checks(expectations(v)).empty());
-    matched = 0;
-    for (int p = 1; p < 2 * d; p++)
-        for (int s : {p, -p}) {
-            Split S(d, s);
-            auto [a, b] = S.halves(v);
-            assert(norm(a) && !ray(a));
-            for (auto& [x, y] : pairs(a)) {
-                ++matched;
-                auto X = shifts(x), Y = shifts(y);
-                V t = scale(b, 2);
-                for (auto& r : X)
-                    for (auto& w : Y) {
-                        V h = add(add(t, r, -1), w, -1);
-                        if (!ray(h)) continue;
-                        List C = {S.join(x, r), S.join(y, w), S.join(V(d / 2), h)};
-                        for (auto& z : C) assert(ray(z));
-                        assert(add(add(C[0], C[1]), C[2]) == scale(v, 4));
-                        sort(C.begin(), C.end());
-                        out.insert(C);
-                    }
-            }
-        }
-    return out;
-}
-
-struct Count {
-    long long total = 0, pass = 0, exact = 0;
-};
-
-void opposite(const V& v, const List& cols, Count& ct) {
-    array<List, 3> shifts3;
-    for (int i = 0; i < 3; ++i) {
-        shifts3[i] = shifts(cols[i]);
-        assert(shifts3[i].size() == 257);
-    }
-    vector<Gate3> filter;
-    for (int s : {148, 203, 55, 9076, 88, 31, 496, 217, 3566, 8095, 431})
-        filter.emplace_back(v, shifts3, s);
-    for (int i = 0; i < 257; i++)
-        for (int j = 0; j < 257; j++)
-            for (int k = 0; k < 257; k++) {
-                ++ct.total;
-                if (!filter[0].pass(i, j, k)) continue;
-                ++ct.pass;
-                bool ok = true;
-                for (int t = 1; t < (int)filter.size(); ++t)
-                    if (!filter[t].pass(i, j, k)) {
-                        ok = false;
-                        break;
-                    }
-                if (!ok) continue;
-                ++ct.exact;
-                auto h = add(add(add(v, shifts3[0][i], -1), shifts3[1][j], -1), shifts3[2][k], -1);
-                simplify(h);
-                assert(norm(h) && !ray(h));
-                assert(pairs(h, true).empty());
-            }
-}
-
-void run(int jobs) {
-    vector<int> ps;
-    for (int k = 0; k <= 8; k += 2)
-        for (int l = 0; l <= (8 - k) / 2; l++)
-            if (k || l)
-                for (int y : {0, 1})
-                    if (k == 8 || !y)
-                        for (int s : {1, -1})
-                            if (!l || s == 1)
-                                ps.push_back(s * ((1 << k) - 1 + 256 * (y + (((1 << l) - 1) << k))));
-    vector<string> out(ps.size());
-    atomic<size_t> next{0};
-    vector<thread> workers;
-    for (int t = 0; t < jobs; ++t) {
-        workers.emplace_back([&]() {
-            while (true) {
-                size_t idx = next.fetch_add(1);
-                if (idx >= ps.size()) break;
-                int p = ps[idx];
-                Split D8(256, 255 << 8);
-                auto c = D8.halves(catket(8)).first;
-                Split S(128, D8.restrict_p(p));
-                auto [a, b] = S.halves(c);
-                vector<Split> steps;
-                auto h = compress(a, steps);
-                int f = simplify(h);
-                assert(steps.size() <= 1);
-                long long m;
-                auto tr = triples(h, m);
-                Count ct;
-                for (auto x : tr) {
-                    for (auto& z : x) {
-                        z = scale(z, f);
-                        if (steps.empty()) z = scale(z, 2);
-                        else z = steps[0].join(z, V(32));
-                    }
-                    assert(add(add(x[0], x[1]), x[2]) == scale(a, 8));
-                    opposite(scale(b, 8), x, ct);
-                }
-                ostringstream os;
-                os << p << " " << lg(h.size()) << " " << m << " " << tr.size() << " "
-                   << ct.total << " " << ct.pass << " " << ct.exact << "\n";
-                out[idx] = os.str();
-            }
-        });
-    }
-    for (auto& w : workers) w.join();
-    for (auto& s : out) fputs(s.c_str(), stdout);
-}
-}  // namespace base8_mod
 
 namespace realgram_mod {
 using T = long long;
@@ -190,11 +73,12 @@ void run() {
                         h += 2 * x[a] * x[c] * p * e(a);
                     }
                     if (h < 0) continue;
-                    assert(h);
+                    assert(h > 0);
                     T f = h;
                     while (!(f % 2)) f /= 2;
                     for (T j = 3; j * j <= f; j += 2)
                         while (f % (j * j) == 0) f /= j * j;
+                    assert(f != 1 && f != 3 && f != 7);
                     auto y = x;
                     sort(y.begin(), y.begin() + b);
                     sort(y.begin() + b, y.end());
@@ -202,6 +86,15 @@ void run() {
                 }
             };
             search(search, 0);
+        }
+        const T expected_z[3] = {9529569LL, 3472875LL, 2480625LL};
+        assert(z == expected_z[b]);
+        if (b == 0) {
+            assert(rec.size() == 1 && rec.at({5, 20, 1, 1, 1, 1}) == 3);
+        } else if (b == 1) {
+            assert(rec.size() == 1 && rec.at({11, 88, 1, 2, 2, 2}) == 1);
+        } else {
+            assert(rec.empty());
         }
         printf("class %d total %lld survivors %lu\n", b, z, rec.size());
         for (auto [k, c] : rec) {
@@ -218,6 +111,7 @@ void run(int jobs) {
     vector<pair<int, int>> items;
     int a, b;
     while (scanf("%d%d", &a, &b) == 2) items.emplace_back(a, b);
+    assert(items.size() == 2800);
     for (int i = 1; i <= 256; i++) spectra[i].init(i);
     vector<string> out(items.size());
     atomic<size_t> next{0};
@@ -240,7 +134,10 @@ void run(int jobs) {
         });
     }
     for (auto& w : workers) w.join();
-    for (auto& s : out) fputs(s.c_str(), stdout);
+    for (auto& s : out) {
+        assert(!s.empty());
+        fputs(s.c_str(), stdout);
+    }
 }
 }  // namespace census_mod
 
@@ -269,11 +166,14 @@ V from(const vector<int>& g) {
 void run(int jobs) {
     B6.init();
     B5.init();
+    for (int i = 1; i <= 256; i++) spectra[i].init(i);
     vector<pair<int, int>> items;
     int a, b;
     while (scanf("%d%d", &a, &b) == 2) items.emplace_back(a, b);
+    assert(items.size() == 88);
     vector<string> out(items.size());
     atomic<size_t> next{0};
+    atomic<long long> total_groups{0};
     vector<thread> workers;
     for (int t = 0; t < jobs; ++t) {
         workers.emplace_back([&]() {
@@ -302,6 +202,7 @@ void run(int jobs) {
                 G.keep = &groups;
                 int n = G.count(numeric_limits<int>::max());
                 assert(n >= 0 && size_t(n) == groups.size());
+                total_groups.fetch_add(n);
                 int anchors = 0;
                 for (auto& g : groups) {
                     V v = from(g);
@@ -315,7 +216,11 @@ void run(int jobs) {
         });
     }
     for (auto& w : workers) w.join();
-    for (auto& s : out) fputs(s.c_str(), stdout);
+    assert(total_groups.load() == 9864);
+    for (auto& s : out) {
+        assert(!s.empty());
+        fputs(s.c_str(), stdout);
+    }
 }
 }  // namespace unshared_mod
 
@@ -323,8 +228,7 @@ int main(int argc, char** argv) {
     if (argc < 2) return 2;
     string mode = argv[1];
     int jobs = argc > 2 ? max(1, atoi(argv[2])) : max(1u, thread::hardware_concurrency());
-    if (mode == "base8") base8_mod::run(jobs);
-    else if (mode == "realgram") realgram_mod::run();
+    if (mode == "realgram") realgram_mod::run();
     else if (mode == "census") census_mod::run(jobs);
     else if (mode == "unshared") unshared_mod::run(jobs);
     else return 2;

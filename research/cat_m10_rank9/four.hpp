@@ -9,7 +9,7 @@ template<int n> vector<int> accepts(const V&v){
     for(int p=1;p<(1<<(2*n));p++){
         for(int s:{-1,1}){
             int N=e[0]+s*e[p];assert(N>0&&N<=256);
-            auto& H=spectra[N];if(!H.done)H.init(N);
+            auto& H=spectra[N];if(!H.done.load(memory_order_acquire))H.init(N);
             unsigned long long m=~0ULL;
             unsigned seed=p+313;
             for(int j=0;j<88&&m;j++){
@@ -277,7 +277,17 @@ inline void single(Rec&r,const V&v,const Entry&E){
         }
         for(auto[i,j]:cand){
             V h=add(add(T,C[i],-1),D[j],-1);
-            if(!norm(h)||ray(h)){r.triple=true;continue;}
+            if(!norm(h)||ray(h)){
+                V u1=S.join(a,C[i]),u2=S.join(b,D[j]),u3=S.join(zero,h);
+                assert(ray(u1)&&ray(u2)&&(!norm(h)||ray(u3)));
+                assert(add(add(u1,u2),u3)==scale(v,4));
+                r.triple=true;
+            }
+        }
+        if(r.first&&r.triple)return;
+        for(auto[i,j]:cand){
+            V h=add(add(T,C[i],-1),D[j],-1);
+            if(!norm(h)||ray(h))continue;
             ++r.exact;
             for(auto&[u,w]:pairs(h,r.first)){
                 r.accept(v,{scale(S.join(a,C[i]),2),scale(S.join(b,D[j]),2),S.join(zero,u),S.join(zero,w)});
@@ -289,59 +299,9 @@ inline void single(Rec&r,const V&v,const Entry&E){
 inline Rec search(Learn& L,bool stop){
     Rec r;r.first=stop;
     for(auto&[p,E]:L.row){
-        if(E.e<=1){single(r,L.v,E);if(r.done())return r;}
+        if(E.e<=1){single(r,L.v,E);if(r.done()||(stop&&r.triple))return r;}
         for(int q:E.good)if(q>p){cross(r,L.v,E,L.row.at(q));if(r.done())return r;}
     }
     return r;
 }
-}
-
-#pragma once
-namespace lift4 {
-// Record the possible scalar values of each transformed component.
-// Each list is the orbit of one stabilizer column under phased translations.
-struct Gate3 {
-    static constexpr int k=22;
-    using Code=array<unsigned char,k>;
-    array<vector<Code>,3> code;
-    array<array<uint16_t,125>,k> triples={};
-    Alphabet alphabet;
-    Gate3(V v,const array<List,3>&sets,U seed){
-        Frame::change(v,seed);
-        array<array<vector<Z>,k>,3> values;
-        for(int j=0;j<3;j++)for(auto t:sets[j]){
-            Frame::change(t,seed);
-            Code c;
-            for(int i=0;i<k;i++){
-                auto&z=values[j][i];
-                auto w=find(z.begin(),z.end(),t[i]);
-                int idx=w-z.begin();
-                assert(idx<5);
-                if(w==z.end())z.push_back(t[i]);
-                c[i]=idx*(j==0?25:j==1?5:1);
-            }
-            code[j].push_back(c);
-        }
-        for(int i=0;i<k;i++){
-            auto&a=values[0][i];auto&b=values[1][i];auto&c=values[2][i];
-            for(int x=0;x<(int)a.size();++x)for(int y=0;y<(int)b.size();++y)for(int z=0;z<(int)c.size();++z){
-                int w=alphabet.code(v[i]-a[x]-b[y]-c[z]);
-                assert(w>=0&&w<65536);
-                triples[i][25*x+5*y+z]=w;
-            }
-        }
-    }
-    bool pass(int a,int b,int c){
-        auto&x=code[0][a];auto&y=code[1][b];auto&z=code[2][c];
-        auto u=[&](int j){return triples[j][x[j]+y[j]+z[j]];};
-        int j=0,h=0,r=0;
-        for(;j<k&&!h;++j)h=u(j);
-        for(;j<k&&!r;++j)if(u(j)!=h)r=u(j);
-        if(!r)return true;
-        const auto*m=alphabet.table(h,r);
-        uint32_t mask=~0u;
-        for(;j<k&&mask;++j)mask&=m[u(j)];
-        return mask;
-    }
-};
 }

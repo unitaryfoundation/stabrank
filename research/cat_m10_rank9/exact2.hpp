@@ -6,6 +6,7 @@
 static_assert(sizeof(int)==4 && sizeof(short)==2);
 #include <algorithm>
 #include <array>
+#include <atomic>
 #include <bit>
 #include <cmath>
 #include <cassert>
@@ -13,6 +14,7 @@ static_assert(sizeof(int)==4 && sizeof(short)==2);
 #include <cstdlib>
 #include <fstream>
 #include <map>
+#include <mutex>
 #include <numeric>
 #include <random>
 #include <vector>
@@ -49,9 +51,12 @@ int isq(int n){int r=0;for(int t=512;t;t>>=1)if((r+t)*(r+t)<=n)r+=t;return r;}
 struct Spectra{
     using U=unsigned long long;
     U accept[257]={};
-    bool done=false;
+    atomic<bool> done{false};
+    mutex mu;
     void init(int N){
-        done=true;
+        if(done.load(memory_order_acquire))return;
+        lock_guard<mutex> lk(mu);
+        if(done.load(memory_order_relaxed))return;
         map<vector<int>,int> bases;
         auto add=[&](vector<int> a){
             a.push_back(0);a.push_back(N);
@@ -91,6 +96,7 @@ struct Spectra{
                 if(g*g==r)add({abs(a+f),abs(b+f),abs(f),g});
             }
         }
+        done.store(true,memory_order_release);
     }
 } spectra[257];
 
@@ -100,7 +106,7 @@ template<int n> bool two(const Probe<n>& q,const I* v,int s){
     assert(norm>=0&&norm<=256);
     if(!norm) return true;
     auto& H=spectra[norm];
-    if(!H.done) H.init(norm);
+    if(!H.done.load(memory_order_acquire)) H.init(norm);
     auto mask=~0ULL;
     for(int i=1;i<=48;i++){
         int u=q.labels[i],t=abs(v[u]+s*q.phase[i]*v[u^q.p]);
@@ -251,7 +257,7 @@ int scan(const I* v){
         if(!N)return s*p;
         assert(N>0&&N<=256);
         auto& S=spectra[N];
-        if(!S.done)S.init(N);
+        if(!S.done.load(memory_order_acquire))S.init(N);
         unsigned long long m=~0ULL;
         unsigned int seed=p+313;
         for(int j=0;j<40&&m;j++){

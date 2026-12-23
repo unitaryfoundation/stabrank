@@ -1,14 +1,16 @@
 """Python stages for the exact chi(cat_10) >= 9 proof:
-six-qubit optimal triples, ten-qubit commuting-pair representatives,
-and ordered projection / plane-orbit generation.
+six-qubit optimal triples (with Appendix B facts 1-3), seven-qubit unshared
+Gram determinants, ten-qubit commuting-pair representatives, Bell-projector
+and coverage checks, 24 six-qubit real-Gram target checks, local rank-three
+equivalence, and ordered projection / plane-orbit generation.
 """
 
 from __future__ import annotations
 
 from collections import Counter, defaultdict
 from dataclasses import dataclass
-from itertools import combinations_with_replacement, permutations, product
-import json
+from itertools import combinations, combinations_with_replacement, permutations, product
+from math import comb, factorial, prod
 from pathlib import Path
 import sys
 
@@ -54,9 +56,181 @@ class G:
 
 
 ROOTS = [G(1), G(0, 1), G(-1), G(0, -1)]
+ZERO_T = (0, 0)
+UNITS_T = ((1, 0), (0, 1), (-1, 0), (0, -1))
 
 
-# ---- Six-qubit magic cat optimal triples (triple.py + optimal.py) ----
+# ---- Sparse exact Gaussian-vector and stabilizer helpers ----
+
+def _rot(v, k):
+    x, y = v
+    return ((x, y), (-y, x), (-x, -y), (y, -x))[k % 4]
+
+
+def _mul_c(v, w):
+    x, y = v
+    a, b = w
+    return x * a - y * b, x * b + y * a
+
+
+def _scale_c(v, k):
+    return v[0] * k, v[1] * k
+
+
+def _sumv(*cols):
+    v = {}
+    for col in cols:
+        for j, (x, y) in col.items():
+            a, b = v.get(j, ZERO_T)
+            v[j] = a + x, b + y
+    return {j: z for j, z in v.items() if z != ZERO_T}
+
+
+def _timesv(v, k):
+    return {j: _scale_c(z, k) for j, z in v.items()}
+
+
+def _norm_v(v):
+    return sum(x * x + y * y for x, y in v.values())
+
+
+def _pauli_v(v, p, n=10):
+    x, z = abs(p) % (1 << n), abs(p) >> n
+    phase = (x & z).bit_count() + 2 * (p < 0)
+    return {j ^ x: _rot(c, phase + 2 * (j & z).bit_count()) for j, c in v.items()}
+
+
+def _project_v(v, p, n=10):
+    return _sumv(v, _pauli_v(v, p, n))
+
+
+def _cat_v(n):
+    return {j: UNITS_T[(j.bit_count() // 2) % 4] for j in range(1 << n) if not j.bit_count() % 2}
+
+
+def _orth(p, q, n=10):
+    x, y = abs(p), abs(q)
+    return not ((x >> n & y) ^ (y >> n & x)).bit_count() % 2
+
+
+def _independent(a):
+    pivots = {}
+    for x in a:
+        while x and x.bit_length() in pivots:
+            x ^= pivots[x.bit_length()]
+        if not x:
+            return False
+        pivots[x.bit_length()] = x
+    return True
+
+
+def _affine_basis(support):
+    base = min(support)
+    offsets = {i ^ base for i in support}
+    span, basis = {0}, []
+    for x in sorted(offsets):
+        if x not in span:
+            basis.append(x)
+            span |= {z ^ x for z in span}
+            if not span <= offsets:
+                return None
+    return base, basis
+
+
+def _is_stabilizer(v):
+    """Exact affine-support and quadratic-phase stabilizer ray test."""
+    if not v or len(v) & (len(v) - 1):
+        return False
+    res = _affine_basis(v)
+    if res is None:
+        return False
+    j, basis = res
+    phases = {_rot(v[j], k): k for k in range(4)}
+    if ZERO_T in phases or any(w not in phases for w in v.values()):
+        return False
+    linear = [phases[v[j ^ a]] for a in basis]
+    mask = [0] * len(basis)
+    for b, a in combinations(range(len(basis)), 2):
+        q = (phases[v[j ^ basis[a] ^ basis[b]]] - linear[a] - linear[b]) % 4
+        if q % 2:
+            return False
+        if q:
+            mask[a] |= 1 << b
+    points = [(j, 0)]
+    for h, a in enumerate(basis):
+        new = []
+        for i, (k, e) in enumerate(points):
+            f = (e + linear[h] + 2 * (mask[h] & i).bit_count()) % 4
+            if phases[v[k ^ a]] != f:
+                return False
+            new.append((k ^ a, f))
+        points.extend(new)
+    return True
+
+
+def _unsigned_checks(v, n):
+    """Return all unsigned Pauli labels P = x + (2^n)z such that P v = +/- v."""
+    j = min(v)
+    d = 1 << n
+    out = set()
+    for k in v:
+        x = k ^ j
+        constraints = {}
+        for i in v:
+            if (i ^ x) not in v:
+                break
+            a, b = _mul_c(v[i ^ x], v[j]), _mul_c(v[i], v[k])
+            if a != b and a != _scale_c(b, -1):
+                break
+            t, s = i ^ j, int(a != b)
+            while t and t.bit_length() in constraints:
+                u, r = constraints[t.bit_length()]
+                t, s = t ^ u, s ^ r
+            if not t and s:
+                break
+            if t:
+                constraints[t.bit_length()] = (t, s)
+        else:
+            for z in range(d):
+                if all((z & u).bit_count() % 2 == r for u, r in constraints.values()):
+                    out.add(x + d * z)
+    return frozenset(out)
+
+
+def _odd_part(h):
+    assert h > 0
+    while h % 2 == 0:
+        h //= 2
+    return h
+
+
+def _odd_square_free(h):
+    h = _odd_part(h)
+    p = 3
+    while p * p <= h:
+        while h % (p * p) == 0:
+            h //= p * p
+        p += 2
+    return h
+
+
+def _dark_pair(space, both):
+    """Find a site pair whose annihilating Bell projector(s) commute with space
+    and have all three non-identity labels outside space."""
+    for i, j in combinations(range(10), 2):
+        mask = (1 << i) | (1 << j)
+
+        def check(k):
+            a = mask ^ (k << 10)
+            b = a ^ (mask << 10)
+            return all(x not in space and all(_orth(x, y) for y in space) for x in (a, b, a ^ b))
+
+        if (all if both else any)(check(k) for k in (0, 1 << i)):
+            return i, j
+    return None
+
+
+# ---- Six-qubit magic cat optimal triples (triple.py + optimal.py + Appendix B facts 1-3) ----
 
 def _p(x):
     return x.bit_count() & 1
@@ -203,6 +377,7 @@ def run_six_site_triples():
         )
     assert (100 - 3 * 21) ** 2 * 32 > 4 * 100 ** 2
     anchors = [i for i, v in enumerate(V) if 100 * _dot(v, CAT6).norm() > 21 * 32 * _dot(v, v).real]
+    assert len(anchors) == 64
     mod = 65537
 
     def reduce(v):
@@ -233,6 +408,8 @@ def run_six_site_triples():
 
     stats = Counter()
     used_rays = set()
+    weighted_vectors = []
+    cat6_4 = {j: (4 * c.real, 4 * c.imag) for j, c in enumerate(CAT6)}
     for I in sorted(seen):
         W = [V[i] for i in I]
         GM = [[_dot(v, u) for u in W] for v in W]
@@ -253,12 +430,115 @@ def run_six_site_triples():
                 assert x.imag == 0 and x.real % det.norm() == 0
                 exact.append(x.real // det.norm())
         stats[tuple(sorted(exact))] += 1
-        for v in W:
+        det_norm = det.norm()
+        det_conj = det.conjugate()
+        triple_cols = []
+        for c, v in zip(coeff, W):
             used_rays.add(tuple(v))
+            c4 = G(4) * c * det_conj
+            assert c4.real % det_norm == 0 and c4.imag % det_norm == 0
+            w_scale = G(c4.real // det_norm, c4.imag // det_norm)
+            col = {}
+            for j, entry in enumerate(v):
+                if entry:
+                    prod_e = w_scale * entry
+                    col[j] = (prod_e.real, prod_e.imag)
+            assert _is_stabilizer(col)
+            triple_cols.append(col)
+        assert _sumv(*triple_cols) == cat6_4
+        assert sorted(map(_norm_v, triple_cols)) == [128, 256, 256]
+        assert sorted(map(len, triple_cols)) == [2, 32, 32]
+        weighted_vectors.extend(triple_cols)
+
     assert stats == {(-2, -2, -2, -2, 0, 0, 8, 16, 16): 16}
+    assert len(used_rays) == 48 and len(weighted_vectors) == 48
     for k in (1, 3):
         assert not used_rays & {tuple(x * ROOTS[k * (j.bit_count() % 2)] for j, x in enumerate(v)) for v in used_rays}
-    assert len(used_rays) == 48
+
+    # Appendix B, Facts 1-3 on both b_+ (m=0) and b_- (m=1).
+    bases = [defaultdict(list), defaultdict(list)]
+    for m in (0, 1):
+        vecs = [
+            {j: _rot(z, -m * (j.bit_count() % 2)) for j, z in w.items()}
+            for w in weighted_vectors
+        ]
+        # Fact 1: all 48 rays are distinct.
+        norm_rays = {
+            tuple((j, _mul_c(z, (v[min(v)][0], -v[min(v)][1]))) for j, z in sorted(v.items()))
+            for v in vecs
+        }
+        assert len(norm_rays) == 48
+        # Fact 2: all 1,128 weighted differences.
+        hits = Counter()
+        for i, j in combinations(range(48), 2):
+            a, b = vecs[i], vecs[j]
+            diff = _sumv(a, _timesv(b, -1))
+            if _is_stabilizer(diff):
+                assert i // 3 != j // 3 and len(a) == len(b) and _norm_v(diff) == 256
+                hits[len(a)] += 1
+        assert hits == {32: 240, 2: 120}
+        # Fact 3: unsigned stabilizer groups (32 distinct full-support, 1 shared sparse).
+        for v in vecs:
+            g = _unsigned_checks(v, 5)
+            assert len(g) == 32
+            bases[m][g].append(len(v))
+        assert Counter(tuple(t) for t in bases[m].values()) == {(32,): 32, (2,) * 16: 1}
+    assert not (bases[0].keys() & bases[1].keys())
+
+
+# ---- Seven-qubit unshared quartet Gram determinants (43,940 exact over Z[i] and mod 65537) ----
+
+def run_seven_unshared():
+    """Verify all 43,940 four-by-four Hermitian Gram determinants are nonzero
+    both over Z[i] and modulo 65537 (with i = 256)."""
+    row = [(0, 0), (2, 0), (2, 2), (1, 1)]
+    off = {(0, 0)}
+    for a, b in row[1:]:
+        for _ in range(4):
+            off.add((a, b))
+            a, b = -b, a
+    assert len(off) == 13
+    off_list = sorted(off)
+
+    def conj(z):
+        return (z[0], -z[1])
+
+    def csub(u, v):
+        return (u[0] - v[0], u[1] - v[1])
+
+    def cadd(u, v):
+        return (u[0] + v[0], u[1] + v[1])
+
+    count = 0
+    min_det = None
+    for u0, u1, u2 in combinations_with_replacement(row, 3):
+        u = (u0, u1, u2)
+        uc = (conj(u0), conj(u1), conj(u2))
+        s00 = (64 - (u0[0] * u0[0] + u0[1] * u0[1]), 0)
+        s11 = (64 - (u1[0] * u1[0] + u1[1] * u1[1]), 0)
+        s22 = (64 - (u2[0] * u2[0] + u2[1] * u2[1]), 0)
+        p01 = _mul_c(uc[0], u[1])
+        p02 = _mul_c(uc[0], u[2])
+        p12 = _mul_c(uc[1], u[2])
+        for e, f, g in product(off_list, repeat=3):
+            # Schur complement S = 8*M22 - u^* u^T satisfies det(S) = 64 * det(M).
+            s01 = (8 * e[0] - p01[0], 8 * e[1] - p01[1])
+            s10 = conj(s01)
+            s02 = (8 * f[0] - p02[0], 8 * f[1] - p02[1])
+            s20 = conj(s02)
+            s12 = (8 * g[0] - p12[0], 8 * g[1] - p12[1])
+            s21 = conj(s12)
+            m0 = csub(_mul_c(s11, s22), _mul_c(s12, s21))
+            m1 = csub(_mul_c(s10, s22), _mul_c(s12, s20))
+            m2 = csub(_mul_c(s10, s21), _mul_c(s11, s20))
+            det_s = cadd(csub(_mul_c(s00, m0), _mul_c(s01, m1)), _mul_c(s02, m2))
+            assert det_s[1] == 0 and det_s[0] % 64 == 0
+            det_m = det_s[0] // 64
+            assert det_m != 0 and det_m % 65537 != 0
+            if min_det is None or det_m < min_det:
+                min_det = det_m
+            count += 1
+    assert count == 43940 and min_det == -64
 
 
 # ---- Ten-qubit commuting-pair representatives (patterns.py) ----
@@ -303,13 +583,13 @@ def run_patterns():
             print(a, b, file=out)
 
 
-# ---- Projection list & plane-orbit generation (generate.py) ----
+# ---- Projection list, coverage, real-target & local-equivalence verification ----
 
 D_PARITY = 1023 << 10
 
 
 def _read(name):
-    return [tuple(map(int, line.split())) for line in Path(name).read_text().splitlines()]
+    return [tuple(map(int, line.split())) for line in Path(name).read_text().splitlines() if line.strip()]
 
 
 def _write_pairs(name, pairs):
@@ -318,43 +598,18 @@ def _write_pairs(name, pairs):
             print(a, b, file=output)
 
 
-def run_prepare():
-    keep = _read("keep.txt")
-    new = {(a, b): (n, m, z) for a, b, n, m, z in _read("census.expected")}
-    assert len(new) == 2800 and len(keep) == len(set(keep)) == 274
-    assert all(new[t][1] != 1 or new[t][2] for t in keep)
-    assert all(t in keep or (n and m == 1) for t, (n, m, z) in new.items())
-    _write_pairs("all6.txt", [t for t in keep if new[t][1] == 2])
-    _write_pairs("n7.txt", [t for t in keep if new[t][1] == 1])
-    _write_pairs("more.txt", [t for t, (_, m, z) in new.items() if t not in keep and z])
-
-
-def _good_pairs():
-    data = {}
-    for filename in ("all6a.expected", "four7a.expected"):
-        for a, b, n, passed, actual, kept, solution, triple, *_ in _read(filename):
-            if solution or triple:
-                data[a, b] = n
-    counts = {(a, b): m for a, b, _, m, _ in _read("census.expected")}
-    for a, b in _read("keep.txt"):
-        if counts[a, b] == 4:
-            data[a, b] = 5
-    return data
-
-
 def _commutes(x, y):
-    a, b = abs(x), abs(y)
-    return ((a >> 10 & b) ^ (b >> 10 & a)).bit_count() % 2 == 0
+    return _orth(x, y, 10)
 
 
-def _times(a, b):
-    assert _commutes(a, b) and abs(a) != abs(b)
+def _times(a, b, n=10):
+    assert _orth(a, b, n) and abs(a) != abs(b)
 
     def h(x):
-        return (x & (x >> 10)).bit_count()
+        return (x & (x >> n)).bit_count()
 
     x, y = abs(a), abs(b)
-    k = h(x) + h(y) - h(x ^ y) + 2 * (x >> 10 & y).bit_count()
+    k = h(x) + h(y) - h(x ^ y) + 2 * (x >> n & y).bit_count()
     assert k % 2 == 0
     return (-1 if (a * b < 0) ^ bool(k % 4) else 1) * (x ^ y)
 
@@ -410,16 +665,281 @@ def _compose(f, t, h, u):
     return tuple(f[i] for i in h), sum((t >> i & 1) << j for j, i in enumerate(h)) ^ u
 
 
+def run_prepare():
+    pairs = _read("pairs.txt")
+    census_rows = _read("census.expected")
+    assert len(pairs) == len(census_rows) == 2800
+    census = {(a, b): (v0, m, z) for a, b, v0, m, z in census_rows}
+    assert set(census) == set(pairs)
+
+    counts_m = Counter()
+    all6, n7 = [], []
+    for a, b in pairs:
+        v0, m, z = census[a, b]
+        assert m in (1, 2, 4, 16384) and (m == 16384) == (v0 == 0)
+        if m != 1:
+            assert z == 0
+        # Every pair representative admits a commuting annihilating Bell projector.
+        space = {r ^ t ^ u for r in (0, D_PARITY) for t in (0, abs(a)) for u in (0, abs(b))}
+        assert _dark_pair(space, both=False) is not None
+        counts_m[m] += 1
+        if m == 2:
+            all6.append((a, b))
+        elif m == 1 and z:
+            n7.append((a, b))
+
+    assert counts_m == {16384: 1, 4: 16, 2: 123, 1: 2660}
+    assert len(all6) == 123 and len(n7) == 297
+    _write_pairs("all6.txt", all6)
+    _write_pairs("n7.txt", n7)
+
+
+def _signed_orbit(p, q):
+    types = []
+    free = {0}
+    signature = 2 * int(p < 0) + 4 * int(q < 0)
+    for j in range(10):
+        a = (abs(p) >> j & 1) + 2 * (abs(p) >> (j + 10) & 1)
+        b = (abs(q) >> j & 1) + 2 * (abs(q) >> (j + 10) & 1)
+        x = 4 * a + b
+        y = x ^ ((x & 5) << 1)
+        t = 1 + 2 * (a == 2) + 4 * (b == 2)
+        types.append(min(x, y))
+        if y < x:
+            signature ^= t
+        if x == y:
+            free |= {k ^ t for k in free}
+    arrangements = factorial(10) // prod(factorial(x) for x in Counter(types).values())
+    active = sum(bool(x & 5) for x in types)
+    key = tuple(sorted(types)), min(x ^ signature for x in free)
+    return key, arrangements * (1 << active) * len(free) // 2
+
+
+def _first_allowed(p):
+    for t in (p, _times(p, D_PARITY)):
+        x, z = abs(t) % 1024, abs(t) >> 10
+        if x.bit_count() > 6:
+            return False
+        if not x and z.bit_count() == 2:
+            return False
+        if x.bit_count() == 2 and not z & ~x and t < 0:
+            return False
+    return True
+
+
+def _verify_signed_coverage(pairs, small_rank, permits):
+    all_orbits, eligible = {}, {}
+    for a, b in pairs:
+        rank = small_rank.get((a, b), 5)
+        for z, w in permutations((a, b, _times(a, b)), 2):
+            for p, q in product((z, _times(D_PARITY, z)), (w, _times(D_PARITY, w))):
+                assert _commutes(p, q) and _commutes(p, D_PARITY) and _commutes(q, D_PARITY)
+                assert _independent((abs(p), abs(q), D_PARITY))
+                key, size = _signed_orbit(p, q)
+                assert all_orbits.setdefault(key, (rank, size)) == (rank, size)
+                if rank <= 4 and _first_allowed(p):
+                    eligible[key] = rank, size
+    assert len(all_orbits) == 27756 and len(eligible) == 428
+    total = Counter()
+    for rank, size in all_orbits.values():
+        total[rank] += size
+    assert sum(total.values()) == 4 * ((1 << 19) - 2) * ((1 << 18) - 4) == 549745328160
+    assert total == {0: 2160, 3: 2583360, 4: 93450240, 5: 549649292400}
+
+    found, physical = {}, Counter()
+    for p, table in permits.items():
+        k, l = (abs(p) % 1024).bit_count(), (abs(p) >> 10).bit_count()
+        assert k <= 6 and 2 * l <= 10 - k and _first_allowed(p)
+        choices = comb(10, k) * (1 << k) * comb(10 - k, l)
+        choices *= (1 if 2 * l == 10 - k else 2) * (1 if l == 0 else 2)
+        original = set()
+        for q, n in table.items():
+            rank = 3 if n == 5 else 4
+            u = _times(p, q)
+            for b in (q, _times(q, D_PARITY), u, _times(u, D_PARITY)):
+                assert b not in original
+                original.add(b)
+                physical[rank] += choices
+                for a in (p, _times(p, D_PARITY)):
+                    key, size = _signed_orbit(a, b)
+                    assert found.setdefault(key, (rank, size)) == (rank, size)
+        assert len(original) == 4 * len(table)
+    assert eligible == found
+    direct = Counter()
+    for rank, size in eligible.values():
+        direct[rank] += size
+    assert direct == physical == {3: 1028160, 4: 46468800}
+
+
+def _parse_realgram_odd_parts():
+    lines = [line.strip() for line in Path("realgram.expected").read_text().splitlines() if line.strip()]
+    idx = 0
+    expected_totals = (9529569, 3472875, 2480625)
+    expected_surv = (1, 1, 0)
+    odd_parts = set()
+    for b in range(3):
+        parts = lines[idx].split()
+        idx += 1
+        assert parts == ["class", str(b), "total", str(expected_totals[b]), "survivors", str(expected_surv[b])]
+        for _ in range(expected_surv[b]):
+            row = tuple(map(int, lines[idx].split()))
+            idx += 1
+            odd_parts.add(row[1])
+    assert idx == len(lines)
+    assert odd_parts == {5, 11}
+    return odd_parts
+
+
+def _verify_real_targets_24(reps, realgram_odd_parts):
+    """Direct checks on all 24 six-qubit ordered targets needed for lifting:
+    L T = T, signed check group of order 16, odd part of ||T||^2 in {1, 3, 7, 9}
+    (disjoint from realgram survivors {5, 11}), and both Bell projectors commuting
+    with the check group."""
+    c10 = _cat_v(10)
+    count = 0
+    for p, q, n, *_ in reps:
+        if n != 6:
+            continue
+        count += 1
+        h = _project_v(_project_v(c10, p, 10), q, 10)
+        # T = (1 - i) (I + p)(I + q) |cat_10>
+        t = {j: _mul_c(z, (1, -1)) for j, z in h.items()}
+        # L T = T, where L = X^{\otimes 10} K
+        assert {j ^ 1023: (r, -s) for j, (r, s) in t.items()} == t
+        g = _unsigned_checks(t, 10)
+        assert len(g) == 16
+        # Confirm every element of g fixes T up to sign (+/- 1).
+        for u in g:
+            img = _pauli_v(t, u, 10)
+            assert img == t or img == _timesv(t, -1)
+        # Both annihilating Bell projectors commute with g and are independent mod g.
+        assert _dark_pair(g, both=True) is not None
+        d = _odd_part(_norm_v(t))
+        assert d in (1, 3, 7, 9)
+        assert _odd_square_free(d) not in realgram_odd_parts
+    assert count == 24
+
+
+def _verify_local_rank3_equivalence(permits):
+    """Verify both directions of the local rank-three characterization (Computation 11):
+    for p in {15, -15, 15360, 12291}, permitted rank-3 outcomes are exactly the local
+    outcomes whose four-site projection is a single nonzero stabilizer ray (and for the
+    other five p, no rank-3 outcome occurs)."""
+    local_ps = {15, -15, 15360, 12291}
+    assert set(permits) == {-63, -15, 15, 63, 12291, 15360, 49167, 61443, 196671}
+    for p, table in permits.items():
+        if p not in local_ps:
+            assert all(n != 5 for n in table.values())
+            continue
+        # Forward + mask test on all permitted outcomes at p.
+        for q, n in table.items():
+            x, z = abs(q) & 1008, (abs(q) >> 10) & 1008
+            is_local = x in (0, 512) and z in (0, 1008)
+            assert is_local == (n == 5)
+            if is_local:
+                assert x == 0
+        # Converse: enumerate every local Pauli commuting with p and D on the 4-site support
+        # and confirm that every local rank-3 outcome is permitted with n == 5.
+        p4 = (1 if p > 0 else -1) * ((abs(p) & 15) + ((abs(p) >> 10) << 4))
+        labels4 = [t for t in range(1, 256) if _orth(t, p4, 4) and t < (t ^ abs(p4))]
+        assert len(labels4) == 63
+        targets4 = [
+            _project_v(
+                {j: UNITS_T[j.bit_count() // 2] for j in range(16) if j.bit_count() % 2 == parity},
+                p4,
+                4,
+            )
+            for parity in (0, 1)
+        ]
+        local_rank3 = set()
+        odd_flip_rank3 = 0
+        for t in labels4:
+            x4, z4 = t & 15, t >> 4
+            # Flip bit 9 when x4 has odd weight so the lifted label commutes with D.
+            x10 = x4 | (512 if x4.bit_count() % 2 else 0)
+            for s in (1, -1):
+                q4 = s * t
+                imgs = [_project_v(v, q4, 4) for v in targets4]
+                nz = [v for v in imgs if v]
+                if len(nz) == 1 and _is_stabilizer(nz[0]):
+                    if x4.bit_count() % 2:
+                        odd_flip_rank3 += 1
+                    q10 = s * (x10 + (z4 << 10))
+                    local_rank3.add(_code(p, q10))
+        assert odd_flip_rank3 == 0
+        p5 = {q for q, n in table.items() if n == 5}
+        assert local_rank3 == p5
+
+
 def run_split():
-    data = _good_pairs()
-    _write_pairs("n6b.txt", [t for t in _read("all6.txt") if t not in data])
+    pairs = _read("pairs.txt")
+    census = {(a, b): (v0, m, z) for a, b, v0, m, z in _read("census.expected")}
+    all6_in = _read("all6.txt")
+    n7_in = _read("n7.txt")
+    all6_rows = _read("all6a.expected")
+    four7_rows = _read("four7a.expected")
+
+    # Assert exact 1-to-1 row counts with inputs (no silently skipped pairs).
+    assert len(all6_rows) == len(all6_in) == 123
+    assert len(four7_rows) == len(n7_in) == 297
+    assert {(r[0], r[1]) for r in all6_rows} == set(all6_in)
+    assert {(r[0], r[1]) for r in four7_rows} == set(n7_in)
+
+    data = {}
+    small_rank = {}
+    for (a, b), (v0, m, _) in census.items():
+        if m == 16384:
+            assert v0 == 0
+            small_rank[a, b] = 0
+        elif m == 4:
+            data[a, b] = 5
+            small_rank[a, b] = 3
+
+    rank3_6 = 0
+    rank4_6 = 0
+    rej_6 = 0
+    for a, b, n, passed, yes, kept, sol, tri, *stats in all6_rows:
+        assert n == 6 and passed >= yes >= kept >= 0 and all(x >= 0 for x in stats)
+        if sol or tri:
+            data[a, b] = 6
+            if yes >= 3 * ((1 << n) - 1):
+                assert tri == 1
+                assert list(_ordered_pair(a, b)) == []
+                small_rank[a, b] = 3
+                rank3_6 += 1
+            else:
+                assert tri == 0 and sol > 0
+                small_rank[a, b] = 4
+                rank4_6 += 1
+        else:
+            assert yes < 3 * ((1 << n) - 1)
+            rej_6 += 1
+    assert (rank3_6, rank4_6, rej_6) == (3, 32, 88)
+
+    rank4_7 = 0
+    rej_7 = 0
+    for a, b, n, passed, yes, kept, sol, tri, *stats in four7_rows:
+        assert n == 7 and passed >= yes >= kept >= 0 and all(x >= 0 for x in stats)
+        assert yes < 3 * ((1 << n) - 1) and tri == 0
+        if sol:
+            data[a, b] = 7
+            small_rank[a, b] = 4
+            rank4_7 += 1
+        else:
+            rej_7 += 1
+    assert (rank4_7, rej_7) == (25, 272)
+    assert Counter(small_rank.values()) == {0: 1, 3: 19, 4: 57}
+
+    n6b = [t for t in all6_in if t not in data]
+    assert len(n6b) == 88
+    _write_pairs("n6b.txt", n6b)
 
     starts = defaultdict(dict)
     for (a, b), n in data.items():
         for p, q in _ordered_pair(a, b):
             assert q not in starts[p] or starts[p][q][0] == n
             starts[p][q] = (n, a, b)
-    with open("orients.txt", "w") as reps, open("permits.txt", "w") as full:
+    with open("orients.txt", "w") as reps_out, open("permits.txt", "w") as full_out:
         for p, table in sorted(starts.items()):
             visited = set()
             for q, (n, a, b) in table.items():
@@ -435,19 +955,33 @@ def run_split():
                 assert not seen & visited
                 visited |= seen
                 assert all(table[t][0] == n for t in seen & table.keys())
-                print(p, q, n, len(seen), a, b, file=reps)
+                print(p, q, n, len(seen), a, b, file=reps_out)
                 for r in sorted(seen):
-                    print(p, r, n, a, b, file=full)
+                    print(p, r, n, a, b, file=full_out)
+
     reps = _read("orients.txt")
+    assert len(reps) == 66
+    assert Counter(r[2] for r in reps) == {5: 14, 6: 24, 7: 28}
     _write_pairs("jobs.txt", sorted((p, q) for p, q, n, *_ in reps if n >= 6))
 
     pdata = defaultdict(dict)
     for p, q, n, _, _ in _read("permits.txt"):
         pdata[p][q] = n
+    assert sum(len(m) for m in pdata.values()) == 1780
+
+    # Verify real-Gram exclusion on all 24 six-qubit targets, signed coverage counts,
+    # and both directions of the local rank-three equivalence.
+    realgram_odd_parts = _parse_realgram_odd_parts()
+    _verify_real_targets_24(reps, realgram_odd_parts)
+    _verify_signed_coverage(pairs, small_rank, pdata)
+    _verify_local_rank3_equivalence(pdata)
+
     with open("panels.txt", "w") as out, open("actions.txt", "w") as act:
+        total_planes = 0
+        total_orbits = 0
         for p, m in pdata.items():
             ops = list(_fixed_ops(p))
-            start = [q for h, q, *_ in _read("orients.txt") if h == p]
+            start = [q for h, q, *_ in reps if h == p]
             trans = {}
             for h in start:
                 trans[h] = (h, tuple(range(10)), 0)
@@ -487,7 +1021,10 @@ def run_split():
                                 todo.append(y)
                     sig = "".join(map(str, sorted(m[i] for i in triple)))
                     hist[sig] += 1
+                    total_planes += len(todo)
+                    total_orbits += 1
                     print(p, *triple, sig, len(todo), *(trans[j][0] for j in triple), file=out)
+    assert total_orbits == 146 and total_planes == 92491
 
 
 if __name__ == "__main__":
@@ -496,6 +1033,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "six_site":
         run_six_site_triples()
+    elif cmd == "seven_unshared":
+        run_seven_unshared()
     elif cmd == "patterns":
         run_patterns()
     elif cmd == "prepare":

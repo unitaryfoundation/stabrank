@@ -6,7 +6,8 @@ Prints:
 Rebuilds the entire exact exclusion of eight-term stabilizer decompositions of
 |cat_10> from scratch in a temporary working directory using integer and
 Gaussian-integer arithmetic with no floating-point margins and no stored search
-outputs. See research/cat_m10_rank9/proof.md for the proof and stage map.
+outputs. Uses chi(cat_8) >= 6 from bounds/cat-m8-lower-6.json. See
+research/cat_m10_rank9/proof.md for the self-contained proof and stage map.
 """
 
 from __future__ import annotations
@@ -78,7 +79,6 @@ def main():
     with tempfile.TemporaryDirectory(prefix="cat10_cert_") as tmp_str:
         tmp = Path(tmp_str)
         (tmp / "catalog").mkdir()
-        shutil.copy2(SRC_DIR / "keep.txt", tmp / "keep.txt")
 
         stage_base = tmp / "stage_base"
         stage_four = tmp / "stage_four"
@@ -88,65 +88,101 @@ def main():
         _compile(cxx, SRC_DIR / "stage_planes.cpp", stage_planes, SRC_DIR)
         print(f"[1/8] Compiled exact C++20 stages in {time.monotonic() - t_start:.1f}s.", flush=True)
 
-        # Six-site optimal triples, eight-site base, and real Gram exclusion.
+        # Six-site optimal triples (with Appendix B facts 1-3), seven-qubit unshared
+        # 43,940 Gram determinants, and six-qubit real-Gram exclusion.
         t0 = time.monotonic()
         _run([sys.executable, "-B", str(SRC_DIR / "cat_prep.py"), "six_site"], cwd=tmp)
-        _run([str(stage_base), "base8", str(jobs)], cwd=tmp, stdout_path=tmp / "base8.expected")
+        _run([sys.executable, "-B", str(SRC_DIR / "cat_prep.py"), "seven_unshared"], cwd=tmp)
         _run([str(stage_base), "realgram", str(jobs)], cwd=tmp, stdout_path=tmp / "realgram.expected")
-        print(f"[2/8] Six- and eight-site bases + real Gram checked in {time.monotonic() - t0:.1f}s.", flush=True)
+        print(
+            f"[2/8] Six-site triples (48 rays), 43,940 7-qubit Gram dets, and 6-qubit real Gram "
+            f"verified in {time.monotonic() - t0:.1f}s.",
+            flush=True,
+        )
 
-        # 2,800 commuting-pair representatives and exact Pauli census.
+        # 2,800 commuting-pair representatives, Bell-projector checks, and exact Pauli census.
         t0 = time.monotonic()
         _run([sys.executable, "-B", str(SRC_DIR / "cat_prep.py"), "patterns"], cwd=tmp)
         _run([str(stage_base), "census", str(jobs)], cwd=tmp,
              stdin_path=tmp / "pairs.txt", stdout_path=tmp / "census.expected")
         _run([sys.executable, "-B", str(SRC_DIR / "cat_prep.py"), "prepare"], cwd=tmp)
-        print(f"[3/8] Census over all 2,800 pair orbits checked in {time.monotonic() - t0:.1f}s.", flush=True)
+        print(f"[3/8] Census and Bell-projector checks over all 2,800 pair orbits verified in {time.monotonic() - t0:.1f}s.", flush=True)
 
-        # Four-term classification on all6, n7, and more.
+        # Four-term classification on all 123 six-qubit and all 297 seven-qubit candidates,
+        # plus triple bounds, 24 real-target checks, coverage counts, and local rank-3 equivalence.
         t0 = time.monotonic()
         _run([str(stage_four), "four", str(jobs)], cwd=tmp,
              stdin_path=tmp / "all6.txt", stdout_path=tmp / "all6a.expected")
         _run([str(stage_four), "four", str(jobs)], cwd=tmp,
              stdin_path=tmp / "n7.txt", stdout_path=tmp / "four7a.expected")
-        _run([str(stage_four), "four", str(jobs)], cwd=tmp,
-             stdin_path=tmp / "more.txt", stdout_path=tmp / "more.expected")
         _run([sys.executable, "-B", str(SRC_DIR / "cat_prep.py"), "split"], cwd=tmp)
-        print(f"[4/8] Four-term classification & plane split checked in {time.monotonic() - t0:.1f}s.", flush=True)
+        print(
+            f"[4/8] Four-term classification (123 + 297), 24 real targets, coverage (27,756 orbits), "
+            f"and local rank-3 equivalence verified in {time.monotonic() - t0:.1f}s.",
+            flush=True,
+        )
 
-        # Unshared six-qubit targets and rank-3 local check assignments.
+        # Unshared six-qubit targets (88 rejected) and 14 local rank-3 outcome representatives.
         t0 = time.monotonic()
         _run([str(stage_base), "unshared", str(jobs)], cwd=tmp,
              stdin_path=tmp / "n6b.txt", stdout_path=tmp / "unshared.expected")
+        unshared_rows = [
+            tuple(map(int, line.split()))
+            for line in (tmp / "unshared.expected").read_text().splitlines()
+            if line.strip()
+        ]
+        assert len(unshared_rows) == 88, f"expected 88 unshared rows, got {len(unshared_rows)}"
+        assert sum(r[3] for r in unshared_rows) == 9864
+        assert all(r[4] == 0 for r in unshared_rows)
+
         _run([str(stage_planes), "local"], cwd=tmp,
              stdin_path=tmp / "orients.txt", stdout_path=tmp / "local.expected")
-        print(f"[5/8] Unshared targets and local rank-3 assignments checked in {time.monotonic() - t0:.1f}s.", flush=True)
+        local_rows = [
+            tuple(map(int, line.split()))
+            for line in (tmp / "local.expected").read_text().splitlines()
+            if line.strip()
+        ]
+        assert len(local_rows) == 14, f"expected 14 local rank-3 rows, got {len(local_rows)}"
+        local_total = sum(r[4] for r in local_rows)
+        assert local_total == 109375, f"expected 109375 local assignments, got {local_total}"
+        print(
+            f"[5/8] Unshared 6-qubit targets (88 targets, 9,864 groups, 0 anchors) and "
+            f"14 local rank-3 outcomes ({local_total} assignments) verified in {time.monotonic() - t0:.1f}s.",
+            flush=True,
+        )
 
         # Build all 52 weighted quartet lists.
         t0 = time.monotonic()
         _run([str(stage_four), "cache", str(jobs)], cwd=tmp,
              stdin_path=tmp / "jobs.txt", stdout_path=tmp / "cache.expected")
+        cache_rows = [line.split() for line in (tmp / "cache.expected").read_text().splitlines() if line.strip()]
         n_jobs = len((tmp / "jobs.txt").read_text().splitlines())
-        n_cache = len((tmp / "cache.expected").read_text().splitlines())
-        assert n_jobs == n_cache == 52, f"expected 52 quartet catalogs, got {n_cache}/{n_jobs}"
-        print(f"[6/8] All 52 weighted quartet lists built in {time.monotonic() - t0:.1f}s.", flush=True)
+        assert n_jobs == len(cache_rows) == 52, f"expected 52 quartet catalogs, got {len(cache_rows)}/{n_jobs}"
+        total_quartets = sum(int(r[2]) for r in cache_rows)
+        assert total_quartets == 256681, f"expected 256681 quartets, got {total_quartets}"
+        print(f"[6/8] All 52 weighted quartet lists ({total_quartets} quartets) built in {time.monotonic() - t0:.1f}s.", flush=True)
 
-        # Compare all 133 plane classes and verify every six-term lift fails.
+        # Compare all 133 non-rank-3 plane classes and verify every six-term lift fails (hist[3] == 0).
         t0 = time.monotonic()
         _run([str(stage_planes), "six", str(jobs)], cwd=tmp,
              stdin_path=tmp / "panels.txt", stdout_path=tmp / "planes_search.expected")
-        rows = [line.split() for line in (tmp / "planes_search.expected").read_text().splitlines()]
+        rows = [line.split() for line in (tmp / "planes_search.expected").read_text().splitlines() if line.strip()]
         assert len(rows) == 133, f"expected 133 plane classes, got {len(rows)}"
         total_sols = sum(int(r[12]) for r in rows)
         total_s0 = sum(int(r[13]) for r in rows)
         total_s1 = sum(int(r[14]) for r in rows)
         total_s2 = sum(int(r[15]) for r in rows)
+        total_s3 = sum(int(r[16]) for r in rows)
+        assert total_s3 == 0, f"surviving unclassified lifts: {total_s3}"
+        assert (total_s0, total_s1, total_s2) == (1934, 97620, 10612), (
+            f"unexpected stage counts: {(total_s0, total_s1, total_s2)}"
+        )
         assert total_sols == total_s0 + total_s1 + total_s2 == 110166, (
             f"lift count mismatch: {total_sols} vs {total_s0}+{total_s1}+{total_s2}"
         )
         print(
             f"[7/8] All 133 plane classes verified ({total_sols} six-term lifts excluded: "
-            f"{total_s0} + {total_s1} + {total_s2}) in {time.monotonic() - t0:.1f}s.",
+            f"{total_s0} + {total_s1} + {total_s2}, survivors={total_s3}) in {time.monotonic() - t0:.1f}s.",
             flush=True,
         )
 

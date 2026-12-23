@@ -286,6 +286,8 @@ struct Triangles{
         return -1;
     }
     L completions(int a,int b,int c){
+        // Every matched quartet term is nonzero in both +q (sectors 0,1) and +r (sectors 0,2).
+        assert((a||b)&&(a||c));
         auto [it,ins]=fourth.try_emplace({a,b,c});
         if(!ins)return it->second;
         L &z=it->second;

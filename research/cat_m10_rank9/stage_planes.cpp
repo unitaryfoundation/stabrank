@@ -123,7 +123,7 @@ struct Test {
         ++histogram[n];
     }
 
-    void run_one(int w) {
+    long long run_one(int w) {
         int t = -P.restrict_p(shrink(w));
         assert(low.count(t));
         L kill, survive;
@@ -156,22 +156,30 @@ struct Test {
             u.set(bit(t));
             rec(rec, 0, 0, u);
         }
+        const array<int, 7> zero_hist = {0, 0, 0, 0, 0, 0, 0};
+        const array<int, 7> full_hist = {4096, 6144, 3840, 1280, 240, 24, 1};
+        assert(histogram == zero_hist || histogram == full_hist);
         long long total = accumulate(histogram.begin(), histogram.end(), 0LL);
         printf("%d %d %lu %lld %lld", p, w, low.size(), considered, total);
         for (int x : histogram) printf(" %d", x);
         puts("");
         fflush(stdout);
+        return total;
     }
 };
 
 void run() {
     int p, q, n, o, a, b;
     map<int, unique_ptr<Test>> T;
+    int n_reps = 0;
+    long long grand_total = 0;
     while (scanf("%d%d%d%d%d%d", &p, &q, &n, &o, &a, &b) == 6) {
         if (n != 5) continue;
         if (!T[p]) T[p] = make_unique<Test>(p);
-        T[p]->run_one(q);
+        grand_total += T[p]->run_one(q);
+        ++n_reps;
     }
+    assert(n_reps == 14 && grand_total == 109375);
 }
 }  // namespace local_mod
 
@@ -193,6 +201,7 @@ void run(int jobs) {
         if (n == 555) continue;
         panels.push_back({idx, p, q, r, s, n});
     }
+    assert(panels.size() == 133);
     // Preload Root and Action maps per distinct p.
     map<int, map<int, Action>> Amap;
     map<int, unique_ptr<Root>> Rmap;
@@ -239,7 +248,8 @@ void run(int jobs) {
                 os << pan.idx << " " << pan.p << " " << qq << " " << rr << " " << ss << " "
                    << pan.n << " " << st.matches << " " << st.closures << " " << st.triangles
                    << " " << st.poss << " " << st.candidates << " " << st.pairs << " "
-                   << st.solutions << " " << hist[0] << " " << hist[1] << " " << hist[2];
+                   << st.solutions << " " << hist[0] << " " << hist[1] << " " << hist[2]
+                   << " " << hist[3];
                 for (auto& [tp, m] : profiles) {
                     os << " ";
                     for (int x : tp) os << x;
@@ -251,7 +261,10 @@ void run(int jobs) {
         });
     }
     for (auto& w : workers) w.join();
-    for (auto& s : out) fputs(s.c_str(), stdout);
+    for (auto& s : out) {
+        assert(!s.empty());
+        fputs(s.c_str(), stdout);
+    }
 }
 }  // namespace six_mod
 
