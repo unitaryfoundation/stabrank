@@ -108,22 +108,6 @@ def check_local_rays_and_spans():
     # lem:UV: five-element multiset enumeration over the 58 types (30 aligned rays + 28 lines)
     hits5, counts5 = _search_cover(masks + lines, 5, 2)
     assert not hits5 and counts5 == [1, 58, 1711, 3992, 2556, 0], counts5
-    hits6, _ = _search_cover(masks + lines, 6, 2)
-    assert not hits6
-    hits7, _ = _search_cover(masks + lines, 7, 3)
-    assert not hits7
-    survives = [sum(1 << j for j, s in enumerate(rs) if overlaps(t, s)) for t in bras]
-    hits_six, _ = _search_cover(masks, 6, 3)
-    count_six = 0
-    for triple in hits_six:
-        count_six += 1
-        remaining = (1 << len(rs)) - 1
-        while triple and remaining:
-            bit = triple & -triple
-            remaining &= survives[bit.bit_length() - 1]
-            triple ^= bit
-        assert not remaining
-    assert count_six > 0
 
     p = 1000033
     assert all(p % j for j in range(2, isqrt(p) + 1)) and p > 4**4

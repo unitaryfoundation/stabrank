@@ -7,7 +7,7 @@ from itertools import combinations, permutations, product
 from math import prod
 from pathlib import Path
 
-from ccz_classes import dot
+from ccz_classes import canonical, dot, phase
 from ccz_orbits import f_cube
 
 
@@ -124,14 +124,34 @@ def run_extension_proof(classes, work_dir: Path):
         counts = tuple(sorted(sum(dot(x & m, z) for x, z, _ in group) for m in (7, 56, 448)))
         return values, counts
 
-    assert len({pair_type(g[1], g[2]) for g in real_groups.values()}) == 12
+    key_to_cid = {key: i for i, _, _, key in classes}
+    type_to_cid = {pair_type(g[1], g[2]): i for i, g in real_groups.items()}
+    assert len(type_to_cid) == 12
+
+    def to_canon_op(p):
+        x, z, s = p
+        xyz = tuple(((x >> i) & 7) + 8 * ((z >> i) & 7) for i in (0, 3, 6))
+        ph = sum(phase(b) for b in xyz)
+        assert ph % 2 == 0
+        return xyz + (s ^ ((ph // 2) & 1),)
+
+    @cache
+    def verified_pair_type(g, h):
+        """Return pair_type(g, h) and assert exact agreement with ccz_classes.canonical."""
+        assert not dot(g[0], g[1]) and not dot(h[0], h[1])
+        assert dot(g[0], h[1]) == dot(g[1], h[0])
+        pt = pair_type(g, h)
+        ck = canonical(to_canon_op(g), to_canon_op(h))
+        assert ck in key_to_cid and pt in type_to_cid
+        assert key_to_cid[ck] == type_to_cid[pt], (g, h, pt, key_to_cid[ck], type_to_cid[pt])
+        return pt
 
     # Primary non-circular phased separate-extension proof (handles complex 9-qubit terms)
     def compatible(g, k, allowed):
         h = k[0]
         if any(((h >> j) & 7) in (0, (g[0] >> j) & 7) for j in (0, 3, 6)):
             return True
-        return pair_type(g, (*k[:2], 1 ^ k[2])) in allowed
+        return verified_pair_type(g, (*k[:2], 1 ^ k[2])) in allowed
 
     @cache
     def translates_c(y):
