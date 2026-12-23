@@ -33,6 +33,23 @@ jobs:
         with:
           fetch-depth: 0
 
+      # The base of a pull request is the first parent of HEAD: the checkout
+      # leaves HEAD at GitHub's test merge of the pull request into the current
+      # tip of the base branch. pull_request.base.sha is not that tip. It can
+      # sit as far back as the commit the branch started from, and from there
+      # the diff below lists every bound merged since, and the staging step
+      # judges them with the schema and the verifier of that older commit.
+      - name: Find the base commit
+        id: base
+        if: github.event_name == 'pull_request'
+        run: |
+          if ! git rev-parse -q --verify "HEAD^2" > /dev/null; then
+            echo "::error::HEAD is not the test merge of the pull request, so the base commit cannot be read from it"
+            exit 1
+          fi
+          echo "sha=$(git rev-parse "HEAD^1")" >> "$GITHUB_OUTPUT"
+          echo "base: $(git rev-parse "HEAD^1")"
+
       # Only what the pull request or the push touched. Re-verifying the
       # whole board on every submission would spend the budget on bounds
       # nobody changed, and on a push to main it did exactly that: the full
@@ -47,7 +64,7 @@ jobs:
       - name: Collect changed submissions
         id: changed
         env:
-          BASE: ${{ github.event.pull_request.base.sha }}
+          BASE: ${{ steps.base.outputs.sha }}
           BEFORE: ${{ github.event.before }}
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then
@@ -97,7 +114,7 @@ jobs:
       - name: Stage base-branch checks against submitted data
         if: github.event_name == 'pull_request'
         env:
-          BASE: ${{ github.event.pull_request.base.sha }}
+          BASE: ${{ steps.base.outputs.sha }}
           SAME_REPO: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
         run: |
           head=$(git rev-parse HEAD)

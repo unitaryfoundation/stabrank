@@ -31,18 +31,29 @@ jobs:
       # verifier, so a pull request cannot relax the rule that judges it. The
       # fallback to the pull request's own copy only matters for the pull
       # request that introduces the check.
+      #
+      # The base commit is the first parent of HEAD. The checkout leaves HEAD
+      # at GitHub's test merge of the pull request into the current tip of the
+      # base branch, and that tip is the merge's first parent.
+      # pull_request.base.sha is not that tip: it can sit as far back as the
+      # commit the branch started from, and a diff from there to the test merge
+      # counts every file merged to the base branch since.
       - name: Check the footprint
         if: ${{ !contains(github.event.pull_request.labels.*.name, 'footprint-approved') }}
-        env:
-          BASE: ${{ github.event.pull_request.base.sha }}
         run: |
+          if ! git rev-parse -q --verify "HEAD^2" > /dev/null; then
+            echo "::error::HEAD is not the test merge of the pull request, so the base commit cannot be read from it"
+            exit 1
+          fi
+          base=$(git rev-parse "HEAD^1")
+          echo "base: $base"
           script="$RUNNER_TEMP/submission_footprint.py"
-          if git cat-file -e "$BASE:verify_challenge/submission_footprint.py" 2>/dev/null; then
-            git show "$BASE:verify_challenge/submission_footprint.py" > "$script"
+          if git cat-file -e "$base:verify_challenge/submission_footprint.py" 2>/dev/null; then
+            git show "$base:verify_challenge/submission_footprint.py" > "$script"
           else
             cp verify_challenge/submission_footprint.py "$script"
           fi
-          python3 "$script" "$BASE" HEAD
+          python3 "$script" "$base" HEAD
 
       # Only someone with triage rights can apply a label, so a contributor
       # cannot exempt their own pull request.
