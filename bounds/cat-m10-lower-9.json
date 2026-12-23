@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1",
+  "orbit": "cat",
+  "m": 10,
+  "direction": "lower",
+  "rank": 9,
+  "certificate": {
+    "script": "verify_challenge/cert_cat_m10_rank9.py",
+    "expect": "CERTIFIED chi(cat_10) >= 9",
+    "exact": true,
+    "budget_s": 3600
+  },
+  "provenance": {
+    "author": "Dev D. Goyal",
+    "date": "2026-12-13",
+    "github": [
+      "dvgyl"
+    ],
+    "reference": "https://doi.org/10.5281/zenodo.25143695; research/cat_m10_rank9/proof.md",
+    "method": "Exact Pauli-census, four-term quartet catalog, and plane-lift exhaustion over Z[i] excluding eight-term decompositions of |cat_10>.",
+    "compute": {
+      "cpu_hours": 1.5,
+      "wall_clock_hours": 0.085,
+      "hardware": "Apple M5 Max, 18 cores (full exact replay ~5 min on an idle 18-core host)"
+    }
+  },
+  "notes": "Settles chi(cat_10) = 9 together with bounds/cat-m10-upper-9.json, showing that the contracted cat-state exponent log_2(chi(cat_10))/(10-2) = log_2(3)/4 cannot be improved at ten qubits. Uses chi(cat_8) >= 6 from bounds/cat-m8-lower-6.json. Every remaining finite step is rebuilt and asserted from scratch over Z and Z[i] with no floating-point margins and no stored inputs: six-site optimal triples and Appendix B facts 1-3 on all 48 rays, all 43,940 seven-qubit unshared Gram determinants over Z[i] and mod 65537, real Gram exclusion with direct checks on all 24 six-qubit lifting targets, Bell-projector and exact Pauli census across all 2,800 commuting-pair orbits (27,756 signed orbits, 549,745,328,160 pairs; eligible multiplicities 1,028,160 and 46,468,800), four-term classification with triple bounds on all 123 six-qubit and 297 seven-qubit candidates, unshared exclusion on all 88 rejected six-qubit targets, both directions of the local rank-3 equivalence and 109,375 local assignments across 14 outcomes, all 52 weighted quartet catalogs (256,681 quartets), and exact lift exclusion of all 110,166 six-term sums across 133 plane classes (1,934 + 97,620 + 10,612; 0 survivors)."
+}
