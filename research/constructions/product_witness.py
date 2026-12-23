@@ -18,13 +18,14 @@ themselves below that bound lands below it too, and the notes say so; the
 site does not count that as a beaten exponent.
 
 Usage (from the repository root):
-    uv run --extra challenge python research/constructions/product_witness.py ORBIT M1 M2 [M3 ...] [--date YYYY-MM-DD]
+    uv run --extra challenge python research/constructions/product_witness.py ORBIT M1 M2 [M3 ...] [--date YYYY-MM-DD] [--hardware TEXT]
 reads, for each Mi, the smallest-rank witness-bearing bounds/ORBIT-m{Mi}-upper-*.json
 or, when the stored decomposition lists under data/ hold a smaller rank (the
 m <= 3 cells of N, H3, and T3 are Lean or literature entries without a
 witness), data/ORBIT_m{Mi}_rank*.json with coefficients fitted exactly, and
 writes bounds/ORBIT-m{sum Mi}-upper-{prod ranks}.json. The date defaults to
-today.
+today. --hardware sets provenance.compute.hardware, which otherwise names the
+laptop the first product witnesses were built on.
 """
 
 from __future__ import annotations
@@ -126,6 +127,11 @@ def main(argv):
         i = argv.index("--date")
         date = argv[i + 1]
         argv = argv[:i] + argv[i + 2:]
+    hardware = "Apple silicon laptop, one core; direct construction, no search"
+    if "--hardware" in argv:
+        i = argv.index("--hardware")
+        hardware = argv[i + 1]
+        argv = argv[:i] + argv[i + 2:]
     orbit = argv[1]
     ms = [int(a) for a in argv[2:]]
     p = ORBIT_P[orbit]
@@ -164,7 +170,7 @@ def main(argv):
             "date": date,
             "github": ["vprusso"],
             "compute": {"cpu_hours": 0.001, "wall_clock_hours": 0.001, "runs": 1,
-                        "hardware": "Apple silicon laptop, one core; direct construction, no search"},
+                        "hardware": hardware},
         },
         "notes": (
             f"Tensor product of the exact decompositions {sources}: "
