@@ -1,7 +1,7 @@
 {
  "generated_from": "bounds/",
- "head": "7ec6db7ed3e6b87b2d997b1d269e4e9e89ad9376",
- "generated": "2026-12-07",
+ "head": "0c9d0ab0d26560d38bf1ec13207396404a57cf4b",
+ "generated": "2026-12-23",
  "since": "2026-09-15",
  "exponents": [
   {
@@ -26,15 +26,15 @@
    "published_txt": "log\u20834/3",
    "reference": "labib2026stabilizer",
    "best": {
-    "gamma": 0.4191806548578769,
+    "gamma": 0.4077324383928644,
     "tier": "lean",
-    "m": 5,
-    "rank": 10,
-    "slug": "N-m5-upper-10",
-    "date": "2026-10-16"
+    "m": 8,
+    "rank": 36,
+    "slug": "N-m8-upper-36",
+    "date": "2026-12-04"
    },
    "verdict": "beats",
-   "gap": -0.001439180856428024
+   "gap": -0.012887397321440563
   },
   {
    "orbit": "H3",
@@ -131,6 +131,15 @@
    },
    "verdict": "beats",
    "gap": -0.20751874963942196
+  },
+  {
+   "orbit": "CCZ",
+   "published": 1.0,
+   "published_txt": "log\u20822",
+   "reference": null,
+   "best": null,
+   "verdict": "open",
+   "gap": null
   },
   {
    "orbit": "T5",
@@ -500,7 +509,14 @@
     "board_date": "2026-12-07",
     "moved_since": true
    },
-   "upper": null,
+   "upper": {
+    "rank": 36,
+    "tier": "lean",
+    "slug": "N-m8-upper-36",
+    "date": "2026-12-04",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
    "settled": false,
    "moved_since": true
   },
@@ -530,7 +546,14 @@
     "board_date": "2026-12-07",
     "moved_since": true
    },
-   "upper": null,
+   "upper": {
+    "rank": 92,
+    "tier": "lean",
+    "slug": "N-m10-upper-92",
+    "date": "2026-12-04",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
    "settled": false,
    "moved_since": true
   },
@@ -663,6 +686,66 @@
     "board_date": "2026-09-23",
     "moved_since": true
    },
+   "settled": false,
+   "moved_since": true
+  },
+  {
+   "orbit": "H3",
+   "m": 7,
+   "lower": {
+    "rank": 7,
+    "tier": "verified",
+    "slug": "H3-m7-lower-7",
+    "date": "2026-12-05",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
+   "upper": null,
+   "settled": false,
+   "moved_since": true
+  },
+  {
+   "orbit": "H3",
+   "m": 8,
+   "lower": {
+    "rank": 7,
+    "tier": "verified",
+    "slug": "H3-m8-lower-7",
+    "date": "2026-12-05",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
+   "upper": null,
+   "settled": false,
+   "moved_since": true
+  },
+  {
+   "orbit": "H3",
+   "m": 9,
+   "lower": {
+    "rank": 8,
+    "tier": "verified",
+    "slug": "H3-m9-lower-8",
+    "date": "2026-12-05",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
+   "upper": null,
+   "settled": false,
+   "moved_since": true
+  },
+  {
+   "orbit": "H3",
+   "m": 10,
+   "lower": {
+    "rank": 9,
+    "tier": "verified",
+    "slug": "H3-m10-lower-9",
+    "date": "2026-12-05",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
+   "upper": null,
    "settled": false,
    "moved_since": true
   },
@@ -1566,11 +1649,11 @@
    "orbit": "CS",
    "m": 3,
    "lower": {
-    "rank": 5,
+    "rank": 6,
     "tier": "verified",
-    "slug": "CS-m3-lower-5",
-    "date": "2026-11-06",
-    "board_date": "2026-11-15",
+    "slug": "CS-m3-lower-6",
+    "date": "2026-11-30",
+    "board_date": "2026-12-23",
     "moved_since": true
    },
    "upper": {
@@ -1581,7 +1664,7 @@
     "board_date": "2026-10-21",
     "moved_since": true
    },
-   "settled": false,
+   "settled": true,
    "moved_since": true
   },
   {
@@ -2655,6 +2738,70 @@
    "cpu_hours_per_solution": 0.001,
    "bounds": [
     "H3-m6-upper-16"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "H3",
+   "m": 7,
+   "rank": 7,
+   "runs": 2,
+   "log_runs": 0,
+   "cpu_hours": 0.009,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.009,
+   "bounds": [
+    "H3-m7-lower-7"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "H3",
+   "m": 8,
+   "rank": 7,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "H3-m8-lower-7"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "H3",
+   "m": 9,
+   "rank": 8,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "H3-m9-lower-8"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "H3",
+   "m": 10,
+   "rank": 9,
+   "runs": 0,
+   "log_runs": 0,
+   "cpu_hours": 0.0,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.0,
+   "bounds": [
+    "H3-m10-lower-9"
    ],
    "board": [
     "verified"
@@ -4259,13 +4406,14 @@
    "orbit": "CS",
    "m": 3,
    "rank": 6,
-   "runs": 1,
+   "runs": 17,
    "log_runs": 0,
    "cpu_hours": 0.001,
-   "solutions": 1,
-   "cpu_hours_per_solution": 0.001,
+   "solutions": 2,
+   "cpu_hours_per_solution": 0.0005,
    "bounds": [
-    "CS-m3-upper-6"
+    "CS-m3-upper-6",
+    "CS-m3-lower-6"
    ],
    "board": [
     "verified"
@@ -5065,31 +5213,40 @@
    "cum_discoveries": 215
   },
   {
+   "date": "2026-11-30",
+   "seeded": false,
+   "cpu_hours": 0.0,
+   "discoveries": 1,
+   "median_declared": 0.0,
+   "cum_cpu_hours": 8295.382811111112,
+   "cum_discoveries": 216
+  },
+  {
    "date": "2026-12-01",
    "seeded": false,
    "cpu_hours": 0.0,
    "discoveries": 4,
    "median_declared": 0.0,
    "cum_cpu_hours": 8295.382811111112,
-   "cum_discoveries": 219
+   "cum_discoveries": 220
   },
   {
    "date": "2026-12-04",
    "seeded": false,
    "cpu_hours": 0.22590000000000002,
-   "discoveries": 11,
+   "discoveries": 13,
    "median_declared": 0.0,
    "cum_cpu_hours": 8295.608711111112,
-   "cum_discoveries": 230
+   "cum_discoveries": 233
   },
   {
    "date": "2026-12-05",
    "seeded": false,
-   "cpu_hours": 0.8,
-   "discoveries": 10,
-   "median_declared": 0.12,
-   "cum_cpu_hours": 8296.408711111111,
-   "cum_discoveries": 240
+   "cpu_hours": 0.8089999999999999,
+   "discoveries": 14,
+   "median_declared": 0.0445,
+   "cum_cpu_hours": 8296.417711111111,
+   "cum_discoveries": 247
   }
  ],
  "bounds": [
@@ -5349,6 +5506,47 @@
    }
   },
   {
+   "slug": "CS-m3-lower-6",
+   "file": "bounds/CS-m3-lower-6.json",
+   "orbit": "CS",
+   "m": 3,
+   "direction": "lower",
+   "rank": 6,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-11-30",
+   "author": "Yuchen Liu",
+   "reference": "Yuchen Liu (2026), The exact stabilizer rank of three controlled-S magic states. https://github.com/xiaoxiaoy0819/cs-stabilizer-rank/releases/tag/cs3-2026-12-01 . English proof: research/cs_cube_lower_six/README.md.",
+   "method": "Pauli postselection, affine stabilizer census, exact Gram constraints and finite-field incidence certificates",
+   "pull_request": 208,
+   "merge_commit": "625f00822cb06f6f345d6a096c6e601a2b4e9120",
+   "merge_date": "2026-12-23",
+   "added_commit": "469be5e2e806e9e7ea630eedab5bd8fb9d1c6276",
+   "added_date": "2026-12-01",
+   "added_subject": "Raise the three-copy controlled-S stabilizer-rank lower bound to six",
+   "receipt": "certs/CS-m3-lower-6.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_cs_cube_lower_six.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "gpu_hours": 0,
+    "wall_clock_hours": 6.54,
+    "runs": 16,
+    "hardware": "Apple silicon (arm64), macOS, local CPU for search and replay; remote model inference.",
+    "llm": [
+     {
+      "model": "gpt-6.2-astra",
+      "role": "Recorded model of unattended Codex research sessions. Codex developed the reductions and certificate under the author's direction."
+     }
+    ]
+   }
+  },
+  {
    "slug": "CS-m3-upper-6",
    "file": "bounds/CS-m3-upper-6.json",
    "orbit": "CS",
@@ -5599,6 +5797,43 @@
     "wall_clock_hours": 0.001,
     "runs": 1,
     "hardware": "Apple silicon laptop, one core; direct construction, no search"
+   }
+  },
+  {
+   "slug": "H3-m10-lower-9",
+   "file": "bounds/H3-m10-lower-9.json",
+   "orbit": "H3",
+   "m": 10,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "reference": "research/h3_bell_moments/proof.md",
+   "method": "Iterated three-copy qutrit Bell contraction and disjoint-matching Galois second-moment Gram bound (m=4 -> m=7 -> m=10).",
+   "pull_request": 222,
+   "merge_commit": "f90516fd7957ca89cfd17fc797af4de44ef99dfa",
+   "merge_date": "2026-12-23",
+   "added_commit": "b13ec2f90ee7ae25feb649e91b585b3680c6fde4",
+   "added_date": "2026-12-05",
+   "added_subject": "H3 m = 7..10: exact verified lower bounds (7, 7, 8, 9) via three-copy qutrit Bell contraction",
+   "receipt": "certs/H3-m10-lower-9.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_h3_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+     }
+    ]
    }
   },
   {
@@ -6188,6 +6423,121 @@
    }
   },
   {
+   "slug": "H3-m7-lower-7",
+   "file": "bounds/H3-m7-lower-7.json",
+   "orbit": "H3",
+   "m": 7,
+   "direction": "lower",
+   "rank": 7,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "reference": "research/h3_bell_moments/proof.md",
+   "method": "Three-copy qutrit Bell contraction over Z[omega_3], exhaustive F_3^6 coisotropic exclusion of (A x A) U (B x B) weight-2 checks, and disjoint-matching Galois second-moment Gram bound from replayed chi(H3^4) >= 5.",
+   "pull_request": 222,
+   "merge_commit": "f90516fd7957ca89cfd17fc797af4de44ef99dfa",
+   "merge_date": "2026-12-23",
+   "added_commit": "b13ec2f90ee7ae25feb649e91b585b3680c6fde4",
+   "added_date": "2026-12-05",
+   "added_subject": "H3 m = 7..10: exact verified lower bounds (7, 7, 8, 9) via three-copy qutrit Bell contraction",
+   "receipt": "certs/H3-m7-lower-7.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_h3_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.009,
+    "wall_clock_hours": 0.009,
+    "runs": 2,
+    "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "H3-m8-lower-7",
+   "file": "bounds/H3-m8-lower-7.json",
+   "orbit": "H3",
+   "m": 8,
+   "direction": "lower",
+   "rank": 7,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "reference": "research/h3_bell_moments/proof.md",
+   "method": "Three-copy qutrit Bell contraction and disjoint-matching Galois second-moment Gram bound from replayed chi(H3^4) >= 5 (and projection from m=7).",
+   "pull_request": 222,
+   "merge_commit": "f90516fd7957ca89cfd17fc797af4de44ef99dfa",
+   "merge_date": "2026-12-23",
+   "added_commit": "b13ec2f90ee7ae25feb649e91b585b3680c6fde4",
+   "added_date": "2026-12-05",
+   "added_subject": "H3 m = 7..10: exact verified lower bounds (7, 7, 8, 9) via three-copy qutrit Bell contraction",
+   "receipt": "certs/H3-m8-lower-7.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_h3_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "H3-m9-lower-8",
+   "file": "bounds/H3-m9-lower-8.json",
+   "orbit": "H3",
+   "m": 9,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-05",
+   "author": "Xo1otl",
+   "reference": "research/h3_bell_moments/proof.md",
+   "method": "Iterated three-copy qutrit Bell contraction and disjoint-matching Galois second-moment Gram bound (m=3 -> m=6 -> m=9).",
+   "pull_request": 222,
+   "merge_commit": "f90516fd7957ca89cfd17fc797af4de44ef99dfa",
+   "merge_date": "2026-12-23",
+   "added_commit": "b13ec2f90ee7ae25feb649e91b585b3680c6fde4",
+   "added_date": "2026-12-05",
+   "added_subject": "H3 m = 7..10: exact verified lower bounds (7, 7, 8, 9) via three-copy qutrit Bell contraction",
+   "receipt": "certs/H3-m9-lower-8.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_h3_bell_moments.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "llm": [
+     {
+      "model": "gemini-3-pro",
+      "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+     }
+    ]
+   }
+  },
+  {
    "slug": "N-m1-lower-2",
    "file": "bounds/N-m1-lower-2.json",
    "orbit": "N",
@@ -6288,6 +6638,36 @@
      }
     ]
    }
+  },
+  {
+   "slug": "N-m10-upper-92",
+   "file": "bounds/N-m10-upper-92.json",
+   "orbit": "N",
+   "m": 10,
+   "direction": "upper",
+   "rank": 92,
+   "tier": "lean",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Aditya Reddy Pullagurla (Lean 4 formalization: Chris Hunt)",
+   "reference": "doi:10.5281/zenodo.24829791; Lean 4 & R(t,s) note: doi:10.5281/zenodo.24994447",
+   "method": "deduplicated F_3 phase averaging over single-qutrit product stabilizers (R(3,1) = 92)",
+   "pull_request": 228,
+   "merge_commit": "7d5c36df82fc02927e817b29c30b7ef6e95d4fa8",
+   "merge_date": "2026-12-23",
+   "added_commit": "ecd2ab2f2985a3ea3e3568d20cc610ef3057d9b8",
+   "added_date": "2026-12-08",
+   "added_subject": "Add Lean 4 proof and bounds for Norrell m=8 (<=36), m=10 (<=92), and R(t,s) family",
+   "receipt": null,
+   "receipt_matches": null,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": "LeanProofs.NorrellProductFamily",
+   "lean_theorem": "norrell_m10_stabRankP_le_92",
+   "lean_receipt": "certs/lean-LeanProofs-NorrellProductFamily.json",
+   "lean_receipt_ok": true,
+   "compute": null
   },
   {
    "slug": "N-m2-lower-3",
@@ -6997,6 +7377,36 @@
      }
     ]
    }
+  },
+  {
+   "slug": "N-m8-upper-36",
+   "file": "bounds/N-m8-upper-36.json",
+   "orbit": "N",
+   "m": 8,
+   "direction": "upper",
+   "rank": 36,
+   "tier": "lean",
+   "ok": true,
+   "date": "2026-12-04",
+   "author": "Aditya Reddy Pullagurla (Lean 4 formalization: Chris Hunt)",
+   "reference": "doi:10.5281/zenodo.24829791; Lean 4 & R(t,s) note: doi:10.5281/zenodo.24994447",
+   "method": "deduplicated F_3 phase averaging over single-qutrit product stabilizers (R(2,2) = 36)",
+   "pull_request": 228,
+   "merge_commit": "7d5c36df82fc02927e817b29c30b7ef6e95d4fa8",
+   "merge_date": "2026-12-23",
+   "added_commit": "ecd2ab2f2985a3ea3e3568d20cc610ef3057d9b8",
+   "added_date": "2026-12-08",
+   "added_subject": "Add Lean 4 proof and bounds for Norrell m=8 (<=36), m=10 (<=92), and R(t,s) family",
+   "receipt": null,
+   "receipt_matches": null,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": "LeanProofs.NorrellProductFamily",
+   "lean_theorem": "norrell_m8_stabRankP_le_36",
+   "lean_receipt": "certs/lean-LeanProofs-NorrellProductFamily.json",
+   "lean_receipt_ok": true,
+   "compute": null
   },
   {
    "slug": "N-m9-lower-8",
