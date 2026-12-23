@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "orbit": "qubit_H",
+  "m": 10,
+  "direction": "lower",
+  "rank": 11,
+  "certificate": {
+    "script": "verify_challenge/cert_qubit_h_m10_rank11.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(qubit_H^10) >= 11",
+    "budget_s": 3600
+  },
+  "provenance": {
+    "author": "Terra Colvin, Jr.",
+    "github": [
+      "zentraed"
+    ],
+    "date": "2026-12-23",
+    "reference": "bounds/qubit_H-m8-lower-9.json, research/h7_h9_bell/proof.md (Jonas Helsen)",
+    "method": "Apply Jonas Helsen's Bell contraction and Gram estimate to the strengthened 8-copy lower bound of nine.",
+    "compute": {
+      "llm": [
+        {
+          "model": "OpenAI Codex",
+          "role": "Assisted with the certificate, proof and checks."
+        }
+      ]
+    }
+  },
+  "notes": "The certificate replays bounds/qubit_H-m8-lower-9.json and checks the Bell identities and spectral inequality with exact arithmetic. For ten independent terms the conjugate plane has total mass at most one because the minimum interior squared eigenvalue is 0. The Gram estimate forces strictly more than one, with squared gap 23/32. See research/h10_rank11/proof.md."
+}
