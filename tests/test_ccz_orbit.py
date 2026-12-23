@@ -9,6 +9,7 @@ import sys
 import pytest
 
 jsonschema = pytest.importorskip("jsonschema")
+pytest.importorskip("latex2mathml")
 sp = pytest.importorskip("sympy")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -104,3 +105,19 @@ def test_ccz_site_constants():
         site.ORB_TEX_NAME,
     ):
         assert "CCZ" in table
+
+
+def test_serial_join():
+    assert site._serial_join([]) == ""
+    assert site._serial_join(["T₅"]) == "T₅"
+    assert site._serial_join(["CS", "T₅"]) == "CS and T₅"
+    assert site._serial_join(["CS", "CCZ", "T₅"]) == "CS, CCZ, and T₅"
+    unpub = [site.ORBIT_LABEL[ob] for ob in site.ORBIT_ORDER if ob in site.UNPUBLISHED]
+    assert ", and " in site._serial_join(unpub)
+
+
+def test_ccz_local_clifford_group_raises():
+    import rank_exclusion
+
+    with pytest.raises(ValueError, match="three-qubit Clifford group"):
+        rank_exclusion.local_clifford_group("CCZ")

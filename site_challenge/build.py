@@ -50,6 +50,17 @@ import latex2mathml.converter as _l2m
 _MCACHE = {}
 
 
+def _serial_join(items):
+    """Join names in English prose using the serial comma for three or more."""
+    if not items:
+        return ""
+    if len(items) == 1:
+        return items[0]
+    if len(items) == 2:
+        return f"{items[0]} and {items[1]}"
+    return ", ".join(items[:-1]) + ", and " + items[-1]
+
+
 def _lines(tex):
     """ORBIT_TEX entries are one string or a tuple of display lines."""
     return tex if isinstance(tex, (list, tuple)) else (tex,)
@@ -1488,8 +1499,7 @@ def build(no_verify=False, jobs=None):
     # ---- exponent table
     o.append("<h2>Exponents</h2>")
     unpub = [ORBIT_LABEL[ob] for ob in ORBIT_ORDER if ob in UNPUBLISHED]
-    unpub_str = (", ".join(unpub[:-1]) + " and " + unpub[-1]
-                 if len(unpub) > 1 else (unpub[0] if unpub else ""))
+    unpub_str = _serial_join(unpub)
     o.append("<p class=h2sub>Every &gamma; below is published"
              + (", except for " + unpub_str + ", where no exponent has been "
                 "published for the orbit and the single-copy product bound stands in"
