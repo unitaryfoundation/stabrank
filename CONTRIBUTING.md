@@ -269,7 +269,7 @@ Bounds that match rather than beat the literature are still worth submitting, be
 
 ## Tips
 
-- Cap is `m <= 10`, set by the verification budget rather than by the mathematics; the qubit cells at `m = 10` verify in seconds, and a qutrit witness of that size would not. A ququint bound is capped at `m <= 5` by `validate_bounds.py` (5^6 amplitudes exceed the budget), a CS bound at `m <= 4` (two qubits per copy, 4^m amplitudes), and a CCZ bound at `m <= 3` (three qubits per copy, 8^m amplitudes).
+- Cap is `m <= 12` for the single-qubit orbits and the cat family and `m <= 10` for the qutrit orbits, set by the verification budget rather than by the mathematics. A ququint bound is capped at `m <= 5` by `validate_bounds.py` (5^6 amplitudes exceed the budget), a CS bound at `m <= 4` (two qubits per copy, 4^m amplitudes), and a CCZ bound at `m <= 3` (three qubits per copy, 8^m amplitudes).
 - `make build` rebuilds `docs/`, and `serve` hosts it at `http://localhost:8765/` so links and rendered math behave as deployed.
 - Verification results are cached in `certs/` against the content hash of the whole submission file, so any edit re-verifies it, including one that only touches `notes`. Expect a rebuild to spend the budget again after a typo fix.
 - The verifier escalates from symbolic to 60-digit numeric with a tolerance of `1e-45` when sympy cannot decide that a cyclotomic expression vanishes. If your coefficients defeat both, say so in `notes` rather than loosening the check.
