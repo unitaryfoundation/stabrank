@@ -6,8 +6,10 @@ import json
 import os
 import sys
 
-import jsonschema
-import sympy as sp
+import pytest
+
+jsonschema = pytest.importorskip("jsonschema")
+sp = pytest.importorskip("sympy")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "verify_challenge"))
