@@ -1,6 +1,6 @@
 {
  "generated_from": "bounds/",
- "head": "0c9d0ab0d26560d38bf1ec13207396404a57cf4b",
+ "head": "eb0794bf2a027e4f4286f95998f81f7d3e19de9a",
  "generated": "2026-12-23",
  "since": "2026-09-15",
  "exponents": [
@@ -137,9 +137,16 @@
    "published": 1.0,
    "published_txt": "log\u20822",
    "reference": null,
-   "best": null,
-   "verdict": "open",
-   "gap": null
+   "best": {
+    "gamma": 1.0,
+    "tier": "verified",
+    "m": 1,
+    "rank": 2,
+    "slug": "CCZ-m1-upper-2",
+    "date": "2026-12-13"
+   },
+   "verdict": "matches",
+   "gap": 0.0
   },
   {
    "orbit": "T5",
@@ -1077,11 +1084,11 @@
    "orbit": "qubit_H",
    "m": 7,
    "lower": {
-    "rank": 8,
+    "rank": 9,
     "tier": "verified",
-    "slug": "qubit_H-m7-lower-8",
-    "date": "2026-11-25",
-    "board_date": "2026-11-26",
+    "slug": "qubit_H-m7-lower-9",
+    "date": "2026-12-13",
+    "board_date": "2026-12-23",
     "moved_since": true
    },
    "upper": {
@@ -1092,7 +1099,7 @@
     "board_date": "2026-09-21",
     "moved_since": true
    },
-   "settled": false,
+   "settled": true,
    "moved_since": true
   },
   {
@@ -1690,6 +1697,65 @@
    "moved_since": true
   },
   {
+   "orbit": "CCZ",
+   "m": 1,
+   "lower": {
+    "rank": 2,
+    "tier": "verified",
+    "slug": "CCZ-m1-lower-2",
+    "date": "2026-12-13",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
+   "upper": {
+    "rank": 2,
+    "tier": "verified",
+    "slug": "CCZ-m1-upper-2",
+    "date": "2026-12-13",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
+   "settled": true,
+   "moved_since": true
+  },
+  {
+   "orbit": "CCZ",
+   "m": 2,
+   "lower": {
+    "rank": 4,
+    "tier": "verified",
+    "slug": "CCZ-m2-lower-4",
+    "date": "2026-12-13",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
+   "upper": {
+    "rank": 4,
+    "tier": "verified",
+    "slug": "CCZ-m2-upper-4",
+    "date": "2026-12-13",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
+   "settled": true,
+   "moved_since": true
+  },
+  {
+   "orbit": "CCZ",
+   "m": 3,
+   "lower": null,
+   "upper": {
+    "rank": 8,
+    "tier": "verified",
+    "slug": "CCZ-m3-upper-8",
+    "date": "2026-12-13",
+    "board_date": "2026-12-23",
+    "moved_since": true
+   },
+   "settled": false,
+   "moved_since": true
+  },
+  {
    "orbit": "T5",
    "m": 1,
    "lower": {
@@ -1979,11 +2045,11 @@
    "orbit": "cat",
    "m": 10,
    "lower": {
-    "rank": 8,
+    "rank": 9,
     "tier": "verified",
-    "slug": "cat-m10-lower-8",
-    "date": "2026-12-04",
-    "board_date": "2026-12-04",
+    "slug": "cat-m10-lower-9",
+    "date": "2026-12-13",
+    "board_date": "2026-12-23",
     "moved_since": true
    },
    "upper": {
@@ -1994,7 +2060,7 @@
     "board_date": "2026-11-15",
     "moved_since": true
    },
-   "settled": false,
+   "settled": true,
    "moved_since": true
   }
  ],
@@ -3341,13 +3407,15 @@
    "runs": 1,
    "log_runs": 0,
    "cpu_hours": 0.01,
-   "solutions": 1,
-   "cpu_hours_per_solution": 0.01,
+   "solutions": 2,
+   "cpu_hours_per_solution": 0.005,
    "bounds": [
-    "qubit_H-m7-upper-9"
+    "qubit_H-m7-upper-9",
+    "qubit_H-m7-lower-9"
    ],
    "board": [
-    "lean"
+    "lean",
+    "verified"
    ]
   },
   {
@@ -4468,6 +4536,56 @@
    ]
   },
   {
+   "orbit": "CCZ",
+   "m": 1,
+   "rank": 2,
+   "runs": 2,
+   "log_runs": 0,
+   "cpu_hours": 0.003,
+   "solutions": 2,
+   "cpu_hours_per_solution": 0.0015,
+   "bounds": [
+    "CCZ-m1-lower-2",
+    "CCZ-m1-upper-2"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "CCZ",
+   "m": 2,
+   "rank": 4,
+   "runs": 2,
+   "log_runs": 0,
+   "cpu_hours": 0.003,
+   "solutions": 2,
+   "cpu_hours_per_solution": 0.0015,
+   "bounds": [
+    "CCZ-m2-lower-4",
+    "CCZ-m2-upper-4"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "CCZ",
+   "m": 3,
+   "rank": 8,
+   "runs": 1,
+   "log_runs": 0,
+   "cpu_hours": 0.001,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.001,
+   "bounds": [
+    "CCZ-m3-upper-8"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
    "orbit": "T5",
    "m": 1,
    "rank": 3,
@@ -4891,11 +5009,12 @@
    "rank": 9,
    "runs": 2,
    "log_runs": 0,
-   "cpu_hours": 0.05,
-   "solutions": 1,
-   "cpu_hours_per_solution": 0.05,
+   "cpu_hours": 1.55,
+   "solutions": 2,
+   "cpu_hours_per_solution": 0.775,
    "bounds": [
-    "cat-m10-upper-9"
+    "cat-m10-upper-9",
+    "cat-m10-lower-9"
    ],
    "board": [
     "verified"
@@ -5247,9 +5366,193 @@
    "median_declared": 0.0445,
    "cum_cpu_hours": 8296.417711111111,
    "cum_discoveries": 247
+  },
+  {
+   "date": "2026-12-13",
+   "seeded": false,
+   "cpu_hours": 1.507,
+   "discoveries": 7,
+   "median_declared": 0.001,
+   "cum_cpu_hours": 8297.92471111111,
+   "cum_discoveries": 254
   }
  ],
  "bounds": [
+  {
+   "slug": "CCZ-m1-lower-2",
+   "file": "bounds/CCZ-m1-lower-2.json",
+   "orbit": "CCZ",
+   "m": 1,
+   "direction": "lower",
+   "rank": 2,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m1_m2_lower/proof.md",
+   "method": "Exact enumeration over all 1,080 three-qubit stabilizer rays over Z[i] confirming |CCZ> is not a stabilizer state.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "9bc5f3f17f789dfc77ee4efdbc48ac4ebb073a22",
+   "added_date": "2026-12-23",
+   "added_subject": "Add exact CCZ bounds for m=1, m=2 (chi=2, 4) and upper bound for m=3 (chi<=8) (#235)",
+   "receipt": "certs/CCZ-m1-lower-2.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_ccz_m1_m2_lower.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.002,
+    "wall_clock_hours": 0.002,
+    "runs": 1,
+    "hardware": "Apple M5 Max, 1 core (exact Python certificate runs in < 2s)"
+   }
+  },
+  {
+   "slug": "CCZ-m1-upper-2",
+   "file": "bounds/CCZ-m1-upper-2.json",
+   "orbit": "CCZ",
+   "m": 1,
+   "direction": "upper",
+   "rank": 2,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "reference": "https://doi.org/10.5281/zenodo.25143695",
+   "method": "Direct construction |CCZ> = |+++> - 2^(-1/2)|111> (exact symbolic witness).",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "9bc5f3f17f789dfc77ee4efdbc48ac4ebb073a22",
+   "added_date": "2026-12-23",
+   "added_subject": "Add exact CCZ bounds for m=1, m=2 (chi=2, 4) and upper bound for m=3 (chi<=8) (#235)",
+   "receipt": "certs/CCZ-m1-upper-2.json",
+   "receipt_matches": true,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "Direct algebraic construction, no search"
+   }
+  },
+  {
+   "slug": "CCZ-m2-lower-4",
+   "file": "bounds/CCZ-m2-lower-4.json",
+   "orbit": "CCZ",
+   "m": 2,
+   "direction": "lower",
+   "rank": 4,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m1_m2_lower/proof.md",
+   "method": "Exact local Clifford symmetry reduction (1,344 maps, 16 classes covering 7,840 cross-block Paulis) and opposite-branch check count over Z[i].",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "9bc5f3f17f789dfc77ee4efdbc48ac4ebb073a22",
+   "added_date": "2026-12-23",
+   "added_subject": "Add exact CCZ bounds for m=1, m=2 (chi=2, 4) and upper bound for m=3 (chi<=8) (#235)",
+   "receipt": "certs/CCZ-m2-lower-4.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_ccz_m1_m2_lower.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.002,
+    "wall_clock_hours": 0.002,
+    "runs": 1,
+    "hardware": "Apple M5 Max, 1 core (exact Python certificate runs in < 2s)"
+   }
+  },
+  {
+   "slug": "CCZ-m2-upper-4",
+   "file": "bounds/CCZ-m2-upper-4.json",
+   "orbit": "CCZ",
+   "m": 2,
+   "direction": "upper",
+   "rank": 4,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "reference": "https://doi.org/10.5281/zenodo.25143695",
+   "method": "Tensor square of |CCZ> = |+++> - 2^(-1/2)|111> (exact symbolic witness).",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "9bc5f3f17f789dfc77ee4efdbc48ac4ebb073a22",
+   "added_date": "2026-12-23",
+   "added_subject": "Add exact CCZ bounds for m=1, m=2 (chi=2, 4) and upper bound for m=3 (chi<=8) (#235)",
+   "receipt": "certs/CCZ-m2-upper-4.json",
+   "receipt_matches": true,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "Direct algebraic construction, no search"
+   }
+  },
+  {
+   "slug": "CCZ-m3-upper-8",
+   "file": "bounds/CCZ-m3-upper-8.json",
+   "orbit": "CCZ",
+   "m": 3,
+   "direction": "upper",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "reference": "https://doi.org/10.5281/zenodo.25143695",
+   "method": "Tensor cube of |CCZ> = |+++> - 2^(-1/2)|111> (exact symbolic witness).",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "9bc5f3f17f789dfc77ee4efdbc48ac4ebb073a22",
+   "added_date": "2026-12-23",
+   "added_subject": "Add exact CCZ bounds for m=1, m=2 (chi=2, 4) and upper bound for m=3 (chi<=8) (#235)",
+   "receipt": "certs/CCZ-m3-upper-8.json",
+   "receipt_matches": true,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "Direct algebraic construction, no search"
+   }
+  },
   {
    "slug": "CS-m1-lower-2",
    "file": "bounds/CS-m1-lower-2.json",
@@ -9704,6 +10007,40 @@
    }
   },
   {
+   "slug": "cat-m10-lower-9",
+   "file": "bounds/cat-m10-lower-9.json",
+   "orbit": "cat",
+   "m": 10,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "reference": "https://doi.org/10.5281/zenodo.25143695; research/cat_m10_rank9/proof.md",
+   "method": "Exact Pauli-census, four-term quartet catalog, and plane-lift exhaustion over Z[i] excluding eight-term decompositions of |cat_10>.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "e37e5af97a3bfeeb8d29c39fc1fc77901e43ba63",
+   "added_date": "2026-12-23",
+   "added_subject": "Add verified lower bound chi(cat_10) >= 9 (#232)",
+   "receipt": "certs/cat-m10-lower-9.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_cat_m10_rank9.py",
+   "certificate_budget_s": 3600,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 1.5,
+    "wall_clock_hours": 0.085,
+    "hardware": "Apple M5 Max, 18 cores (full exact replay ~5 min on an idle 18-core host)"
+   }
+  },
+  {
    "slug": "cat-m10-upper-9",
    "file": "bounds/cat-m10-upper-9.json",
    "orbit": "cat",
@@ -11472,6 +11809,44 @@
      {
       "model": "OpenAI Codex",
       "role": "Assisted with the lower-bound argument, implementation and independent checks."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "qubit_H-m7-lower-9",
+   "file": "bounds/qubit_H-m7-lower-9.json",
+   "orbit": "qubit_H",
+   "m": 7,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "date": "2026-12-13",
+   "author": "Terra Colvin, Jr.",
+   "reference": "research/h7_rank9/proof.md",
+   "method": "Parity Gram lower bound (H >= 10) vs. exact two-slice joins of the complete five-copy six-term dictionary and physical Z-check lifts (H <= 9).",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "eb0794bf2a027e4f4286f95998f81f7d3e19de9a",
+   "added_date": "2026-12-23",
+   "added_subject": "Add verified lower bound chi(qubit_H^7) >= 9 (#230)",
+   "receipt": "certs/qubit_H-m7-lower-9.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_h_m7_rank9.py",
+   "certificate_budget_s": 3600,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "hardware": "Apple Silicon (arm64)",
+    "llm": [
+     {
+      "model": "OpenAI Codex",
+      "role": "Assisted with the proof argument, C++/Python kernels, and verification."
      }
     ]
    }
