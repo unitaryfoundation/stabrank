@@ -6507,6 +6507,183 @@
    },
    "budget_s": null,
    "attested": null
+  },
+  {
+   "slug": "CCZ-m1-lower-2",
+   "orbit": "CCZ",
+   "m": 1,
+   "direction": "lower",
+   "rank": 2,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "github": [
+    "dvgyl"
+   ],
+   "method": "Exact enumeration over all 1,080 three-qubit stabilizer rays over Z[i] confirming |CCZ> is not a stabilizer state.",
+   "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m1_m2_lower/proof.md",
+   "compute": {
+    "cpu_hours": 0.002,
+    "wall_clock_hours": 0.002,
+    "runs": 1,
+    "hardware": "Apple M5 Max, 1 core (exact Python certificate runs in < 2s)"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "CCZ-m1-upper-2",
+   "orbit": "CCZ",
+   "m": 1,
+   "direction": "upper",
+   "rank": 2,
+   "tier": "verified",
+   "ok": true,
+   "gamma": 1.0,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "github": [
+    "dvgyl"
+   ],
+   "method": "Direct construction |CCZ> = |+++> - 2^(-1/2)|111> (exact symbolic witness).",
+   "reference": "https://doi.org/10.5281/zenodo.25143695",
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "Direct algebraic construction, no search"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "CCZ-m2-lower-4",
+   "orbit": "CCZ",
+   "m": 2,
+   "direction": "lower",
+   "rank": 4,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "github": [
+    "dvgyl"
+   ],
+   "method": "Exact local Clifford symmetry reduction (1,344 maps, 16 classes covering 7,840 cross-block Paulis) and opposite-branch check count over Z[i].",
+   "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m1_m2_lower/proof.md",
+   "compute": {
+    "cpu_hours": 0.002,
+    "wall_clock_hours": 0.002,
+    "runs": 1,
+    "hardware": "Apple M5 Max, 1 core (exact Python certificate runs in < 2s)"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "CCZ-m2-upper-4",
+   "orbit": "CCZ",
+   "m": 2,
+   "direction": "upper",
+   "rank": 4,
+   "tier": "verified",
+   "ok": true,
+   "gamma": 1.0,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "github": [
+    "dvgyl"
+   ],
+   "method": "Tensor square of |CCZ> = |+++> - 2^(-1/2)|111> (exact symbolic witness).",
+   "reference": "https://doi.org/10.5281/zenodo.25143695",
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "Direct algebraic construction, no search"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "CCZ-m3-upper-8",
+   "orbit": "CCZ",
+   "m": 3,
+   "direction": "upper",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "gamma": 1.0,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "github": [
+    "dvgyl"
+   ],
+   "method": "Tensor cube of |CCZ> = |+++> - 2^(-1/2)|111> (exact symbolic witness).",
+   "reference": "https://doi.org/10.5281/zenodo.25143695",
+   "compute": {
+    "cpu_hours": 0.001,
+    "wall_clock_hours": 0.001,
+    "runs": 1,
+    "hardware": "Direct algebraic construction, no search"
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "cat-m10-lower-9",
+   "orbit": "cat",
+   "m": 10,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "github": [
+    "dvgyl"
+   ],
+   "method": "Exact Pauli-census, four-term quartet catalog, and plane-lift exhaustion over Z[i] excluding eight-term decompositions of |cat_10>.",
+   "reference": "https://doi.org/10.5281/zenodo.25143695; research/cat_m10_rank9/proof.md",
+   "compute": {
+    "cpu_hours": 1.5,
+    "wall_clock_hours": 0.085,
+    "hardware": "Apple M5 Max, 18 cores (full exact replay ~5 min on an idle 18-core host)"
+   },
+   "budget_s": 3600,
+   "attested": null
+  },
+  {
+   "slug": "qubit_H-m7-lower-9",
+   "orbit": "qubit_H",
+   "m": 7,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-13",
+   "author": "Terra Colvin, Jr.",
+   "github": [
+    "zentraed"
+   ],
+   "method": "Parity Gram lower bound (H >= 10) vs. exact two-slice joins of the complete five-copy six-term dictionary and physical Z-check lifts (H <= 9).",
+   "reference": "research/h7_rank9/proof.md",
+   "compute": {
+    "hardware": "Apple Silicon (arm64)",
+    "llm": [
+     {
+      "model": "OpenAI Codex",
+      "role": "Assisted with the proof argument, C++/Python kernels, and verification."
+     }
+    ]
+   },
+   "budget_s": 3600,
+   "attested": null
   }
  ]
 }
