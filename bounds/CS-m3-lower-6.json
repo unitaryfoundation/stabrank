@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1",
+  "orbit": "CS",
+  "m": 3,
+  "rank": 6,
+  "direction": "lower",
+  "certificate": {
+    "script": "verify_challenge/cert_cs_cube_lower_six.py",
+    "expect": "CERTIFIED chi(CS^3) >= 6",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Yuchen Liu",
+    "reference": "Yuchen Liu (2026), The exact stabilizer rank of three controlled-S magic states. https://github.com/xiaoxiaoy0819/cs-stabilizer-rank/releases/tag/cs3-2026-12-01 . English proof: research/cs_cube_lower_six/README.md.",
+    "method": "Pauli postselection, affine stabilizer census, exact Gram constraints and finite-field incidence certificates",
+    "date": "2026-11-30",
+    "compute": {
+      "gpu_hours": 0,
+      "wall_clock_hours": 6.54,
+      "runs": 16,
+      "hardware": "Apple silicon (arm64), macOS, local CPU for search and replay; remote model inference.",
+      "llm": [
+        {
+          "model": "gpt-6.2-astra",
+          "role": "Recorded model of unattended Codex research sessions. Codex developed the reductions and certificate under the author's direction."
+        }
+      ]
+    },
+    "github": [
+      "xiaoxiaoy0819"
+    ]
+  },
+  "notes": "The complete proof is in research/cs_cube_lower_six/README.md. The run regenerates the affine census, both anchor lists, all 13187 ordered pair classes, the 16 optimal two-copy triples, the 54-outcome continuation tests, the nine reference-target rank checks, 541728 physical signed subgroups, 13186 checked pair exclusions and the exceptional pair sieve. The supplied subgroup generators and Clifford cuts are witness choices: the verifier computes their action on the target and checks every required exclusion. The Gaussian-minor argument in the proof lifts the modular rank tests to arbitrary complex coefficients. Discovery ran across 16 recorded research attempts including 10 unsuccessful ones. Aggregate discovery CPU core-hours were not metered. The upper witness is bounds/CS-m3-upper-6.json."
+}

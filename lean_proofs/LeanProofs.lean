@@ -71,3 +71,4 @@ import LeanProofs.H3M5StabRank
 import LeanProofs.NorrellM1StabRank
 import LeanProofs.NorrellM5StabRank
 import LeanProofs.M1Lower
+import LeanProofs.NorrellProductFamily
