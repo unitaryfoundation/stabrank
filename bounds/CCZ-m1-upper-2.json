@@ -1,0 +1,89 @@
+{
+  "schema_version": "0.1",
+  "orbit": "CCZ",
+  "m": 1,
+  "direction": "upper",
+  "rank": 2,
+  "witness": {
+    "terms": [
+      {
+        "k": 3,
+        "x0": [
+          0,
+          0,
+          0
+        ],
+        "W": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "Q": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "l": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "k": 0,
+        "x0": [
+          1,
+          1,
+          1
+        ],
+        "W": [],
+        "Q": [],
+        "l": []
+      }
+    ],
+    "coeffs": [
+      "1",
+      "-1/sqrt(2)"
+    ]
+  },
+  "provenance": {
+    "author": "Dev D. Goyal",
+    "date": "2026-12-13",
+    "github": [
+      "dvgyl"
+    ],
+    "reference": "https://doi.org/10.5281/zenodo.25143695",
+    "method": "Direct construction |CCZ> = |+++> - 2^(-1/2)|111> (exact symbolic witness).",
+    "compute": {
+      "cpu_hours": 0.001,
+      "wall_clock_hours": 0.001,
+      "runs": 1,
+      "hardware": "Direct algebraic construction, no search"
+    }
+  },
+  "notes": "Exact two-term stabilizer decomposition |CCZ> = |+++> - 2^(-1/2)|111> (verified symbolically). Combined with the exact rank-1 exclusion in bounds/CCZ-m1-lower-2.json, this settles chi(|CCZ>) = 2 (product baseline gamma = log_2(2) = 1)."
+}

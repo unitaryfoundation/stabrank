@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1",
+  "orbit": "CCZ",
+  "m": 1,
+  "direction": "lower",
+  "rank": 2,
+  "certificate": {
+    "script": "verify_challenge/cert_ccz_m1_m2_lower.py",
+    "expect": "CERTIFIED chi(CCZ^1) >= 2",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Dev D. Goyal",
+    "date": "2026-12-13",
+    "github": [
+      "dvgyl"
+    ],
+    "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m1_m2_lower/proof.md",
+    "method": "Exact enumeration over all 1,080 three-qubit stabilizer rays over Z[i] confirming |CCZ> is not a stabilizer state.",
+    "compute": {
+      "cpu_hours": 0.002,
+      "wall_clock_hours": 0.002,
+      "runs": 1,
+      "hardware": "Apple M5 Max, 1 core (exact Python certificate runs in < 2s)"
+    }
+  },
+  "notes": "Settles chi(|CCZ>) = 2 together with bounds/CCZ-m1-upper-2.json. Enumerates all 1,080 three-qubit stabilizer rays explicitly over Z[i] from the affine-support and quadratic-phase parametrization (8 + 112 + 448 + 512 = 1,080), verifies none is proportional to |CCZ>, and checks as positive controls that |+++> has rank 1 and that all 15 exact two-term decompositions of |CCZ> are recovered. Exact throughout with no floating-point margins and no stored data."
+}
