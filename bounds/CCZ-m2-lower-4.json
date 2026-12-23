@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1",
+  "orbit": "CCZ",
+  "m": 2,
+  "direction": "lower",
+  "rank": 4,
+  "certificate": {
+    "script": "verify_challenge/cert_ccz_m1_m2_lower.py",
+    "expect": "CERTIFIED chi(CCZ^2) >= 4",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Dev D. Goyal",
+    "date": "2026-12-13",
+    "github": [
+      "dvgyl"
+    ],
+    "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m1_m2_lower/proof.md",
+    "method": "Exact local Clifford symmetry reduction (1,344 maps, 16 classes covering 7,840 cross-block Paulis) and opposite-branch check count over Z[i].",
+    "compute": {
+      "cpu_hours": 0.002,
+      "wall_clock_hours": 0.002,
+      "runs": 1,
+      "hardware": "Apple M5 Max, 1 core (exact Python certificate runs in < 2s)"
+    }
+  },
+  "notes": "Settles chi(|CCZ>^2) = 4 together with bounds/CCZ-m2-upper-4.json. Directly verifies all 1,344 corrected affine Clifford symmetries fixing X^{ot 3}|CCZ>, reducing all 7,840 non-diagonal cross-block signed Paulis to 16 canonical representatives. Every representative leaves at most 21 < 31 valid five-qubit checks whose four-qubit opposite branch is zero or a stabilizer ray (cross-checked by both affine-quadratic phase and 16-eigenlabel tests), ruling out all 7,840 checks; the remaining >= 49 cross-block checks force a diagonal-only stabilizer group of order 64 (support size 1 per term), contradicting support size 64 with three terms. Exact throughout with no floating-point margins and no stored data."
+}
