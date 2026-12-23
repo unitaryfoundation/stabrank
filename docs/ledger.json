@@ -6609,6 +6609,30 @@
    "attested": null
   },
   {
+   "slug": "CCZ-m3-lower-8",
+   "orbit": "CCZ",
+   "m": 3,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2026-12-13",
+   "author": "Dev D. Goyal",
+   "github": [
+    "dvgyl"
+   ],
+   "method": "Exact cut-bound, 30-class Pauli-projection exhaustion, non-circular phased extension proof, and support-boundary analysis over Z and Z[i] excluding seven-term decompositions of |CCZ>^{ot 3}.",
+   "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m3_rank8/proof.md",
+   "compute": {
+    "cpu_hours": 1.15,
+    "wall_clock_hours": 0.3,
+    "hardware": "Apple M5 Max, 18 cores (full exact replay ~1.1 CPU-hours across all 5 stages; ~15-18 min on 18 threads or 4-vCPU CI)"
+   },
+   "budget_s": 3600,
+   "attested": null
+  },
+  {
    "slug": "CCZ-m3-upper-8",
    "orbit": "CCZ",
    "m": 3,
