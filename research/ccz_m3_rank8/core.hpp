@@ -1,4 +1,5 @@
 #pragma once
+#undef NDEBUG
 #include <algorithm>
 #include <array>
 #include <atomic>
@@ -635,7 +636,102 @@ inline int transform(int t, const Orbit& g, int u, int v) {
     return (a >> 2) + ((b >> 2) << 7) + (s << 14);
 }
 
-inline void makeorbits(int u, int v) {
+inline void verify_symmetry_maps(int u, int v) {
+    constexpr int D = 128, M = 16384;
+    auto cubic = [](int t) { return (!(t & 7)) ^ (!(t & 56)) ^ (!(t & 448)); };
+    int flip[2] = {73, 146};
+    int co[2] = {u, v};
+    auto result = measure<8>(measure<9>(cube(), 73, u & 511, u >> 9), 73, (v & 511) >> 1, v >> 9);
+    int decoded[512], rel[512];
+    array<C, D> direct{};
+    for (int j = 0; j < D; j++)
+        for (int b = 0; b < 4; b++) {
+            int t = j * 4, ph = 0;
+            for (int d = 0; d < 2; d++)
+                if ((b >> d) & 1) {
+                    ph += parity(flip[d] & co[d]) + 2 * ((co[d] >> 9) ^ 1 ^ parity(t & co[d]));
+                    t ^= flip[d];
+                }
+            assert((t & 3) == b);
+            decoded[t] = j;
+            rel[t] = ph & 3;
+            direct[j] = direct[j] + C{1, 0}.rot(2 * cubic(t) - ph);
+        }
+    assert(direct == result);
+
+    for (const auto& g : maps) {
+        int perm[3][8];
+        assert((1 << g.h[0]) + (1 << g.h[1]) + (1 << g.h[2]) == 7);
+        for (int k = 0; k < 3; k++) {
+            fill_n(perm[k], 8, -1);
+            for (int y = 0; y < 8; y++) {
+                int x = 0;
+                for (int d = 0; d < 3; d++) {
+                    int q = g.m[k][8 << d];
+                    assert(!(q & 7));
+                    x |= ((q >> 6) ^ parity(y & (q >> 3))) << d;
+                }
+                assert(perm[k][x] == -1);
+                perm[k][x] = y;
+            }
+            for (int p = 0; p < 64; p++) {
+                int q = g.m[k][p];
+                for (int x = 0; x < 8; x++) {
+                    int y = perm[k][x], a = x ^ (p & 7), b = y ^ (q & 7);
+                    assert(perm[k][a] == b);
+                    int phase1 = parity(p & (p >> 3) & 7) + 2 * (parity(x & (p >> 3)) ^ (!a) ^ (!b));
+                    int phase2 = parity(q & (q >> 3) & 7) + 2 * (parity(y & (q >> 3)) ^ (!x) ^ (!y) ^ (q >> 6));
+                    assert(phase1 == phase2);
+                }
+            }
+        }
+        int to[D], pow[D];
+        bool used[D]{};
+        for (int r = 0; r < 4; r++)
+            for (int x = r; x < 512; x += 4) {
+                int y = 0;
+                for (int k = 0; k < 3; k++) y |= perm[k][(x >> (3 * g.h[k])) & 7] << (3 * k);
+                int j = decoded[x], p = (rel[x] + 2 * (cubic(x) ^ cubic(y)) - rel[y]) & 3;
+                if (!(x & 3)) {
+                    to[j] = decoded[y];
+                    pow[j] = p;
+                    assert(!used[to[j]]);
+                    used[to[j]] = true;
+                } else {
+                    assert(to[j] == decoded[y] && pow[j] == p);
+                }
+            }
+        // Verify the induced decoded unitary fixes the target vector w.
+        for (int j = 0; j < D; j++) assert(result[j].rot(pow[j]) == result[to[j]]);
+        int basis[14];
+        for (int r = 0; r < 14; r++) {
+            int p = 1 << r;
+            int q = basis[r] = transform(p, g, u, v);
+            assert(q >= 0 && q < 2 * M);
+            for (int x = 0; x < D; x++) {
+                int y = to[x], a = x ^ (p & 127), b = y ^ (q & 127);
+                assert(to[a] == b);
+                int phase1 = pow[a] + 2 * parity(x & (p >> 7));
+                int phase2 = pow[x] + parity(q & (q >> 7) & 127) + 2 * (parity(y & (q >> 7)) ^ (q >> 14));
+                assert(((phase1 - phase2) & 3) == 0);
+            }
+        }
+        int lab[M]{}, exp[M]{};
+        for (int t = 1; t < M; t++) {
+            int k = bit_width(unsigned(t)) - 1;
+            int p = t ^ (1 << k), b = basis[k];
+            lab[t] = lab[p] ^ (b & (M - 1));
+            exp[t] = (exp[p] + parity(b & (b >> 7) & 127) + 2 * ((b >> 14) ^ parity((lab[p] >> 7) & b))) & 3;
+            int val = (exp[t] + parity((t >> 7) & t) - parity((lab[t] >> 7) & lab[t])) & 3;
+            assert(!(val & 1));
+            int q = lab[t] + (val >> 1) * M;
+            assert(transform(t, g, u, v) == q);
+            assert(transform(t + M, g, u, v) == (q ^ M));
+        }
+    }
+}
+
+inline void makeorbits(int u, int v, bool verify = true) {
     iota(roots, roots + 32768, 0);
     maps.clear();
     ifstream in("sym_" + to_string(u) + "_" + to_string(v) + ".bin", ios::binary);
@@ -643,6 +739,7 @@ inline void makeorbits(int u, int v) {
     Orbit o;
     while (in.read((char*)&o, sizeof(o))) maps.push_back(o);
     assert(!maps.empty() && in.eof());
+    if (verify) verify_symmetry_maps(u, v);
     for (int t = 1; t < 32768; t++) {
         if (!(t % 16384) || uf_root(t) != t) continue;
         for (const auto& g : maps) {

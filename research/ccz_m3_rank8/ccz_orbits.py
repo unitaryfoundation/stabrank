@@ -74,58 +74,27 @@ def check_real_ray(x):
     assert all(i.bit_count() <= 2 or not z for i, z in enumerate(bits))
 
 
-def prepare_class28_input(all28_path: Path, test28_path: Path):
-    """Verify class 28 unique 5-column span and write test28.in."""
-    a = read_span_rays(all28_path)
-    assert len(a) == 5
-    t = projected_target(200, 194, 0, 0)
-    for r in a:
-        check_real_ray(r)
-    c = _solve_exact(a, t)
-    assert c == [-1, -1, -1, -1, -8]
-    assert all(sum(c[j] * a[j][k] for j in range(5)) == t[k] for k in range(128))
-    with test28_path.open("w") as out:
-        for r in reversed(a[:4]):
-            assert all(r)
-            print(*[-v for v in r], file=out)
-        for i, j in ((0, 1), (1, 0), (1, 1), (0, 0)):
-            print(*projected_target(200, 194, i, j), file=out)
-
-
-def prepare_class5_input(all5_path: Path, test5_path: Path):
-    """Verify class 5 unique 5-column span and write test5.in."""
-    a = read_span_rays(all5_path)
-    assert len(a) == 5
-    assert _solve_exact(a, projected_target(0, 72, 0, 1)) == [-2, -2, -1, -1, -8]
-    for x in a:
+def verify_class5_and_28_exact_spans(all5_path: Path, all28_path: Path):
+    """Verify the unique exact 5-column real spans for classes 5 and 28 over Q."""
+    a5 = read_span_rays(all5_path)
+    assert len(a5) == 5
+    for x in a5:
         check_real_ray(x)
-    assert [sum(z != 0 for z in x) for x in a] == [32, 32, 128, 128, 1]
+    assert [sum(z != 0 for z in x) for x in a5] == [32, 32, 128, 128, 1]
+    t5 = projected_target(0, 72, 0, 1)
+    c5 = _solve_exact(a5, t5)
+    assert c5 == [-2, -2, -1, -1, -8]
+    assert all(sum(c5[j] * a5[j][k] for j in range(5)) == t5[k] for k in range(128))
 
-    def translates(x):
-        seen = set()
-        for h in range(128):
-            v = [x[j ^ h] for j in range(128)]
-            support = tuple(i for i, t in enumerate(v) if t)
-            if support in seen:
-                continue
-            seen.add(support)
-            variants = sorted(
-                {
-                    tuple(y * (-1) ** ((i & z).bit_count() + s) for i, y in enumerate(v))
-                    for z in range(128)
-                    for s in range(2)
-                }
-            )
-            assert len(variants) == 2 * len(support)
-            yield variants
-
-    with test5_path.open("w") as out:
-        for x in a[:4]:
-            for sub in translates(x):
-                for r in sub:
-                    print(*r, file=out)
-        for i, j in ((0, 0), (1, 1), (1, 0), (0, 1)):
-            print(*projected_target(0, 72, i, j), file=out)
+    a28 = read_span_rays(all28_path)
+    assert len(a28) == 5
+    for r in a28:
+        check_real_ray(r)
+    assert [sum(z != 0 for z in x) for x in a28] == [128, 128, 128, 128, 1]
+    t28 = projected_target(200, 194, 0, 0)
+    c28 = _solve_exact(a28, t28)
+    assert c28 == [-1, -1, -1, -1, -8]
+    assert all(sum(c28[j] * a28[j][k] for j in range(5)) == t28[k] for k in range(128))
 
 
 # --- Symmetry orbit reduction (from orbits.py) ---

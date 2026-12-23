@@ -280,17 +280,43 @@ void run_odd_batch(int threads) {
             });
         }
         for (auto& th : pool) th.join();
+        assert(!bad.load());
         cout << "class " << id << " odd representatives " << reps.size()
              << " possible " << bad.load() << endl;
         assert(bad.load() == 0);
     }
+}
+
+void run_dump_cube() {
+    auto f = cube();
+    for (int i = 0; i < 512; ++i) {
+        assert(f[i].b == 0 && (f[i].a == 1 || f[i].a == -1));
+        cout << f[i].a << (i + 1 == 512 ? '\n' : ' ');
+    }
+}
+
+void run_verify_sym_all() {
+    int id, u, v;
+    long long total_maps = 0;
+    int n_classes = 0;
+    while (cin >> id >> u >> v) {
+        assert(id == n_classes++);
+        makeorbits(u, v, true);
+        total_maps += maps.size();
+    }
+    assert(n_classes == 30 && total_maps == 6384);
+    cout << "Verified " << total_maps << " Clifford symmetry maps across " << n_classes << " classes." << endl;
 }
 }  // namespace
 
 int main(int argc, char** argv) {
     assert(argc >= 2);
     string mode = argv[1];
-    if (mode == "lower") {
+    if (mode == "dump_cube") {
+        run_dump_cube();
+    } else if (mode == "verify_sym") {
+        run_verify_sym_all();
+    } else if (mode == "lower") {
         run_lower(argc >= 3 ? stoi(argv[2]) : 1);
     } else if (mode == "lower28") {
         run_lower28(argc >= 3 ? stoi(argv[2]) : 1);

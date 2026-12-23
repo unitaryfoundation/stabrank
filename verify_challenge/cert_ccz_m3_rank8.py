@@ -13,7 +13,6 @@ research/ccz_m3_rank8/proof.md for the self-contained proof and stage map.
 
 from __future__ import annotations
 
-from collections import defaultdict
 import os
 from pathlib import Path
 import shutil
@@ -36,15 +35,50 @@ import ccz_final  # noqa: E402
 import ccz_orbits  # noqa: E402
 
 
-def _check_target_matches_challenge():
-    """Confirm X^{ot 9}|CCZ>^{ot 3} matches the integer cube vector at all 512 entries."""
+# Expected per-class results of the 26-class seven-qubit projection search:
+# cid -> (orbits, allowed, rays, max_support, target_support, outcome)
+EXPECTED_26_CLASSES = {
+    0: (196, 2299, 150, 128, 92, "span_excluded"),
+    2: (1302, 2007, 128, 1, 104, "cover_excluded"),
+    3: (1092, 2026, 280, 4, 88, "cover_excluded"),
+    4: (734, 1742, 128, 1, 88, "cover_excluded"),
+    5: (1280, 9192, 1187, 128, 80, "candidate"),
+    7: (1253, 1757, 128, 1, 104, "cover_excluded"),
+    8: (2378, 1939, 260, 4, 88, "cover_excluded"),
+    9: (1253, 1741, 128, 1, 104, "cover_excluded"),
+    10: (3110, 2206, 160, 4, 96, "cover_excluded"),
+    11: (1076, 4838, 162, 128, 84, "span_excluded"),
+    13: (2898, 2245, 160, 4, 96, "cover_excluded"),
+    14: (516, 8436, 387, 128, 80, "span_excluded"),
+    15: (1802, 1855, 128, 1, 104, "cover_excluded"),
+    16: (1778, 2028, 264, 4, 88, "cover_excluded"),
+    17: (1040, 2074, 160, 4, 96, "cover_excluded"),
+    18: (938, 2128, 160, 4, 96, "cover_excluded"),
+    19: (1802, 3490, 136, 128, 84, "span_excluded"),
+    21: (3398, 2351, 416, 4, 96, "cover_excluded"),
+    22: (3398, 2348, 416, 4, 96, "cover_excluded"),
+    23: (4382, 2315, 288, 4, 96, "cover_excluded"),
+    24: (2390, 7952, 296, 128, 80, "span_excluded"),
+    25: (348, 1937, 128, 1, 104, "cover_excluded"),
+    26: (295, 1922, 280, 4, 88, "cover_excluded"),
+    27: (2322, 2290, 160, 4, 96, "cover_excluded"),
+    28: (802, 8274, 610, 128, 80, "candidate"),
+    29: (968, 2428, 160, 4, 96, "cover_excluded"),
+}
+
+
+def _check_target_matches_challenge(stage_joint_bin: Path, cwd: Path):
+    """Confirm C++ cube() and Python f_cube() both equal 16*sqrt(2)*X^{ot 9}|CCZ>^{ot 3}."""
     target = target_vector("CCZ", 3)
     assert len(target) == 512
+    cpp_vals = list(map(int, _capture([stage_joint_bin, "dump_cube"], cwd=cwd).split()))
+    assert len(cpp_vals) == 512
     scale = sp.Integer(16) * sp.sqrt(2)
     for i in range(512):
-        expected = (-1) ** sum(((i >> s) & 7) == 0 for s in (0, 3, 6))
+        py_val = ccz_orbits.f_cube(i)
+        assert cpp_vals[i] == py_val, f"C++ cube() != Python f_cube() at i={i}"
         actual = sp.simplify(scale * target[i ^ 511])
-        assert actual == expected, f"CCZ^3 amplitude mismatch at i={i}: {actual} != {expected}"
+        assert actual == cpp_vals[i], f"CCZ^3 amplitude mismatch at i={i}: {actual} != {cpp_vals[i]}"
 
 
 def _pick_cxx() -> str:
@@ -74,25 +108,63 @@ def _capture(cmd, cwd: Path, stdin_text: str | None = None) -> str:
     return proc.stdout
 
 
+def _parse_proof_batch(proof_out: str):
+    """Parse stage_joint proof_batch output and return per-class records."""
+    records = {}
+    current_id = None
+    for line in proof_out.splitlines():
+        if line.startswith("case "):
+            parts = line.split()
+            cid = int(parts[1])
+            orbits = int(parts[6])
+            allowed = int(parts[8])
+            rays = int(parts[10])
+            idx_target = parts.index("target")
+            size_tokens = parts[12:idx_target]
+            max_supp = max(int(tok.split("x")[0]) for tok in size_tokens)
+            target_supp = int(parts[idx_target + 1])
+            if line.endswith(" cover excluded"):
+                assert 5 * max_supp < target_supp
+                records[cid] = (orbits, allowed, rays, max_supp, target_supp, "cover_excluded")
+                current_id = None
+            else:
+                assert 5 * max_supp >= target_supp
+                records[cid] = [orbits, allowed, rays, max_supp, target_supp, None]
+                current_id = cid
+        elif line == "Sparse span excluded.":
+            assert current_id is not None
+            records[current_id][5] = "span_excluded"
+            records[current_id] = tuple(records[current_id])
+            current_id = None
+        elif line == "Candidate spans require direct verification.":
+            assert current_id is not None
+            records[current_id][5] = "candidate"
+            records[current_id] = tuple(records[current_id])
+            current_id = None
+    assert current_id is None
+    return records
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run Python with assertions enabled.")
     t_start = time.monotonic()
     jobs = max(1, os.cpu_count() or 1)
 
-    _check_target_matches_challenge()
-    print(f"[0/5] Challenge target X^{{ot 9}}|CCZ>^{{ot 3}} verified (jobs={jobs}).", flush=True)
-
     cxx = _pick_cxx()
     with tempfile.TemporaryDirectory(prefix="ccz3_cert_") as tmp_str:
         tmp = Path(tmp_str)
         bins = {}
-        for name in ("stage_cut", "stage_joint", "stage_real", "stage_ext"):
+        for name in ("stage_cut", "stage_joint", "stage_real"):
             out = tmp / name
             _compile(cxx, SRC_DIR / f"{name}.cpp", out, SRC_DIR)
             bins[name] = out
 
-        # Stage 1: Local classifications & cut bound (Section 8 + Appendix F)
+        # Stage 0: Verify C++ cube() and Python f_cube() against stabrank_verify.target_vector("CCZ", 3)
+        _check_target_matches_challenge(bins["stage_joint"], cwd=tmp)
+        print(f"[0/5] Challenge target X^{{ot 9}}|CCZ>^{{ot 3}} verified against C++ cube() (jobs={jobs}).", flush=True)
+
+        # Stage 1: Local classifications & cut bound (Proposition 1)
         t0 = time.monotonic()
         n_rays, n_aligned, span_shapes = ccz_cut.check_local_rays_and_spans()
         local_out = _capture([bins["stage_cut"], "local_blocks", jobs], cwd=tmp)
@@ -102,33 +174,40 @@ def main():
         raw_path.write_text(pairs_out)
         n_lifts, n_ent = ccz_cut.classify_four_term_lifts(raw_path)
         cats_out = _capture([bins["stage_cut"], "cats"], cwd=tmp).strip()
-        assert cats_out == "Four-term identities 39453 distinct scaled terms 27556", cats_out
+        cats_parts = cats_out.split()
+        assert cats_parts[:6] == ["Four-term", "identities", "39453", "distinct", "scaled", "terms"]
+        assert cats_parts[6] == "27556" and cats_parts[7:9] == ["product", "terms"]
+        n_prod_terms = int(cats_parts[9])
+        assert n_prod_terms == 900 and cats_parts[10:] == ["misaligned", "0"], cats_out
         n_prod_orbits, n_joint_tests = ccz_cut.run_cut_exclusions()
         print(
             f"[1/5] Cut bound verified in {time.monotonic() - t0:.1f}s "
-            f"({n_rays} rays, {n_aligned} aligned, spans={span_shapes}, 44 CCC/CCO/COO excluded, "
-            f"{n_lifts} lifts -> {n_ent} entangled / 39453 total 4-term identities, "
+            f"({n_rays} rays, {n_aligned} aligned, lem:UV 5-element exact, spans={span_shapes}, "
+            f"44 CCC/CCO/COO rank>=6, 9 pairs jobs hit/lifts asserted, {n_lifts} lifts -> {n_ent} entangled / "
+            f"39453 total 4-term identities ({n_prod_terms} product terms, 0 misaligned), "
             f"{n_prod_orbits} product-cut orbits + {n_joint_tests} joint line tests -> 0 survivors).",
             flush=True,
         )
 
-        # Stage 2: Field, 30 classes, symmetries, dependent flips, boundary lemma (Sections 6, 7, 10)
+        # Stage 2: 30 classes, 6,384 Clifford symmetry verification, dependent flips, boundary lemma
         t0 = time.monotonic()
-        ccz_classes.run_field_checks()
         classes = ccz_classes.generate_classes()
         assert len(classes) == 30
         n_joint_orbits, n_indep_outcomes = ccz_classes.run_cover_counts_patterns()
         n_flats = ccz_classes.run_dependent_and_boundary()
         for _, u, v, _ in classes:
             ccz_classes.write_sym_bin(u, v, tmp / f"sym_{u}_{v}.bin")
+        sym_in = "".join(f"{i} {u} {v}\n" for i, u, v, _ in classes)
+        sym_out = _capture([bins["stage_joint"], "verify_sym"], cwd=tmp, stdin_text=sym_in).strip()
+        assert sym_out == "Verified 6384 Clifford symmetry maps across 30 classes.", sym_out
         print(
-            f"[2/5] Structural & symmetry checks verified in {time.monotonic() - t0:.1f}s "
+            f"[2/5] Structural, symmetry & boundary checks verified in {time.monotonic() - t0:.1f}s "
             f"({n_joint_orbits} joint orbits, 30 independent classes = {n_indep_outcomes} outcomes, "
-            f"{n_flats} affine flats of F_2^6).",
+            f"6384 Clifford symmetries verified, {n_flats} affine flats of F_2^6).",
             flush=True,
         )
 
-        # Stage 3: Joint 7-qubit rank >= 5 lower bounds & initial 26-class exclusion (Section 9.1)
+        # Stage 3: Joint 7-qubit rank >= 5 lower bounds & initial 26-class exclusion
         t0 = time.monotonic()
         seven_ids = (0, 1, 5, 6, 12, 20, 28)
         lower_in = "".join(f"{i} {classes[i][1]} {classes[i][2]}\n" for i in seven_ids)
@@ -156,55 +235,21 @@ def main():
             for i in proof_ids
         )
         proof_out = _capture([bins["stage_joint"], "proof_batch", jobs], cwd=tmp, stdin_text=proof_in)
-        seen_cases = set()
-        excluded_24 = 0
-        cand_5_28 = 0
-        for line in proof_out.splitlines():
-            if line.startswith("case "):
-                cid = int(line.split()[1])
-                seen_cases.add(cid)
-                if line.endswith(" cover excluded"):
-                    assert cid not in (5, 28)
-                    excluded_24 += 1
-            elif line == "Sparse span excluded.":
-                excluded_24 += 1
-            elif line == "Candidate spans require direct verification.":
-                cand_5_28 += 1
-        assert seen_cases == set(proof_ids)
-        assert excluded_24 == 24 and cand_5_28 == 2
+        records = _parse_proof_batch(proof_out)
+        assert records == EXPECTED_26_CLASSES, records
+        n_cover = sum(v[5] == "cover_excluded" for v in records.values())
+        n_span = sum(v[5] == "span_excluded" for v in records.values())
+        n_cand = sum(v[5] == "candidate" for v in records.values())
+        assert (n_cover, n_span, n_cand) == (19, 5, 2)
 
-        ccz_orbits.prepare_class28_input(tmp / "all28.out", tmp / "test28.in")
-        ccz_orbits.prepare_class5_input(tmp / "all5.out", tmp / "test5.in")
-        check5_out = _capture(
-            [bins["stage_ext"], "check5"], cwd=tmp, stdin_text=(tmp / "test5.in").read_text()
-        ).splitlines()
-        assert len(check5_out) == 4
-        for d, line in enumerate(check5_out):
-            parts = line.split()
-            assert int(parts[0]) == d
-            matches = int(parts[-1])
-            if d < 3:
-                assert matches == 0
-            else:
-                assert matches == 902
-        for br in (0, 1, 3):
-            ext_out = _capture(
-                [bins["stage_ext"], "extension28", br], cwd=tmp, stdin_text=(tmp / "test28.in").read_text()
-            ).splitlines()
-            mask15 = [ln for ln in ext_out if ln.startswith("mask 15 ")]
-            assert len(mask15) == 1
-            m15_parts = mask15[0].split()
-            if br < 2:
-                assert int(m15_parts[-1]) == 0 and int(m15_parts[4]) == 6371348
-            else:
-                assert int(m15_parts[-1]) == 1283
+        ccz_orbits.verify_class5_and_28_exact_spans(tmp / "all5.out", tmp / "all28.out")
         print(
-            f"[3/5] 26-class projection & classes 5/28 obstructions verified in {time.monotonic() - t0:.1f}s "
-            f"(7 rank>=5 lower bounds, 24 excluded directly, classes 5 & 28 excluded on opposite branches).",
+            f"[3/5] 26-class projection & exact 5/28 spans verified in {time.monotonic() - t0:.1f}s "
+            f"(7 rank>=5 lower bounds; 19 cover-excluded + 5 span-excluded + 2 candidate orbits in classes 5 & 28).",
             flush=True,
         )
 
-        # Stage 4: Real-class odd exclusion, 6-qubit branch exhaustion, lifts & residuals (Section 9.2)
+        # Stage 4: Real-class odd exclusion, 6-qubit branch exhaustion, lifts & residuals
         t0 = time.monotonic()
         odd_order = (20, 12, 6, 1)
         odd_in = "".join(f"{i} {classes[i][1]} {classes[i][2]}\n" for i in odd_order)
@@ -221,17 +266,16 @@ def main():
             [bins["stage_real"], "stage_batch", jobs], cwd=tmp, stdin_text=stage_in
         ).splitlines()
         assert len(stage_out) == 4
-        expected_tests = {1: 216, 6: 411, 12: 518, 20: 924}
-        tot_empty = tot_frames = tot_unknown = 0
+        expected_stage = {
+            1: (216, 69, 88, 59),
+            6: (411, 62, 162, 187),
+            12: (518, 237, 179, 102),
+            20: (924, 416, 347, 161),
+        }
         for line, cid in zip(stage_out, stage_order):
             parts = line.split()
-            assert int(parts[1]) == cid and int(parts[4]) == expected_tests[cid]
-            e, f_cnt, u_cnt = int(parts[6]), int(parts[8]), int(parts[10])
-            assert e + f_cnt + u_cnt == expected_tests[cid]
-            tot_empty += e
-            tot_frames += f_cnt
-            tot_unknown += u_cnt
-        assert (tot_empty, tot_frames, tot_unknown) == (784, 776, 509)
+            got = (int(parts[4]), int(parts[6]), int(parts[8]), int(parts[10]))
+            assert int(parts[1]) == cid and got == expected_stage[cid], (cid, got)
 
         expected_orbit_counts = {1: (28, 307, 24), 6: (83, 1456, 63), 20: (3, 20, 3)}
         for cid in stage_order:
@@ -242,7 +286,10 @@ def main():
             lifts_path = tmp / f"lifts{cid}.out"
             lifts_path.write_text(lifts_out)
             rem_out = _capture([bins["stage_joint"], "residual", cid, u, v], cwd=tmp)
-            assert rem_out.strip().rstrip(".").endswith("excluded"), rem_out
+            if cid in (1, 6):
+                assert rem_out.strip().endswith("Sparse span excluded."), rem_out
+            else:
+                assert rem_out.strip().endswith("cover excluded"), rem_out
             if cid == 12:
                 assert not any(ln.startswith("solution ") for ln in lifts_out.splitlines())
             else:
@@ -257,65 +304,14 @@ def main():
             flush=True,
         )
 
-        # Stage 5: Branch obstructions for classes 1, 6, 20 & independent 276-case cross-check (Section 9.3)
+        # Stage 5: Non-circular phased extension exclusion across all 276 generator choices
         t0 = time.monotonic()
-        assert ccz_final.make_branch_input(classes, 1, tmp / "orbits1.txt", tmp / "branch1.in") == 24
-        b1_text = (tmp / "branch1.in").read_text()
-        dense1 = _capture([bins["stage_ext"], "densebranch"], cwd=tmp, stdin_text=b1_text).splitlines()
-        assert [int(row.split()[3]) for row in dense1] == [1, 2, 3, 0]
-        assert all(
-            row.startswith("orbit 14 ") and " free 0 " in row and row.endswith(" hits 0")
-            for row in dense1[:3]
-        )
-        assert dense1[-1].endswith(" hits 1")
-
-        sparse1 = _capture([bins["stage_ext"], "sparsebranch"], cwd=tmp, stdin_text=b1_text).splitlines()
-        passed = defaultdict(list)
-        for row in sparse1:
-            s = row.split()
-            assert int(s[3]) == len(passed[int(s[1])]) + 1 and int(s[5]) > 25
-            passed[int(s[1])].append(int(s[-1]))
-        assert set(passed) == set(range(24)) - {14}
-        assert all(len(r) == 3 and r.count(0) >= 2 for j, r in passed.items() if j != 10)
-        assert passed[10] == [1, 1, 0]
-
-        detail10 = _capture([bins["stage_ext"], "sparsebranch", 10], cwd=tmp, stdin_text=b1_text)
-        assert [int(r.split()[-1]) for r in detail10.splitlines() if r.startswith("orbit ")] == [1, 1, 0]
-        ccz_final.verify_simultaneous_orbit10(classes, tmp / "orbits1.txt", detail10)
-
-        assert ccz_final.make_branch_input(classes, 20, tmp / "orbits20.txt", tmp / "branch20.in") == 3
-        dense20 = _capture(
-            [bins["stage_ext"], "densebranch"], cwd=tmp, stdin_text=(tmp / "branch20.in").read_text()
-        ).splitlines()
-        results20 = {}
-        for row in dense20:
-            w = row.split()
-            key = (int(w[1]), int(w[3]))
-            assert key not in results20
-            results20[key] = (int(w[5]), int(w[-1]))
-        assert len(results20) == 12
-        for i in range(3):
-            assert results20[i, 0][1] > 0
-            for b in (1, 3):
-                assert results20[i, b] == (0, 0)
-
-        ccz_final.check_compatible_classes(classes)
-        for cid, n_expected in ((6, 83), (20, 4)):
-            sieve_in = tmp / f"sieve{cid}.in"
-            n_feasible = ccz_final.generate_sieve_input(classes, cid, tmp / f"orbits{cid}.txt", sieve_in)
-            assert n_feasible == n_expected
-            sieve_out = _capture([bins["stage_ext"], "sieve"], cwd=tmp, stdin_text=sieve_in.read_text())
-            rows = sieve_out.splitlines()
-            assert len(rows) == n_expected
-            assert all(r.startswith("test ") and not r.endswith(" stopped") for r in rows)
-            assert all(r.endswith(" hits 0") or r.endswith(" hits 0 joint 0") for r in rows)
-
-        n_profiles, n_triple_obs, n_ext_cases = ccz_final.run_crosscheck(classes, tmp)
-        assert (n_profiles, n_triple_obs, n_ext_cases) == (230, 15, 276)
+        n_choices, n_sums, n_profiles, n_triple = ccz_final.run_extension_proof(classes, tmp)
+        assert (n_choices, n_sums, n_profiles, n_triple) == (276, 132667, 230, 15)
         print(
-            f"[5/5] Branch obstructions & 276-case cross-check verified in {time.monotonic() - t0:.1f}s "
-            f"(class 1: 24 orbits, class 6: 83 sieve tests, class 20: 4 sieve + dense control, "
-            f"crosscheck: {n_profiles} patterns / {n_triple_obs} triples / {n_ext_cases} extensions excluded).",
+            f"[5/5] Phased extension exclusion verified in {time.monotonic() - t0:.1f}s "
+            f"({n_choices} generator choices across 92 orbits of {{5, 20, 28}} -> {{6}} -> {{1}}, "
+            f"{n_sums} phased sums tested, 0 extensions; {n_profiles} triple patterns / {n_triple} obstructed).",
             flush=True,
         )
 

@@ -73,7 +73,10 @@ def overlaps(a, b):
 
 
 def _search_cover(masks, stop, threshold):
+    totals = [0] * (stop + 1)
+
     def visit(start, depth, counts):
+        totals[depth] += 1
         if depth == stop:
             yield counts[-1]
             return
@@ -85,11 +88,12 @@ def _search_cover(masks, stop, threshold):
             nxt.extend(counts[j] | (m & counts[j - 1]) for j in range(1, threshold))
             yield from visit(i, depth + 1, nxt)
 
-    yield from visit(0, 0, [0] * threshold)
+    hits = list(visit(0, 0, [0] * threshold))
+    return hits, totals
 
 
 def check_local_rays_and_spans():
-    """Verify the 1,080 3-qubit rays, 30 aligned rays, local cover searches, and 15 two-ray spans."""
+    """Verify the 1,080 3-qubit rays, 30 aligned rays, lem:UV 5-element cover, and 15 two-ray spans."""
     rs = rays_3q()
     bras = [x for x in rs if overlaps(F_CCZ, x)]
     good = [s for s in rs if aligned(s)]
@@ -101,11 +105,17 @@ def check_local_rays_and_spans():
         sum(1 << j for j, t in enumerate(bras) if t[a] == t[b] == ZERO)
         for a, b in combinations(range(8), 2)
     ]
-    assert not list(_search_cover(masks + lines, 6, 2))
-    assert not list(_search_cover(masks + lines, 7, 3))
+    # lem:UV: five-element multiset enumeration over the 58 types (30 aligned rays + 28 lines)
+    hits5, counts5 = _search_cover(masks + lines, 5, 2)
+    assert not hits5 and counts5 == [1, 58, 1711, 3992, 2556, 0], counts5
+    hits6, _ = _search_cover(masks + lines, 6, 2)
+    assert not hits6
+    hits7, _ = _search_cover(masks + lines, 7, 3)
+    assert not hits7
     survives = [sum(1 << j for j, s in enumerate(rs) if overlaps(t, s)) for t in bras]
+    hits_six, _ = _search_cover(masks, 6, 3)
     count_six = 0
-    for triple in _search_cover(masks, 6, 3):
+    for triple in hits_six:
         count_six += 1
         remaining = (1 << len(rs)) - 1
         while triple and remaining:
@@ -308,16 +318,28 @@ def classify_four_term_lifts(raw_path: Path):
         shapes[tuple(sorted(shape))] += 1
 
     assert len(summary_lines) == 9
-    expected_lifts = {
-        (9, 0, 0): 0, (9, 0, 1): 0, (9, 1, 0): 0, (9, 1, 1): 0,
-        (9, 8, 0): 0, (9, 8, 1): 0, (9, 9, 0): 576, (9, 9, 1): 576, (1, 0, 1): 0,
+    # Assert groups, spanning-triple hits, and lifts for all nine two-copy projection jobs:
+    # the seven non-(Y,Y) jobs have 32 rays and 0 hits (carrying chi(CS f)>=4, chi(O f)>=4,
+    # the (Y,X) bound >=4 for lem:XXX, and alignment of product factors); both (Y,Y) jobs
+    # have 128 rays, 16 hits, and 576 lifts.
+    expected_jobs = {
+        (9, 0, 0): (32, 0, 0),
+        (9, 0, 1): (32, 0, 0),
+        (9, 1, 0): (32, 0, 0),
+        (9, 1, 1): (32, 0, 0),
+        (9, 8, 0): (32, 0, 0),
+        (9, 8, 1): (32, 0, 0),
+        (9, 9, 0): (128, 16, 576),
+        (9, 9, 1): (128, 16, 576),
+        (1, 0, 1): (32, 0, 0),
     }
     seen_cases = {}
     for ln in summary_lines:
         parts = ln.split()
+        assert parts[3] == "pass" and parts[5] == "groups" and parts[7] == "hit" and parts[9] == "lifts"
         key = (int(parts[0]), int(parts[1]), int(parts[2]))
-        seen_cases[key] = int(parts[-1])
-    assert seen_cases == expected_lifts
+        seen_cases[key] = (int(parts[6]), int(parts[8]), int(parts[10]))
+    assert seen_cases == expected_jobs, seen_cases
 
     assert len(solutions) == 1152
     assert len(shapes) == 4
@@ -338,8 +360,15 @@ assert all(P_CUT % j for j in range(2, isqrt(P_CUT) + 1))
 UNITS_CUT = (1, ROOT_CUT, P_CUT - 1, P_CUT - ROOT_CUT, 0)
 
 P_JOINT = 2**64 - 2**32 + 1
+_P_JOINT_PRIME_FACTORS = (2, 3, 5, 17, 257, 65537)
+assert (P_JOINT - 1) == (2**32) * 3 * 5 * 17 * 257 * 65537
+assert all(all(q % j for j in range(2, isqrt(q) + 1)) for q in _P_JOINT_PRIME_FACTORS)
+# Deterministic Lucas primality proof for P_JOINT with primitive root 7:
+assert pow(7, P_JOINT - 1, P_JOINT) == 1
+assert all(pow(7, (P_JOINT - 1) // q, P_JOINT) != 1 for q in _P_JOINT_PRIME_FACTORS)
 assert P_JOINT > 14**14 and pow(7, (P_JOINT - 1) // 2, P_JOINT) == P_JOINT - 1
 ROOT_JOINT = pow(7, (P_JOINT - 1) // 4, P_JOINT)
+assert (ROOT_JOINT * ROOT_JOINT + 1) % P_JOINT == 0
 UNITS_JOINT = (1, ROOT_JOINT, P_JOINT - 1, P_JOINT - ROOT_JOINT, 0)
 
 

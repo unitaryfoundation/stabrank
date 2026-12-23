@@ -1,4 +1,4 @@
-"""Stage 2 field/polarity, 30-class classification, symmetries, dependent-flip & boundary checks."""
+"""Stage 2: 30-class classification, symmetries, dependent-flip & boundary checks."""
 from __future__ import annotations
 
 from collections import Counter
@@ -8,33 +8,8 @@ from math import factorial, prod
 from pathlib import Path
 
 
-def mul_f8(a: int, b: int) -> int:
-    r = 0
-    for _ in range(3):
-        if b & 1:
-            r ^= a
-        a = (a << 1) ^ (11 if a & 4 else 0)
-        b >>= 1
-    return r
-
-
-def tr_f8(a: int) -> int:
-    s = mul_f8(a, a)
-    return a ^ s ^ mul_f8(s, s)
-
-
 def dot(a: int, b: int) -> int:
     return (a & b).bit_count() & 1
-
-
-def rank_f2(rows) -> int:
-    pivots = {}
-    for v in rows:
-        while v and v.bit_length() in pivots:
-            v ^= pivots[v.bit_length()]
-        if v:
-            pivots[v.bit_length()] = v
-    return len(pivots)
 
 
 def comm(a: int, b: int) -> int:
@@ -47,57 +22,6 @@ def sign_ccz(x: int) -> int:
 
 def phase(p: int) -> int:
     return dot(p & 7, p >> 3)
-
-
-def run_field_checks():
-    """Verify local expectation support, F_8 trace Fourier transform, and polar rank distributions."""
-    labels = []
-    for p in range(1, 64):
-        x, z = p & 7, p >> 3
-        e = sum(sign_ccz(t) * sign_ccz(t ^ x) * (-1) ** dot(t, z) for t in range(8))
-        assert abs(e) == 4 * (x != 0 and not dot(x, z))
-        if e:
-            labels.append(p)
-    seen = {labels[0]}
-    while True:
-        new = seen | {q for q in labels if any(comm(p, q) for p in seen)}
-        if new == seen:
-            break
-        seen = new
-    assert len(seen) == len(labels) == 28 and rank_f2(labels) == 6
-    assert [p for p in range(64) if all(not comm(p, q) for q in labels)] == [0]
-
-    assert all(tr_f8(a) in (0, 1) for a in range(8))
-    assert sorted(mul_f8(2, a) for a in range(8)) == list(range(8))
-    assert all(mul_f8(5, mul_f8(2, a)) == a for a in range(8))
-    ft = [sum(sign_ccz(x) * (-1) ** tr_f8(mul_f8(x, y)) for x in range(8)) for y in range(8)]
-    assert ft == [6] + [-2] * 7
-    assert all(
-        tr_f8(mul_f8(mul_f8(2, x), mul_f8(5, y))) == tr_f8(mul_f8(x, y))
-        for x, y in product(range(8), repeat=2)
-    )
-    for inv in range(4):
-        w = [(1, -2)] * (3 - inv) + [(-1, 4)] * inv
-        coeff = [prod(w[i][(s >> i) & 1] for i in range(3)) for s in range(8)]
-        assert all(coeff)
-
-    def cubic(fn):
-        v = [fn(i & 7, (i >> 3) & 7, i >> 6) for i in range(512)]
-        b = [1 << i for i in range(9)]
-        d = Counter()
-        for a in range(512):
-            u = [w ^ v[i ^ a] for i, w in enumerate(v)]
-            rows = [sum((u[0] ^ u[i] ^ u[j] ^ u[i ^ j]) * j for j in b) for i in b]
-            d[rank_f2(rows)] += 1
-        return dict(sorted(d.items()))
-
-    assert cubic(lambda a, b, c: int((a == 7) ^ (b == 7) ^ (c == 7))) == {0: 1, 2: 21, 4: 147, 6: 343}
-    assert cubic(lambda a, b, c: tr_f8(mul_f8(mul_f8(a, b), c))) == {0: 1, 6: 511}
-    assert all(
-        prod(1 - 2 * (a == 7) for a in v)
-        == sum(prod(-2 * (a == 7) if (s >> i) & 1 else 1 for i, a in enumerate(v)) for s in range(8))
-        for v in product(range(8), repeat=3)
-    )
 
 
 # --- Local affine group (1,344 maps) & 30 canonical independent classes ---
@@ -562,4 +486,13 @@ def run_dependent_and_boundary():
         num = prod(64 - (1 << j) for j in range(k))
         den = prod((1 << k) - (1 << j) for j in range(k))
         assert spaces[1 << k] == (64 >> k) * (num // den)
+    assert len(seen) == 26387
+    assert spaces == {1: 64, 2: 2016, 4: 10416, 8: 11160, 16: 2604, 32: 126, 64: 1}
+    assert {m: c for (k, m), c in cases.items() if k == "disjoint"} == {
+        0: 1, 1: 28, 2: 91, 3: 14, 4: 14, 7: 2,
+    }
+    assert {m: c for (k, m), c in cases.items() if k == "partition"} == {0: 98, 7: 28}
+    assert {m: c for (k, m), c in cases.items() if k == "sign"} == {
+        0: 1967, 3: 294, 4: 392, 6: 49, 7: 42,
+    }
     return len(seen)

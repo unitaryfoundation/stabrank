@@ -370,7 +370,63 @@ void run() {
         }
     }
     assert(normalized.size() == 27556);
-    cout << "Four-term identities " << work.size() << " distinct scaled terms " << normalized.size() << endl;
+    // Verify directly on the full 27,556-ray catalog that every term factoring across
+    // the (3,3) block cut has aligned three-qubit factors on both blocks.
+    auto is_aligned_real3 = [](const array<int, 8>& s) -> bool {
+        for (int h = 1; h < 8; ++h)
+            for (int z = 0; z < 8; ++z) {
+                bool supp_ok = true;
+                for (int i = 0; i < 8; ++i)
+                    if ((s[i] == 0) != (s[i ^ h] == 0)) {
+                        supp_ok = false;
+                        break;
+                    }
+                if (!supp_ok) continue;
+                int ph = -1;
+                bool eq = true;
+                for (int i = 0; i < 8; ++i)
+                    if (s[i] != 0) {
+                        int d = ((s[i] < 0 ? 2 : 0) + 2 * parity(i & z) - (s[i ^ h] < 0 ? 2 : 0)) & 3;
+                        if (ph < 0)
+                            ph = d;
+                        else if (ph != d) {
+                            eq = false;
+                            break;
+                        }
+                    }
+                if (eq && ph != (z == 0 ? 0 : 2)) return false;
+            }
+        return true;
+    };
+    int product_terms = 0, misaligned_factors = 0;
+    for (const auto& [key, val] : normalized) {
+        (void)key;
+        array<int, 64> raw{};
+        int p0 = -1;
+        for (int j = 0; j < 64; ++j) {
+            raw[j] = int(val[j]) * target_sign(j, 2);
+            if (raw[j] && p0 < 0) p0 = j;
+        }
+        assert(p0 >= 0);
+        int x0 = p0 & 7, y0 = p0 >> 3;
+        bool factors = true;
+        for (int x = 0; x < 8 && factors; ++x)
+            for (int y = 0; y < 8; ++y)
+                if (raw[x + 8 * y] * raw[x0 + 8 * y0] != raw[x + 8 * y0] * raw[x0 + 8 * y]) {
+                    factors = false;
+                    break;
+                }
+        if (factors) {
+            ++product_terms;
+            array<int, 8> fa{}, fb{};
+            for (int x = 0; x < 8; ++x) fa[x] = raw[x + 8 * y0];
+            for (int y = 0; y < 8; ++y) fb[y] = raw[x0 + 8 * y];
+            if (!is_aligned_real3(fa) || !is_aligned_real3(fb)) ++misaligned_factors;
+        }
+    }
+    assert(product_terms > 0 && misaligned_factors == 0);
+    cout << "Four-term identities " << work.size() << " distinct scaled terms " << normalized.size()
+         << " product terms " << product_terms << " misaligned " << misaligned_factors << endl;
 }
 }  // namespace cats_mod
 
