@@ -35,11 +35,12 @@ def h6():
     (research/constructions has a module of the same name)."""
     names = ("common", "driver", "aggregate", "batch")
     saved = {k: sys.modules.pop(k) for k in names if k in sys.modules}
+    path0 = list(sys.path)
     sys.path.insert(0, H6)
     try:
         mods = {k: importlib.import_module(k) for k in names}
     finally:
-        sys.path.remove(H6)
+        sys.path[:] = path0
         for k in names:
             sys.modules.pop(k, None)
         sys.modules.update(saved)
@@ -51,11 +52,12 @@ def h5():
     """The research/h5_rank5 modules, imported under their own `common`."""
     names = ("common", "beta", "batch")
     saved = {k: sys.modules.pop(k) for k in names if k in sys.modules}
+    path0 = list(sys.path)
     sys.path.insert(0, H5)
     try:
         mods = {k: importlib.import_module(k) for k in names}
     finally:
-        sys.path.remove(H5)
+        sys.path[:] = path0
         for k in names:
             sys.modules.pop(k, None)
         sys.modules.update(saved)

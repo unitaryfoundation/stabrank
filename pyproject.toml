@@ -44,6 +44,7 @@ dependencies = [
 [project.optional-dependencies]
 test = [
     "pytest>=7.0",
+    "pytest-xdist>=3.6",
 ]
 # The challenge pipeline: exact verification of submitted decompositions,
 # schema validation, and build-time math rendering for docs/.
