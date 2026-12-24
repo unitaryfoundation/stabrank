@@ -43,6 +43,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from stabrank_verify import (ORBIT_LABEL, ORBIT_P, exponent_copies, implied_exponent,  # noqa: E402
                              load_batch_manifest,
                              verify)
+from validate_bounds import M_CAP, SCHEMA  # noqa: E402
 from _assets import GHICON, UFLOGO  # noqa: E402
 
 import latex2mathml.converter as _l2m
@@ -564,6 +565,18 @@ def leaderboard(entries):
     return rows
 
 
+with open(SCHEMA, encoding="utf-8") as _f:
+    SCHEMA_M_CAP = json.load(_f)["properties"]["m"]["maximum"]
+
+
+def copy_cap(orbit):
+    """The largest m the board accepts for this orbit."""
+    return M_CAP[orbit][0] if orbit in M_CAP else SCHEMA_M_CAP
+
+
+NO_TARGET = "<span class=none>&mdash;</span>"
+
+
 def next_target(orbit, base, cells=None, lead="needs "):
     """The cell with the lowest implied exponent that would beat the published one.
 
@@ -576,7 +589,7 @@ def next_target(orbit, base, cells=None, lead="needs "):
     """
     p = ORBIT_P[orbit]
     best = None
-    for m in range(2, 11):     # the schema's cap on m
+    for m in range(2, copy_cap(orbit) + 1):
         # For a copy orbit the exponent at m has denominator m; for the cat
         # family it is m - 2 (the implied H-type exponent), and the m = 2
         # cell implies no exponent at all.
@@ -595,7 +608,7 @@ def next_target(orbit, base, cells=None, lead="needs "):
         if g < base - 1e-12 and (best is None or g < best[2]):
             best = (m, r, g)
     if best is None:
-        return "<span class=none>&mdash;</span>"
+        return NO_TARGET
     m, r, g = best
     return (f"<span class=tgt>{lead}&chi; &le; {r} at m={m}"
             f"<span class=tgtg>&rarr; {g:.4f}</span></span>")
@@ -1684,11 +1697,17 @@ def orbit_page(orbit, entries, cells):
         g, s_ = best["res"]["gamma"], best["sub"]
         o.append(f"<h2>What would move it</h2><p>The {base_word(orbit)} exponent"
                  f"{base_note(orbit)} is already beaten: &chi; &le; {s_['rank']} at "
-                 f"m={s_['m']} gives &gamma; = {g:.4f}. Lowering it further needs "
-                 f"{next_target(orbit, g, cells, lead='')}.</p>")
+                 f"m={s_['m']} gives &gamma; = {g:.4f}. Lowering it further ")
+        target = next_target(orbit, g, cells, lead="")
     else:
         o.append(f"<h2>What would move it</h2><p>Beating the {base_word(orbit)} exponent"
-                 f"{base_note(orbit)} needs {next_target(orbit, base, cells, lead='')}.</p>")
+                 f"{base_note(orbit)} ")
+        target = next_target(orbit, base, cells, lead="")
+    if target == NO_TARGET:
+        o.append(f"is not possible at m &le; {copy_cap(orbit)}, the largest m the board "
+                 "accepts: the lower bounds exclude every rank that would.</p>")
+    else:
+        o.append(f"needs {target}.</p>")
     o.append("</div>" + footer(rel="../") + "</body></html>")
     os.makedirs(os.path.join(DOCS, "orbits"), exist_ok=True)
     with open(os.path.join(DOCS, "orbits", f"{orbit}.html"), "w") as f:

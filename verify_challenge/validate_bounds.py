@@ -22,13 +22,16 @@ import jsonschema
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCHEMA = os.path.join(ROOT, "schema", "bound.schema.json")
 
-# The schema's `maximum` of 10 copies is a verification budget for single
-# qubits, 2^10 amplitudes. A ququint bound has 5^m amplitudes, so the same
-# budget stops at m = 5 (3125; m = 6 would be 15625), a CS bound has 4^m
-# (two qubits per copy, stopping at m = 4), and a CCZ bound has 8^m (three
-# qubits per copy, stopping at m = 3: 512 amplitudes on 9 qubits; m = 4 would
-# be 4096). The schema cannot say so because its cap is global.
+# The schema's `maximum` of 12 copies is a verification budget for single
+# qubits, 2^12 amplitudes. The orbits with larger copies stop earlier: a
+# qutrit bound has 3^m amplitudes (m = 10), a ququint bound 5^m (m = 5), a CS
+# bound 4^m (two qubits per copy, m = 4), and a CCZ bound 8^m (three qubits
+# per copy, m = 3). The schema cannot say so because its cap is global.
 M_CAP = {
+    "S": (10, "3^m amplitudes"),
+    "N": (10, "3^m amplitudes"),
+    "H3": (10, "3^m amplitudes"),
+    "T3": (10, "3^m amplitudes"),
     "T5": (5, "5^m amplitudes"),
     "CS": (4, "two qubits per copy, 4^m amplitudes"),
     "CCZ": (3, "three qubits per copy, 8^m amplitudes"),
@@ -52,7 +55,7 @@ def tier_requirements(sub):
     if cap is not None and isinstance(sub.get("m"), int) and sub["m"] > cap:
         errors.append(f"m = {sub['m']} exceeds the verification budget for "
                       f"{sub['orbit']}, which is m <= {cap} ({sub['orbit']} has "
-                      f"{why}; the schema's cap of 10 is for single qubits)")
+                      f"{why}; the schema's cap of 12 is for single qubits)")
     low = M_MIN.get(sub.get("orbit"))
     if low is not None and isinstance(sub.get("m"), int) and sub["m"] < low:
         errors.append(f"m = {sub['m']} is below the first cell of the "
