@@ -5,31 +5,30 @@
   "direction": "lower",
   "rank": 6,
   "certificate": {
-    "script": "verify_challenge/cert_t5_m3_lift_attested.py",
-    "expect": "CERTIFIED chi(T5^4) >= 6",
-    "budget_s": 3600,
-    "attested": {
-      "batches": "research/t5q_m2_rank5/batch_manifest.json",
-      "recomputed": 2,
-      "compute_hours": 13.4,
-      "hardware": "RunPod CPU pod, 16 vCPU AMD EPYC 4564P on a shared host, fifteen batches in parallel at nice 19, 2026-09-24 12:32 to 13:36 UTC (the rank-5 census of |T5>^2, research/t5q_m2_rank5 at commit 2b751cb)",
-      "note": "The listing of every 5-set of two-ququint stabilizer states whose span contains |T5>^2, one per orbit of the unitary symmetry group, lives in the stored batch outputs under research/t5q_m2_rank5/results/ (74 batches, 155,422 pivot-partner units, every unit run, 0 undecided, one hit: the five Z(x)Z eigensectors, a set fixed by the group). The enumeration was not re-run under the budget. The certificate re-enumerates the plan, re-runs the exact k = 1..4 censuses, verifies the hashes and geometry of every output, re-decides the stored hit, fails on any undecided unit, re-runs two batches from scratch (seed 20261001: batches 12 and 47), and then runs the exact lift decision of research/t5_m3_lift/lift.py on the listed set. Completeness rests on the stored outputs and on research/t5q_m2_rank5/batch.py, which regenerates any batch (batch.py K), under the modular assumption every kernel census of the project makes: a member whose image is nonzero over Q(zeta_5) is nonzero modulo 65521. An independent re-run of all 74 batches on 2026-10-02 (research/t5_m3_lift/results/pod/census/) reproduced every deterministic hash; it is recorded in provenance.compute and does not change the tier."
-    }
+    "script": "verify_challenge/cert_t5_bell_moments.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(T5^4) >= 6"
   },
   "provenance": {
-    "author": "this repository",
-    "reference": "stabrank research/t5_m3_lift",
-    "method": "projection monotonicity applied to the attested slice-and-lift exclusion of rank 5 at m=3",
-    "date": "2026-10-02",
+    "author": "Xo1otl",
+    "reference": "research/t5_bell_moments/proof.md",
+    "method": "Two-copy ququint Bell contraction (|L_i cap L_j| <= 25, mu^2 <= 1/25), direct one-column contraction excluding all weight-1 and weight-2 stabilizer checks (156 projective lines of F_5^4 in Z[omega_5]), and zero-weight-(1,2) dual signed Wigner-PSD bound (col <= 27821/781250 < 1/25) from replayed chi(T5^2) >= 5.",
+    "date": "2026-12-05",
     "github": [
-      "vprusso"
+      "Xo1otl"
     ],
     "compute": {
-      "cpu_hours": 0.0,
-      "wall_clock_hours": 0.0,
-      "runs": 0,
-      "hardware": "none beyond the m=3 certificate, which this cell re-runs"
+      "cpu_hours": 0.054,
+      "wall_clock_hours": 0.026,
+      "runs": 4,
+      "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+      "llm": [
+        {
+          "model": "gemini-3-pro",
+          "role": "Derived the direct one-column contraction and zero-weight-(1,2) signed Wigner-PSD dual proof and wrote the exact Z[omega_5]/Q(sqrt(5)) certificate."
+        }
+      ]
     }
   },
-  "notes": "chi(psi (x) phi) >= chi(psi) when phi has a nonzero computational amplitude, applied 1 time to chi(T5^3) >= 6 (Lean: stabRankP_powVecP_mono in lean_proofs/LeanProofs/Stabilizer/SliceP.lean); every amplitude of |T5> is nonzero. The certificate is the m=3 attested one (bounds/T5-m3-lower-6.json), which prints this line after certifying chi(T5^3) >= 6; the cell inherits the attested tier. Puts the cell at 6 <= chi(T5^4) <= 25 (bounds/T5-m4-upper-25.json), replacing the lower bound of 5 projected from the m=2 cell. Whether chi(T5^4) < 25 is open."
+  "notes": "Upgrades the T5 m=4 lower bound of 6 from attested (originally proved by vprusso via 28.9 CPU-hour offline census projection in cert_t5_m3_lift_attested.py) to verified (exact: true, ~28 s, zero floating-point operations). Replays chi(T5^2) >= 5 via verify_challenge/cert_t5_m2_to_m5_exact.py. At n=4, K=5: K-1=4 < 5 and all 156 projective lines of F_5^4 (624 non-identity wt-1/wt-2 Weyl checks) admit >= 75 bright orthogonal eigenstates on |T5>^2, so direct one-column contraction kills every wt-1 and wt-2 stabilizer check on every column; 120 two-copy eliminable pairs give mu^2 <= 25/625 = 1/25; subtracting exact traceless wt-1 and pure-wt-2 orbit functions from Lambda^{ot 4} (where Lambda >= |T5><T5| is certified by exact Q(sqrt(5)) Sylvester minors) yields |<v_i|T5^4>|^2 <= 27821/781250 via Gross's discrete Hudson theorem. Centered Gram contradiction: U = 27821/156250 < 1 and squared gap 869008041/24414062500 > 0."
 }

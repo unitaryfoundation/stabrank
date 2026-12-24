@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1",
+  "orbit": "T5",
+  "m": 5,
+  "direction": "lower",
+  "rank": 7,
+  "certificate": {
+    "script": "verify_challenge/cert_t5_bell_moments.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(T5^5) >= 7"
+  },
+  "provenance": {
+    "author": "Xo1otl",
+    "reference": "research/t5_bell_moments/proof.md",
+    "method": "Two-copy ququint Bell contraction over Z[omega_5] (|L_i cap L_j| <= 25, mu^2 <= 1/125) and exact 5x5 rational signed Wigner-PSD witness (c = 14/25 via Q(sqrt(5)) Sylvester minors) with centered Gram trace bound from replayed chi(T5^2) >= 5 and chi(T5^3) >= 5.",
+    "date": "2026-12-05",
+    "github": [
+      "Xo1otl"
+    ],
+    "compute": {
+      "cpu_hours": 0.03,
+      "wall_clock_hours": 0.018,
+      "runs": 3,
+      "hardware": "AMD Ryzen 7 3700X 8-Core Processor, 16 vCPU devcontainer (shared)",
+      "llm": [
+        {
+          "model": "gemini-3-pro",
+          "role": "Derived the two-copy ququint Bell-contraction and signed Wigner-PSD proof and wrote the exact Z[omega_5]/Q(sqrt(5)) certificate."
+        }
+      ]
+    }
+  },
+  "notes": "Strictly improves the T5 m=5 lower bound from 6 (attested, bounds/T5-m5-lower-6.json) to 7 (verified). Replays chi(T5^2) >= 5 and chi(T5^3) >= 5 via verify_challenge/cert_t5_m2_to_m5_exact.py, proves 120 two-ququint Weyl pairs (20 unequal pure-Z + 100 opposite-X-power) are two-copy eliminable over all 3,900 two-ququint stabilizer rays in exact Z[omega_5] arithmetic (forcing |L_i cap L_j| <= 25 and mu^2 <= 25/5^5 = 1/125 by rank-nullity), and certifies Lambda >= |T5><T5| with |Tr(A_u Lambda)| <= 14/25 via exact Q(sqrt(5)) Sylvester minors, yielding |<sigma|T5^5>|^2 <= (14/25)^5 = 537824/9765625 unconditionally via Gross's discrete Hudson theorem. At n=5, K=6: U = 3226944/9765625 < 1 and squared centered Gram gap 23680862891636/95367431640625 > 0."
+}
