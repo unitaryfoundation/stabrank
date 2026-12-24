@@ -28,10 +28,8 @@ s_1 to some s_j, so the projective digests of (x u) s_j over u in U^m and
 j <= R are tabulated once, and each pi costs one lookup of P_pi s_1. Every
 hit is then verified on the whole term set.
 
-Sources: `bounds/*-upper-*.json` with witness terms, the stored minimal
-lists under `data/`, and `research/qutrit_m4_rank5/N_m4_rank7_witness.json`
-(the Lean rank-7 witness for |N>^4, whose bound file carries no witness
-block).
+Sources: `bounds/*-upper-*.json` with witness terms and the stored minimal
+lists under `data/`.
 
 Usage:
     witness_symmetry.py [--only ORBIT] [--m M] [--minimal] [--bounds-only]
@@ -325,18 +323,6 @@ def describe(perms, m):
 
 # -------------------------------------------------------------- sources ----
 
-def decode_code_terms(rec):
-    """The amplitude-code format of research/qutrit_m4_rank5: 0 for zero,
-    1..p for the p-th roots of unity, first nonzero entry set to 1."""
-    p = ORBIT_P[rec["orbit"]]
-    w = np.exp(2j * np.pi / p)
-    out = []
-    for row in rec["terms"]:
-        v = np.array([0j if c == 0 else w ** (c - 1) for c in row])
-        out.append(v / np.linalg.norm(v))
-    return out
-
-
 def sources(only=None, mval=None, bounds_only=False):
     out = []
     for path in sorted(glob.glob(os.path.join(ROOT, "bounds", "*-upper-*.json"))):
@@ -348,11 +334,6 @@ def sources(only=None, mval=None, bounds_only=False):
             continue
         out.append((os.path.basename(path)[:-5], orbit, m, len(sub["witness"]["terms"]),
                     [term_vector(t, ORBIT_P[orbit], m) for t in sub["witness"]["terms"]]))
-    extra = os.path.join(ROOT, "research", "qutrit_m4_rank5", "N_m4_rank7_witness.json")
-    if os.path.exists(extra):
-        rec = json.load(open(extra))
-        out.append(("N-m4-rank7 (research)", rec["orbit"], rec["m"], rec["rank"],
-                    decode_code_terms(rec)))
     if not bounds_only:
         for path in sorted(glob.glob(os.path.join(DATA, "*.json"))):
             rec = json.load(open(path))
