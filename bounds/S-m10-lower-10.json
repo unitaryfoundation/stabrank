@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "orbit": "S",
+  "m": 10,
+  "direction": "lower",
+  "rank": 10,
+  "certificate": {
+    "script": "verify_challenge/cert_s_bell_moments.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(S^10) >= 10"
+  },
+  "provenance": {
+    "author": "Xo1otl",
+    "reference": "research/s_bell_moments/proof.md",
+    "method": "Qutrit two-copy Bell contraction, coisotropic weight-2 exclusion over F_3^4, and quadratic second-moment Gram bound in exact Z[omega_3] arithmetic.",
+    "date": "2026-12-05",
+    "github": [
+      "Xo1otl"
+    ],
+    "compute": {
+      "llm": [
+        {
+          "model": "gemini-3-pro",
+          "role": "Derived the qutrit two-copy Bell-contraction and second-moment proof and wrote the exact Z[omega_3] certificate."
+        }
+      ]
+    }
+  },
+  "notes": "First verified lower bound on S m=10. Continuing the exact Z[omega_3] induction from chi(S^8) >= 8 (and independently by projection from chi(S^9) >= 10), at n=10, K=9 the two-copy Bell-contraction and quadratic moment bound (a,b)=(3,4) gives col <= 1/21, Tr <= 3/7, mu^2 = 1/59049, and squared Gram gap 941648/2893401 > 0, excluding rank 9. Shared discovery cost is reported on S-m7-lower-8."
+}
