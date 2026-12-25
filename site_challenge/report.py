@@ -35,7 +35,7 @@ REPO = site.REPO
 # The bibliography key behind each published exponent (docs/refs.bib).
 PUBLISHED_REF = {
     "S": "labib2026stabilizer", "N": "tang2026recursive",
-    "H3": "tang2026recursive", "T3": "tang2026recursive",
+    "H3": "hunt2026tetrahedral", "T3": "tang2026recursive",
     "qubit_H": "tang2026recursive", "qubit_T": "bevins2026three",
     "qubit_sqrtT": "tang2026recursive",
     "cat": "tang2026recursive",
@@ -505,8 +505,12 @@ def _ref(refs, key):
         return E(key or "")
     au = E(r.get("author", "")).replace(" and ", ", ")
     yr = E(r.get("year", ""))
-    link = (f" <a href='https://arxiv.org/abs/{E(r['eprint'])}'>arXiv:{E(r['eprint'])}</a>"
-            if r.get("eprint") else "")
+    if r.get("eprint"):
+        link = f" <a href='https://arxiv.org/abs/{E(r['eprint'])}'>arXiv:{E(r['eprint'])}</a>"
+    elif r.get("doi"):
+        link = f" <a href='https://doi.org/{E(r['doi'])}'>doi:{E(r['doi'])}</a>"
+    else:
+        link = ""
     return f"{au} ({yr}){link}"
 
 
@@ -557,11 +561,14 @@ def report_page(comparison, cells, table, curve, evidence, refs, generated, head
                  f"<td class=num>{gap}</td>"
                  f"<td><span class='{cls}'>{r['verdict']}</span></td></tr>")
     o.append("</tbody></table></div>")
-    o.append("<p>The Norrell, H&#8323;, and T&#8323; exponents are from "
-             f"{_ref(refs, 'tang2026recursive')}. The same paper bounds every single-qubit "
+    o.append("<p>The Norrell and T&#8323; exponents are from "
+             f"{_ref(refs, 'tang2026recursive')} (with the Norrell bound "
+             f"independently formalized in Lean 4 by {_ref(refs, 'hunt2026tetrahedral')}). "
+             "The same Tang et al. paper bounds every single-qubit "
              "state below 0.39, which is the value shown for the H-type and &radic;T orbits "
-             "and the cat family. The Strange exponent is from "
-             f"{_ref(refs, 'labib2026stabilizer')} and the qubit T-type exponent from "
+             "and the cat family. The H&#8323; exponent (below 0.3993) is from "
+             f"{_ref(refs, 'hunt2026tetrahedral')}, the Strange exponent is from "
+             f"{_ref(refs, 'labib2026stabilizer')}, and the qubit T-type exponent is from "
              f"{_ref(refs, 'bevins2026three')}. "
              "No exponent has been published for any p = 5 state or for the multi-qubit CS "
              "and CCZ orbits, so the T&#8325; baseline is the single-copy product bound "

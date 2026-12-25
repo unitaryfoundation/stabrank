@@ -91,9 +91,12 @@ REPO = "https://github.com/unitaryfoundation/stabrank"
 
 # Published exponents hold for every m; none is read off a single cell.
 # Tang, Zhu, Bai, and Wang (arXiv:2612.26983) give N from the real root y of
-# y^3 = 3y + 6, H3 from a list on 72 qutrits, T3, and one bound for every
-# single-qubit state. They state that one as "below 0.39". The margin in the
-# proof is about 1e-9, so 0.39 stands for it here. The qubit_T value is from
+# y^3 = 3y + 6 (independently formalized in pure-kernel Lean 4 by Hunt,
+# doi:10.5281/zenodo.25641975), T3, and one bound for every single-qubit state.
+# They state that one as "below 0.39". The margin in the proof is about 1e-9,
+# so 0.39 stands for it here. Hunt (doi:10.5281/zenodo.25641975) proves a
+# pure-product exponent strictly below 0.3993 for Sym^n(V_+) and H3 in Lean 4,
+# improving on the 0.4189 bound of Tang et al. The qubit_T value is from
 # Bevins (arXiv:2610.17500) and the S value from Labib and Russo
 # (arXiv:2605.28586).
 _NORRELL_Y = (3 + math.sqrt(8)) ** (1 / 3) + (3 - math.sqrt(8)) ** (1 / 3)
@@ -101,7 +104,7 @@ _EVERY_QUBIT_STATE = (0.39, "0.39")
 BASELINE = {
     "S": (math.log(2, 3) / 2, "log₃2/2"),
     "N": (math.log(_NORRELL_Y, 3) / 2, "0.3899"),
-    "H3": (math.log(245595459744100, 3) / 72, "0.4189"),
+    "H3": (0.3993, "0.3993"),
     "T3": (math.log(1.6777, 3), "log₃1.6777"),
     "qubit_H": _EVERY_QUBIT_STATE,
     "qubit_T": (3 / 8, "3/8"),
@@ -172,7 +175,7 @@ ORBIT_TEX = {
 BASE_TEX = {
  "S": r"\gamma \le \tfrac{\log_3 2}{2} \approx 0.3155",
  "N": r"\gamma \le 0.3899",
- "H3": r"\gamma \le 0.4189",
+ "H3": r"\gamma < 0.3993",
  "T3": r"\gamma \le \log_3 1.6777 \approx 0.4710",
  "qubit_H": r"\gamma < 0.39",
  "qubit_T": r"\gamma \le \tfrac{3}{8} = 0.3750",
@@ -197,7 +200,9 @@ ORBIT_DEF = {
    "The Norrell state. Real amplitudes, one of them twice the others in "
    "magnitude, so unlike T3 its amplitudes are not all of equal modulus.",
    "The published exponent is half the base-three logarithm of the real root of "
-   "y&sup3; = 3y + 6 (Tang, Zhu, Bai, and Wang, arXiv:2612.26983). Before that it "
+   "y&sup3; = 3y + 6 (Tang, Zhu, Bai, and Wang, arXiv:2612.26983; independently "
+   "formalized in pure-kernel Lean 4 over single-qutrit product stabilizer states "
+   "by Hunt, doi:10.5281/zenodo.25641975). Before that it "
    "was log&#8323;4/3, shared with H&#8323;. The m=4 cell "
    "sits at 7; rank 6 bottoms out at &radic;(211/4043) across five of six "
    "independent anneals, with a deeper basin at &radic;(419/8559)."),
@@ -206,9 +211,12 @@ ORBIT_DEF = {
    "The eigenvector of the qutrit Fourier transform with eigenvalue 1. The "
    "qutrit analogue of the qubit H-type state, and like it the natural target "
    "of distillation.",
-   "The published exponent is log&#8323;(245595459744100)/72, from one list of "
-   "stabilizer states on 72 qutrits that spans the 72nd power of every state "
-   "a|0&rang; + b(|1&rang; + |2&rang;) (Tang, Zhu, Bai, and Wang, arXiv:2612.26983). "
+   "The published exponent is strictly below 0.3993, from a pure-kernel Lean 4 "
+   "tetrahedral-interpolation bound covering the symmetric subspace "
+   "Sym<sup>n</sup>(V<sub>+</sub>) of parity-even qutrit states "
+   "a|0&rang; + b(|1&rang; + |2&rang;) (Hunt, doi:10.5281/zenodo.25641975), "
+   "improving on the 72-qutrit bound log&#8323;(245595459744100)/72 = 0.4189 "
+   "of Tang, Zhu, Bai, and Wang (arXiv:2612.26983). "
    "The m=4 cell sits at 8; rank 6 terminates at exactly "
    "&radic;(70&minus;37&radic;3)/12, identified to fifteen digits across five "
    "runs on two independent engines."),

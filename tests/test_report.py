@@ -53,7 +53,7 @@ def test_baselines_match_their_formulas_and_name_a_source():
     """The last number in each displayed formula is the baseline to the places
     shown, and each published exponent has an entry in docs/refs.bib."""
     site = report.site
-    keys = {r["key"] for r in site.parse_bib(os.path.join(ROOT, "docs", "refs.bib"))}
+    refs = {r["key"]: r for r in site.parse_bib(os.path.join(ROOT, "docs", "refs.bib"))}
     for orbit in site.ORBIT_ORDER:
         base, _ = site.BASELINE[orbit]
         shown = re.findall(r"\d+\.\d+|\d+$", site.BASE_TEX[orbit])[-1]
@@ -62,7 +62,10 @@ def test_baselines_match_their_formulas_and_name_a_source():
         if orbit in site.UNPUBLISHED:
             assert orbit not in report.PUBLISHED_REF
         else:
-            assert report.PUBLISHED_REF[orbit] in keys, orbit
+            key = report.PUBLISHED_REF[orbit]
+            assert key in refs, orbit
+            rendered = report._ref(refs, key)
+            assert "https://" in rendered, (orbit, key, rendered)
 
 
 def test_exponent_open_orbit():
