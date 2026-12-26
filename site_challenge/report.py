@@ -562,9 +562,7 @@ def report_page(comparison, cells, table, curve, evidence, refs, generated, head
                  f"<td><span class='{cls}'>{r['verdict']}</span></td></tr>")
     o.append("</tbody></table></div>")
     o.append("<p>The Norrell and T&#8323; exponents are from "
-             f"{_ref(refs, 'tang2026recursive')} (with the Norrell bound "
-             f"independently formalized in Lean 4 by {_ref(refs, 'hunt2026tetrahedral')}). "
-             "The same Tang et al. paper bounds every single-qubit "
+             f"{_ref(refs, 'tang2026recursive')}. The same paper bounds every single-qubit "
              "state below 0.39, which is the value shown for the H-type and &radic;T orbits "
              "and the cat family. The H&#8323; exponent (below 0.3993) is from "
              f"{_ref(refs, 'hunt2026tetrahedral')}, the Strange exponent is from "

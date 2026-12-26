@@ -91,11 +91,10 @@ REPO = "https://github.com/unitaryfoundation/stabrank"
 
 # Published exponents hold for every m; none is read off a single cell.
 # Tang, Zhu, Bai, and Wang (arXiv:2612.26983) give N from the real root y of
-# y^3 = 3y + 6 (independently formalized in pure-kernel Lean 4 by Hunt,
-# doi:10.5281/zenodo.25641975), T3, and one bound for every single-qubit state.
-# They state that one as "below 0.39". The margin in the proof is about 1e-9,
-# so 0.39 stands for it here. Hunt (doi:10.5281/zenodo.25641975) proves a
-# pure-product exponent strictly below 0.3993 for Sym^n(V_+) and H3 in Lean 4,
+# y^3 = 3y + 6, T3, and one bound for every single-qubit state. They state
+# that one as "below 0.39". The margin in the proof is about 1e-9, so 0.39
+# stands for it here. Hunt (doi:10.5281/zenodo.25641975) proves an exponent
+# below 0.3993 for every qutrit state a|0> + b(|1> + |2>) (including H3),
 # improving on the 0.4189 bound of Tang et al. The qubit_T value is from
 # Bevins (arXiv:2610.17500) and the S value from Labib and Russo
 # (arXiv:2605.28586).
@@ -201,7 +200,7 @@ ORBIT_DEF = {
    "magnitude, so unlike T3 its amplitudes are not all of equal modulus.",
    "The published exponent is half the base-three logarithm of the real root of "
    "y&sup3; = 3y + 6 (Tang, Zhu, Bai, and Wang, arXiv:2612.26983; independently "
-   "formalized in pure-kernel Lean 4 over single-qutrit product stabilizer states "
+   "formalized in Lean 4 over single-qutrit product stabilizer states "
    "by Hunt, doi:10.5281/zenodo.25641975). Before that it "
    "was log&#8323;4/3, shared with H&#8323;. The m=4 cell "
    "sits at 7; rank 6 bottoms out at &radic;(211/4043) across five of six "
@@ -211,9 +210,8 @@ ORBIT_DEF = {
    "The eigenvector of the qutrit Fourier transform with eigenvalue 1. The "
    "qutrit analogue of the qubit H-type state, and like it the natural target "
    "of distillation.",
-   "The published exponent is strictly below 0.3993, from a pure-kernel Lean 4 "
-   "tetrahedral-interpolation bound covering the symmetric subspace "
-   "Sym<sup>n</sup>(V<sub>+</sub>) of parity-even qutrit states "
+   "The published exponent is strictly below 0.3993, from a Lean 4 "
+   "tetrahedral-interpolation bound covering every qutrit state "
    "a|0&rang; + b(|1&rang; + |2&rang;) (Hunt, doi:10.5281/zenodo.25641975), "
    "improving on the 72-qutrit bound log&#8323;(245595459744100)/72 = 0.4189 "
    "of Tang, Zhu, Bai, and Wang (arXiv:2612.26983). "
