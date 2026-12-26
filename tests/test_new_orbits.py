@@ -370,11 +370,16 @@ def test_site_constants_cover_the_orbits():
         for table in (site.BASELINE, site.SYSTEM, site.ORBIT_TEX, site.BASE_TEX,
                       site.ORBIT_DEF, site.COLOR, site.ORB_TEX_NAME):
             assert orbit in table
-    assert site.BASELINE["qubit_sqrtT"][0] == 0.5 and site.BASELINE["CS"][0] == 1.0
+    assert site.BASELINE["qubit_sqrtT"][0] == 0.39 and site.BASELINE["CS"][0] == 1.0
     assert "CS" in site.UNPUBLISHED and "qubit_sqrtT" not in site.UNPUBLISHED
     assert site.SYSTEM["CS"] == "two-qubit"
-    # the next cell that would beat the sqrt(T) baseline is rank 5 at m = 5
-    cells = {("qubit_sqrtT", m, "lower"): {"sub": {"rank": r}}
-             for m, r in ((1, 2), (2, 3), (3, 4), (4, 4))}
-    tgt = site.next_target("qubit_sqrtT", 0.5, cells, lead="")
-    assert "5 at m=5" in tgt
+    # chi >= m + 1 is on the board for m = 1 to 10. It excludes every rank that
+    # would beat 0.39 at m <= 8, and rank 14 at m = 10 has the lowest exponent
+    # of the cells that are left.
+    cells = {("qubit_sqrtT", m, "lower"): {"sub": {"rank": m + 1}} for m in range(1, 11)}
+    base = site.BASELINE["qubit_sqrtT"][0]
+    below = {k: v for k, v in cells.items() if k[1] <= 8}
+    for m in range(9, 13):
+        below[("qubit_sqrtT", m, "lower")] = {"sub": {"rank": 2 ** m}}
+    assert "at m=" not in site.next_target("qubit_sqrtT", base, below, lead="")
+    assert "14 at m=10" in site.next_target("qubit_sqrtT", base, cells, lead="")

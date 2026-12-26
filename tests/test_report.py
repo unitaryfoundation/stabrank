@@ -5,6 +5,7 @@ and the cost aggregation from a fake run log joined with compute blocks.
 """
 
 import os
+import re
 import sys
 
 import pytest
@@ -46,6 +47,22 @@ def test_exponent_verdicts():
         rows + [row("S-m6-upper-7v", "S", 6, "upper", 7, "verified", gamma=0.29)],
         baseline=BASE, orbits=["S"])
     assert out[0]["verdict"] == "beats" and out[0]["best"]["rank"] == 7
+
+
+def test_baselines_match_their_formulas_and_name_a_source():
+    """The last number in each displayed formula is the baseline to the places
+    shown, and each published exponent has an entry in docs/refs.bib."""
+    site = report.site
+    keys = {r["key"] for r in site.parse_bib(os.path.join(ROOT, "docs", "refs.bib"))}
+    for orbit in site.ORBIT_ORDER:
+        base, _ = site.BASELINE[orbit]
+        shown = re.findall(r"\d+\.\d+|\d+$", site.BASE_TEX[orbit])[-1]
+        places = len(shown.partition(".")[2])
+        assert float(shown) == round(base, places), orbit
+        if orbit in site.UNPUBLISHED:
+            assert orbit not in report.PUBLISHED_REF
+        else:
+            assert report.PUBLISHED_REF[orbit] in keys, orbit
 
 
 def test_exponent_open_orbit():

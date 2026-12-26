@@ -9,16 +9,16 @@ Ten orbits and one family track are open, with the exponent each one is measured
 | orbit | state | `gamma` measured against |
 |---|---|---|
 | `S` | Strange | `log_3(2)/2` = 0.3155 |
-| `N` | Norrell | `log_3(4)/3` = 0.4206 |
-| `H3` | qutrit Hadamard eigenvector | `log_3(4)/3` = 0.4206 |
-| `T3` | qutrit T-type, the face centre | `1/2` = 0.5000 |
-| `qubit_H` | qubit H-type, the edge centre | `log_2(3)/4` = 0.3962 |
-| `qubit_T` | qubit Bravyi-Kitaev T-type | `log_2(3)/4` = 0.3962 |
+| `N` | Norrell | `log_3(y)/2` = 0.3899, `y` the real root of `y^3 = 3y + 6` |
+| `H3` | qutrit Hadamard eigenvector | `log_3(245595459744100)/72` = 0.4189 |
+| `T3` | qutrit T-type, the face centre | `log_3(1.6777)` = 0.4710 |
+| `qubit_H` | qubit H-type, the edge centre | `0.39`, a bound on every single-qubit state |
+| `qubit_T` | qubit Bravyi-Kitaev T-type | `3/8` = 0.3750 |
 | `T5` | ququint T-type, cubic phase `x^3` over `F_5` | `log_5(3)` = 0.6826, single-copy product bound; no published exponent |
-| `qubit_sqrtT` | sqrt(T) state `(\|0> + e^{i pi/8}\|1>)/sqrt 2`, the fourth level of the Clifford hierarchy | `1/2`, the every-angle bound of Qassim, Pashayan, and Gosset (Theorem 2) |
+| `qubit_sqrtT` | sqrt(T) state `(\|0> + e^{i pi/8}\|1>)/sqrt 2`, the fourth level of the Clifford hierarchy | `0.39`, a bound on every single-qubit state |
 | `CS` | two-qubit controlled-S magic state `CS\|++> = (\|00> + \|01> + \|10> + i\|11>)/2`, width 2 | `log_2(2)` = 1, single-copy product bound; no published exponent |
 | `CCZ` | three-qubit controlled-controlled-Z magic state `CCZ\|+++> = 8^(-1/2) sum_{abc} (-1)^{abc} \|abc>`, width 3 | `log_2(2)` = 1, single-copy product bound; no published exponent |
-| `cat` | magic cat state `\|cat_m> = (\|T>^m + \|T_perp>^m)/sqrt 2`, `m` the qubit count | `log_2(3)/4` = 0.3962 through the implied H-type exponent `log_2(chi(cat_m))/(m - 2)` |
+| `cat` | magic cat state `\|cat_m> = (\|T>^m + \|T_perp>^m)/sqrt 2`, `m` the qubit count | `0.39` through the implied H-type exponent `log_2(chi(cat_m))/(m - 2)` |
 
 A family track is indexed by the qubit count `m` rather than by copies of one state, so its cells are not tensor powers and `gamma = log_p(r)/m` does not apply. For `cat` the board shows instead the exponent a cat cell implies for the qubit orbits: gluing copies of `|cat_m>` through the stabilizer bra `<cat_2|` gives `chi(cat_{l(m-2)+2}) <= chi(cat_m)^l`, and `chi(T^m)/2 <= chi(cat_m) <= chi(T^m)` (Qassim, Pashayan, and Gosset, Eq. 4), so a rank-`r` decomposition of `|cat_m>` gives `gamma <= log_2(r)/(m - 2)` for the H-type orbit; the m = 2 cell implies nothing. Every cat bound file otherwise follows the same schema, with `m` the number of qubits. Section 6 of `docs/notes/new_orbits_design.md` has the derivation and the list of what in the pipeline is adapted to the family.
 
@@ -26,9 +26,11 @@ Seven of the ten orbits are measured against a published exponent. No exponent h
 
 `CS` (width 2) and `CCZ` (width 3) are multi-qubit orbits. `m` counts copies of the multi-qubit state, so a bound at `m` lives on `2m` qubits for `CS` and `3m` qubits for `CCZ`, every witness term is parametrized over `F_2^(wm)`, and `gamma = log_2(r)/m` is still per copy. For `CS`, the symmetry reduction of `rank_exclusion.py` uses the two-qubit Clifford group and the slice-and-lift lemma has a block form (`slice_lift.lifts_qubit_block`, slicing along a whole copy). For `CCZ`, `rank_exclusion.local_clifford_group` raises for width 3 (the three-qubit Clifford group is too large to close explicitly), so `all_decompositions` and the slice-and-lift pipeline cannot run on `CCZ`; a `CCZ` lower bound needs a standalone certificate script. `validate_bounds.py` caps `CS` at `m <= 4` (4^m amplitudes) and `CCZ` at `m <= 3` (8^m amplitudes). `ORBIT_WIDTH` in `verify_challenge/stabrank_verify.py` is the table.
 
-The exponent of the `qubit_H` and `qubit_T` orbits is the asymptotic value of the contracted cat-state family of Qassim, Pashayan, and Gosset (arXiv:2106.07740), not the exponent of any single cell. Kissinger, van de Wetering, and Vilmart (arXiv:2202.09202) restate that family in the ZX-calculus and add a partial decomposition of `|T>^5` into three terms that each keep one `|T>`, so `chi(T^t) <= 3 chi(T^(t-4))`; on the board that gives `chi(H^7) <= 9`, `chi(H^8) <= 12`, and the glued `|cat_10>` gives `chi(H^10) <= 18` (0.4170), all as verified witnesses. The finite-`m` values approach `log_2(3)/4` from above and none of them beats it.
+No published exponent is the exponent of a single cell. Tang, Zhu, Bai, and Wang (arXiv:2612.26983) prove the `N`, `H3`, and `T3` values. They also show that, for some constant `d > 0`, `O(2^((0.39 - d) m))` stabilizer states span the symmetric subspace of `m` qubits. That covers every single-qubit state, so it sets the baseline for `qubit_H`, `qubit_sqrtT`, and `cat`. The margin in the proof is about `10^-9`, so the board uses 0.39. The `qubit_T` value is from Bevins (arXiv:2610.17500) and the `S` value from Labib and Russo (arXiv:2605.28586).
 
-For `qubit_sqrtT` the published value is Theorem 2 of the same paper, `chi(R_theta^{ot m}) = O(2^{m/2})` for every single-qubit phase state, so its baseline is `1/2`. Its lower bounds `chi(|sqrtT>^m) >= min(4, m + 1)` are exact by a Galois argument (`verify_challenge/cert_sqrtt_galois.py`: a stabilizer span is defined over `Q(i)` and so contains the four conjugates of the target under `Gal(Q(zeta_16)/Q(i))`), and the cells that would beat `1/2` are `chi <= 5` at `m = 5` and `chi <= 7` at `m = 6`.
+The best `qubit_H` cells come from the contracted cat-state family of Qassim, Pashayan, and Gosset (arXiv:2106.07740), whose asymptotic exponent is `log_2(3)/4` = 0.3962. Kissinger, van de Wetering, and Vilmart (arXiv:2202.09202) restate that family in the ZX-calculus and add a partial decomposition of `|T>^5` into three terms that each keep one `|T>`, so `chi(T^t) <= 3 chi(T^(t-4))`; on the board that gives `chi(H^7) <= 9`, `chi(H^8) <= 12`, and the glued `|cat_10>` gives `chi(H^10) <= 18` (0.4170), all as verified witnesses.
+
+For `qubit_sqrtT` the lower bounds `chi(|sqrtT>^m) >= min(4, m + 1)` are exact by a Galois argument (`verify_challenge/cert_sqrtt_galois.py`: a stabilizer span is defined over `Q(i)` and so contains the four conjugates of the target under `Gal(Q(zeta_16)/Q(i))`), and later certificates give `chi >= m + 1` for `m = 4` to `10`. Those bounds exclude every rank that would beat 0.39 at `m <= 8`. The first cells that would are `chi <= 11` at `m = 9` and `chi <= 14` at `m = 10`.
 
 ## Five tiers, and only `cited` holds no record
 

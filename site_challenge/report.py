@@ -34,11 +34,11 @@ REPO = site.REPO
 
 # The bibliography key behind each published exponent (docs/refs.bib).
 PUBLISHED_REF = {
-    "S": "labib2026stabilizer", "N": "labib2026stabilizer",
-    "H3": "labib2026stabilizer", "T3": "labib2026stabilizer",
-    "qubit_H": "qassim2021improved", "qubit_T": "qassim2021improved",
-    "qubit_sqrtT": "qassim2021improved",
-    "cat": "qassim2021improved",
+    "S": "labib2026stabilizer", "N": "tang2026recursive",
+    "H3": "tang2026recursive", "T3": "tang2026recursive",
+    "qubit_H": "tang2026recursive", "qubit_T": "bevins2026three",
+    "qubit_sqrtT": "tang2026recursive",
+    "cat": "tang2026recursive",
 }
 
 # Shown in place of a reference for an orbit with no published exponent, whose
@@ -557,10 +557,12 @@ def report_page(comparison, cells, table, curve, evidence, refs, generated, head
                  f"<td class=num>{gap}</td>"
                  f"<td><span class='{cls}'>{r['verdict']}</span></td></tr>")
     o.append("</tbody></table></div>")
-    o.append("<p>The published exponents are the four qutrit values of "
-             f"{_ref(refs, 'labib2026stabilizer')}, for the H-type and T-type qubit "
-             f"orbits the contracted-cat-state exponent of {_ref(refs, 'qassim2021improved')}, "
-             "and for &radic;T the every-angle bound 1/2 of the same paper's Theorem 2. "
+    o.append("<p>The Norrell, H&#8323;, and T&#8323; exponents are from "
+             f"{_ref(refs, 'tang2026recursive')}. The same paper bounds every single-qubit "
+             "state below 0.39, which is the value shown for the H-type and &radic;T orbits "
+             "and the cat family. The Strange exponent is from "
+             f"{_ref(refs, 'labib2026stabilizer')} and the qubit T-type exponent from "
+             f"{_ref(refs, 'bevins2026three')}. "
              "No exponent has been published for any p = 5 state or for the multi-qubit CS "
              "and CCZ orbits, so the T&#8325; baseline is the single-copy product bound "
              "log&#8325;3 from &chi;(T&#8325;) = 3 and the CS and CCZ baselines are "

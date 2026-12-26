@@ -89,27 +89,33 @@ BOUNDS = os.path.join(ROOT, "bounds")
 CERTS = os.path.join(ROOT, "certs")
 REPO = "https://github.com/unitaryfoundation/stabrank"
 
+# Published exponents hold for every m; none is read off a single cell.
+# Tang, Zhu, Bai, and Wang (arXiv:2612.26983) give N from the real root y of
+# y^3 = 3y + 6, H3 from a list on 72 qutrits, T3, and one bound for every
+# single-qubit state. They state that one as "below 0.39". The margin in the
+# proof is about 1e-9, so 0.39 stands for it here. The qubit_T value is from
+# Bevins (arXiv:2610.17500) and the S value from Labib and Russo
+# (arXiv:2605.28586).
+_NORRELL_Y = (3 + math.sqrt(8)) ** (1 / 3) + (3 - math.sqrt(8)) ** (1 / 3)
+_EVERY_QUBIT_STATE = (0.39, "0.39")
 BASELINE = {
     "S": (math.log(2, 3) / 2, "log₃2/2"),
-    "N": (math.log(4, 3) / 3, "log₃4/3"),
-    "H3": (math.log(4, 3) / 3, "log₃4/3"),
-    "T3": (0.5, "1/2"),
-    "qubit_H": (math.log(3, 2) / 4, "log₂3/4"),
-    "qubit_T": (math.log(3, 2) / 4, "log₂3/4"),
+    "N": (math.log(_NORRELL_Y, 3) / 2, "0.3899"),
+    "H3": (math.log(245595459744100, 3) / 72, "0.4189"),
+    "T3": (math.log(1.6777, 3), "log₃1.6777"),
+    "qubit_H": _EVERY_QUBIT_STATE,
+    "qubit_T": (3 / 8, "3/8"),
     # No exponent has been published for any p = 5 state. The baseline is the
     # single-copy product bound from chi(T5) = 3, and every page says so.
     "T5": (math.log(3, 5), "log₅3"),
-    # Every single-qubit phase state has exponent at most 1/2 (Qassim,
-    # Pashayan, and Gosset, Theorem 2), which is the published value for the
-    # sqrt(T) orbit until something sharper appears.
-    "qubit_sqrtT": (0.5, "1/2"),
+    "qubit_sqrtT": _EVERY_QUBIT_STATE,
     # No exponent has been published for the two-qubit CS or three-qubit CCZ
     # orbits; each baseline is the single-copy product bound from chi = 2.
     "CS": (1.0, "log₂2"),
     "CCZ": (1.0, "log₂2"),
     # The cat family is measured against the qubit exponent it implies:
     # log_2 chi(cat_m)/(m - 2), see exponent_copies in stabrank_verify.
-    "cat": (math.log(3, 2) / 4, "log₂3/4"),
+    "cat": _EVERY_QUBIT_STATE,
 }
 # Orbits whose baseline is a product bound rather than a published exponent.
 UNPUBLISHED = {"T5", "CS", "CCZ"}
@@ -165,16 +171,16 @@ ORBIT_TEX = {
 
 BASE_TEX = {
  "S": r"\gamma \le \tfrac{\log_3 2}{2} \approx 0.3155",
- "N": r"\gamma \le \tfrac{\log_3 4}{3} \approx 0.4206",
- "H3": r"\gamma \le \tfrac{\log_3 4}{3} \approx 0.4206",
- "T3": r"\gamma \le \tfrac{1}{2} = 0.5000",
- "qubit_H": r"\gamma \le \tfrac{\log_2 3}{4} \approx 0.3963",
- "qubit_T": r"\gamma \le \tfrac{\log_2 3}{4} \approx 0.3963",
+ "N": r"\gamma \le 0.3899",
+ "H3": r"\gamma \le 0.4189",
+ "T3": r"\gamma \le \log_3 1.6777 \approx 0.4710",
+ "qubit_H": r"\gamma < 0.39",
+ "qubit_T": r"\gamma \le \tfrac{3}{8} = 0.3750",
  "T5": r"\gamma \le \log_5 3 \approx 0.6826",
- "qubit_sqrtT": r"\gamma \le \tfrac{1}{2} = 0.5000",
+ "qubit_sqrtT": r"\gamma < 0.39",
  "CS": r"\gamma \le \log_2 2 = 1",
  "CCZ": r"\gamma \le \log_2 2 = 1",
- "cat": r"\gamma \le \tfrac{\log_2 3}{4} \approx 0.3963",
+ "cat": r"\gamma < 0.39",
 }
 
 ORBIT_DEF = {
@@ -190,7 +196,9 @@ ORBIT_DEF = {
  "N": ("(|0&rang; + |1&rang; &minus; 2|2&rang;)/&radic;6",
    "The Norrell state. Real amplitudes, one of them twice the others in "
    "magnitude, so unlike T3 its amplitudes are not all of equal modulus.",
-   "Shares the published exponent log&#8323;4/3 with H&#8323;. Its m=4 cell "
+   "The published exponent is half the base-three logarithm of the real root of "
+   "y&sup3; = 3y + 6 (Tang, Zhu, Bai, and Wang, arXiv:2612.26983). Before that it "
+   "was log&#8323;4/3, shared with H&#8323;. The m=4 cell "
    "sits at 7; rank 6 bottoms out at &radic;(211/4043) across five of six "
    "independent anneals, with a deeper basin at &radic;(419/8559)."),
  "H3": ("&radic;((3+&radic;3)/6)&nbsp;|0&rang; + "
@@ -198,7 +206,10 @@ ORBIT_DEF = {
    "The eigenvector of the qutrit Fourier transform with eigenvalue 1. The "
    "qutrit analogue of the qubit H-type state, and like it the natural target "
    "of distillation.",
-   "Its m=4 cell sits at 8; rank 6 terminates at exactly "
+   "The published exponent is log&#8323;(245595459744100)/72, from one list of "
+   "stabilizer states on 72 qutrits that spans the 72nd power of every state "
+   "a|0&rang; + b(|1&rang; + |2&rang;) (Tang, Zhu, Bai, and Wang, arXiv:2612.26983). "
+   "The m=4 cell sits at 8; rank 6 terminates at exactly "
    "&radic;(70&minus;37&radic;3)/12, identified to fifteen digits across five "
    "runs on two independent engines."),
  "T3": ("(|0&rang; + &omega;&#8329;|1&rang; + &omega;&#8329;&sup2;|2&rang;)/&radic;3, "
@@ -209,7 +220,9 @@ ORBIT_DEF = {
    "needs an exponentially increasing subsequence of amplitude moduli.",
    "The only orbit whose amplitudes leave Q(&omega;&#8323;), living instead in "
    "Q(&omega;&#8329;). That extra field degree is what a Galois argument can "
-   "exploit, and it is where the certified &chi; &ge; 6 at m=3 comes from."),
+   "exploit, and it is where the certified &chi; &ge; 6 at m=3 comes from. The "
+   "published exponent is log&#8323;1.6777 (Tang, Zhu, Bai, and Wang, arXiv:2612.26983), "
+   "down from the 1/2 that three terms at two copies give."),
  "qubit_H": ("cos(&pi;/8)|0&rang; + sin(&pi;/8)|1&rang;",
    "The qubit H-type state, the edge centre of the stabilizer octahedron. "
    "Clifford-equivalent to the phase state (|0&rang; + "
@@ -218,9 +231,10 @@ ORBIT_DEF = {
    "The most studied cell in the field: &chi; &le; 7 at six copies underpins "
    "the standard 2<sup>0.47n</sup> figure, and the cat-state rank 6 there "
    "(exponent 0.431, Qassim, Pashayan, and Gosset, arXiv:2106.07740) refuted "
-   "the conjecture that 7 was optimal. The published exponent log&#8322;3/4 "
-   "comes from their asymptotic contracted-cat-state family rather than from any "
-   "single m, so every finite-m entry here sits above it. The ZX restatement "
+   "the conjecture that 7 was optimal. Their contracted-cat-state family gives "
+   "the exponent log&#8322;3/4 = 0.3962. The published exponent is now below 0.39, "
+   "from a construction that covers every single-qubit state (Tang, Zhu, Bai, and Wang, arXiv:2612.26983). "
+   "Both are asymptotic, and every finite-m entry here sits above them. The ZX restatement "
    "of Kissinger, van de Wetering, and Vilmart (arXiv:2202.09202) adds a "
    "partial decomposition of |T&rang;<sup>&otimes;5</sup> into three terms "
    "that each keep one |T&rang;, so &chi;(T<sup>t</sup>) &le; "
@@ -231,6 +245,8 @@ ORBIT_DEF = {
    "The qubit Bravyi-Kitaev T-type state, the face centre of the stabilizer "
    "octahedron. A different Clifford orbit from the H-type despite the "
    "overloaded name.",
+   "The published exponent is 3/8 (Bevins, arXiv:2610.17500), from a substitution "
+   "that adds eight copies and multiplies the number of terms by eight. "
    "Rank 5 at six copies is conjectured impossible, with search terminating at "
    "exactly &radic;(5/6)&nbsp;sin(&pi;/12)."),
  "T5": ("5<sup>&minus;1/2</sup> &sum;<sub>x</sub> &omega;&#8325;<sup>x&sup3;</sup>|x&rang;",
@@ -264,15 +280,17 @@ ORBIT_DEF = {
    "that extra degree is what the Galois argument uses: a stabilizer span "
    "containing |&radic;T&rang;<sup>&otimes;m</sup> contains its four conjugates, "
    "so &chi; &ge; min(4, m+1) exactly and with no search.",
-   "The published exponent is 1/2, Theorem 2 of Qassim, Pashayan, and Gosset "
-   "(arXiv:2106.07740): &chi;(R<sub>&theta;</sub><sup>&otimes;m</sup>) = "
-   "O(2<sup>m/2</sup>) for every angle &theta;. The small cells take the generic "
-   "single-qubit values: &chi; = 2, 3, 4 at one to three copies (one more than the "
-   "T state at two and three) and 4 &le; &chi; &le; 5 at four, the upper bounds "
-   "from product stabilizer states spanning the symmetric subspace. The question "
-   "the orbit asks is whether a finer phase is dearer per copy than T's "
-   "log&#8322;3/4; the cells that would beat 1/2 are &chi; &le; 5 at m = 5 and "
-   "&chi; &le; 7 at m = 6."),
+   "The published exponent is below 0.39 and covers every single-qubit state: for "
+   "some &delta; &gt; 0, O(2<sup>(0.39&minus;&delta;)m</sup>) stabilizer states span "
+   "the symmetric subspace of m qubits (Tang, Zhu, Bai, and Wang, arXiv:2612.26983). Before that it was 1/2, Theorem 2 of "
+   "Qassim, Pashayan, and Gosset (arXiv:2106.07740). The small cells take the generic "
+   "single-qubit values, &chi; = 2, 3, 4, 5, and 6 at one to five copies, with the "
+   "upper bounds from product stabilizer states spanning the symmetric subspace. "
+   "At two, three, and four copies that is one more than for the T state. The question "
+   "the orbit asks is whether a finer phase is dearer per copy than T, which has "
+   "the same published exponent. Up to eight copies the lower bounds exclude every "
+   "rank that would beat 0.39. The first cells that would are &chi; &le; 11 at m = 9 "
+   "and &chi; &le; 14 at m = 10."),
  "CS": ("(|00&rang; + |01&rang; + |10&rang; + i|11&rang;)/2",
    "The controlled-S magic state CS|++&rang;, the first two-qubit orbit on the "
    "board: m copies live on 2m qubits and &gamma; = log&#8322;(rank)/m is still "
@@ -294,8 +312,8 @@ ORBIT_DEF = {
    "0.7925. Comparison lines from the literature: the extent exponent "
    "log&#8322;(8/5) = 0.678 (F(CS) = 5/8 and &xi;(CS) = 8/5 by the "
    "Clifford-magic-state theorem of arXiv:1808.00128, an approximate-rank "
-   "exponent, not a bound on &chi;), and 3&nbsp;log&#8322;3/4 = 1.19 for "
-   "synthesising CS from three T gates."),
+   "exponent, not a bound on &chi;), and 3 &times; 0.39 = 1.17 for "
+   "synthesizing CS from three T gates."),
  "CCZ": ("8<sup>&minus;1/2</sup> &sum;<sub>abc</sub> (&minus;1)<sup>abc</sup> |abc&rang;",
    "The controlled-controlled-Z magic state CCZ|+++&rang;, local-Clifford "
    "equivalent to Toffoli|++0&rang; and the first three-qubit orbit on the "
@@ -308,7 +326,7 @@ ORBIT_DEF = {
    "lines from the literature: the extent exponent log&#8322;(16/9) &approx; "
    "0.830 (Bravyi et al., arXiv:1808.00128, F(CCZ) = 9/16 and &xi;(CCZ) = 16/9, "
    "an approximate-rank exponent rather than a bound on &chi;), and "
-   "4&nbsp;log&#8322;3/4 &approx; 1.585 for synthesising CCZ from four T gates."),
+   "4 &times; 0.39 = 1.56 for synthesizing CCZ from four T gates."),
  "cat": ("(|T&rang;<sup>&otimes;m</sup> + |T<sub>&perp;</sub>&rang;<sup>&otimes;m</sup>)/&radic;2",
    "The magic cat state of Qassim, Pashayan, and Gosset (arXiv:2106.07740, "
    "Eq. 3): the equal superposition of |T&rang;<sup>&otimes;m</sup> and "
@@ -318,14 +336,15 @@ ORBIT_DEF = {
    "count m, not a tensor power: each m is one state, and the schema's m is the "
    "number of qubits. |cat&#8322;&rang; = (|00&rang; + i|11&rang;)/&radic;2 is a "
    "stabilizer state, so the track starts at m = 2.",
-   "The family carries the published qubit exponent. Gluing copies of "
+   "Gluing copies of "
    "|cat<sub>m</sub>&rang; through the stabilizer bra &lang;cat&#8322;| gives "
    "|cat<sub>l(m&minus;2)+2</sub>&rang; in &chi;(cat<sub>m</sub>)<sup>l</sup> terms, "
    "and &chi;(T<sup>&otimes;m</sup>)/2 &le; &chi;(cat<sub>m</sub>) &le; "
    "&chi;(T<sup>&otimes;m</sup>) (their Eq. 4), so a rank-r decomposition of "
    "|cat<sub>m</sub>&rang; gives &gamma; &le; log&#8322;(r)/(m&minus;2) for the "
    "H-type orbit; that is the number in the &gamma; column here, and at m = 6, "
-   "rank 3, it is the published log&#8322;3/4. The values are their Table 1: "
+   "rank 3, it is log&#8322;3/4 = 0.3962, the published qubit exponent until the bound "
+   "below 0.39 for every single-qubit state (Tang, Zhu, Bai, and Wang, arXiv:2612.26983). The values are their Table 1: "
    "&chi; = 1, 2, 2, 3, 3 at m = 2 to 6 (exact) and &chi; &le; 6 at m = 7, 8. "
    "The decompositions the papers write out (m = 2, 4, 6, the &lang;cat&#8322;| "
    "contraction at m = 8, and the &lang;0| projections to m = 3, 5, 7, also in "
@@ -672,7 +691,7 @@ def progress_chart(entries):
     def Y(g):  return T + (hi - g) / (hi - lo) * (H - T - B)
 
     o = [f"<svg class=chart viewBox='0 0 {W} {H}' role='img' "
-         f"aria-label='best known per-copy exponent by orbit over time'>"]
+         f"aria-label='best per-copy exponent on the board by orbit over time'>"]
     # horizontal gridlines at real gamma values
     ticks = [round(lo + i * (hi - lo) / 4, 3) for i in range(5)]
     for t in ticks:
@@ -1449,7 +1468,7 @@ def build(no_verify=False, jobs=None):
 
     # ---- the graph, first thing on the page
     o.append("<h2>Record progress</h2>")
-    o.append("<p class=h2sub>Best known per-copy exponent &gamma; for each orbit. "
+    o.append("<p class=h2sub>Best per-copy exponent &gamma; on the board for each orbit. "
              "Lower is better; a line steps down when a submission improved that "
              "orbit's best bound.</p>")
     o.append("<div class=chartbox>" + progress_chart(entries) + "</div>")
