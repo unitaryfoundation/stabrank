@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.1",
+  "orbit": "qubit_sqrtT",
+  "m": 6,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_sqrt_phase_six.py",
+    "expect": "CERTIFIED chi(qubit_sqrtT^6) >= 8",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Natsuki Yamaguchi (Copull)",
+    "github": ["CYBELYSIA"],
+    "reference": "research/sqrt_phase_six/proof.md",
+    "date": "2027-01-01",
+    "method": "Two successive Pauli measurements, a four-column Galois descent and purity of complementary marginal states force an impossible equality of two amplitudes.",
+    "compute": {"hardware": "Shared Linux CPU. Single-process projected dictionary and label searches. Aggregate CPU usage not metered."}
+  },
+  "notes": "Raises the lower bound from 7 to 8, meeting the existing upper witness of Fedor Kuyanov. All 3465 signed checks are covered by 18 representatives. The certificate generates 36720 four-qubit rays and 75735 five-qubit label spaces. Projection to a prime field uses a proved determinant norm bound and one-sided filters. No stored search data or numerical margins. Positive controls include all six one-qubit stabilizer products at five copies. Requires a C99 compiler."
+}
