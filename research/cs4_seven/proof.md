@@ -62,5 +62,3 @@ $$
 A kernel vector with a largest nonzero coordinate is impossible by the triangle inequality in that row. Yet $Sc=f^{\otimes 4}$ would give $S^\dagger H S c=0$ with $c\ne0$. This proves the claimed lower bound. The existing nine-term upper witness leaves the rank-eight case undecided.
 
 The function **positive_control** tests the [three-term two-copy identity](../../bounds/CS-m2-upper-3.json) on all sixteen entries, and distinguishes controlled-Z from controlled-S on the full plane. The script also checks that discarding the real/imaginary information would fail the row test. All checks use integers. Run it from the repository root with Python on verify_challenge/cert_cs4_seven.py.
-
-The companion [Copull proof collection](https://github.com/copull-ai/proofs) is the intended home for a separate Lean 4.36.0 treatment of the arithmetic and restriction lemmas. This submission claims the exact certificate tier and has no dependency on that collection.
