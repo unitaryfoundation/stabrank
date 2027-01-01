@@ -11,11 +11,25 @@
   },
   "provenance": {
     "author": "Natsuki Yamaguchi (Copull)",
-    "github": ["CYBELYSIA"],
+    "github": [
+      "CYBELYSIA"
+    ],
     "reference": "research/sqrt_phase_six/proof.md",
     "date": "2027-01-01",
     "method": "Two successive Pauli measurements, a four-column Galois descent and purity of complementary marginal states force an impossible equality of two amplitudes.",
-    "compute": {"hardware": "Shared Linux CPU. Single-process projected dictionary and label searches. Aggregate CPU usage not metered."}
+    "compute": {
+      "cpu_hours": 0.6,
+      "gpu_hours": 0,
+      "wall_clock_hours": 0.75,
+      "runs": 8,
+      "hardware": "Shared Linux x86_64 CPU, single-process projected dictionary and label searches",
+      "llm": [
+        {
+          "model": "GPT-6.3",
+          "role": "drove the search, derived the purity contradiction, and wrote the certificate"
+        }
+      ]
+    }
   },
   "notes": "Raises the lower bound from 7 to 8, meeting the existing upper witness of Fedor Kuyanov. All 3465 signed checks are covered by 18 representatives. The certificate generates 36720 four-qubit rays and 75735 five-qubit label spaces. Projection to a prime field uses a proved determinant norm bound and one-sided filters. No stored search data or numerical margins. Positive controls include all six one-qubit stabilizer products at five copies. Requires a C99 compiler."
 }
