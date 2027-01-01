@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.1",
+  "orbit": "T5",
+  "m": 3,
+  "direction": "lower",
+  "rank": 7,
+  "certificate": {
+    "script": "verify_challenge/cert_t5_three_seven.py",
+    "expect": "CERTIFIED chi(T5^3) >= 7",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Natsuki Yamaguchi (Copull)",
+    "github": ["CYBELYSIA"],
+    "reference": "research/t5_three_seven/proof.md",
+    "date": "2027-01-01",
+    "method": "Weyl postselection, exact four-column exclusions, uniqueness of the four bright sum levels and a Gram bound averaged over the two conjugate pairs.",
+    "compute": {"hardware": "Shared Linux CPU. Single-process searches over projected sectors, affine support scores and incidence profiles. Aggregate CPU time not metered."}
+  },
+  "notes": "Raises the three-copy lower bound from 6 to 7, without the prior rank-five census or any stored search outputs. The certificate generates 3900 two-site rays and 4060 one-site triples, computes 74 sectors and checks all Gram profiles using integers. A split prime larger than the norm bound preserves every needed independent set. Positive controls recover the four actual four-term exceptions and a singular comparison matrix is rejected. Requires a C99 compiler."
+}
