@@ -137,5 +137,3 @@ $$
 $$
 
 This contradiction rules out the seven-column span.
-
-The companion Lean 4.36.0 development `MagicStateStabilizerRank.lean` is intended for the [Copull proof collection](https://github.com/copull-ai/proofs). It includes `pivot_trace` and `gram_exclusion` for positive pivots. The spectral estimates, graph enumeration and finite tests here require no external proof files.
