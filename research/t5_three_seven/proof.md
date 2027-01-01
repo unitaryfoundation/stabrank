@@ -127,5 +127,3 @@ $$
 Yet $I-R-bb^T$ is positive definite in every allowed case. **profiles** chooses three groups (including empty ones), permits intersections of size at most one and sorts the six membership masks. This gives 32 profiles, allowing redundant permutations. **high_choices** gives all allowed choices of aligned vertices. **gram_tests** checks the rational bounds and all 297 scaled integer matrices $10^6(I-R-bb^T)$. **positive** uses fraction-free elimination, verifying every division and positivity of every leading principal minor. The controls include a singular matrix which must be rejected.
 
 It follows that $1\ge C^T(I-R)C>(b^T C)^2\ge1$ since $C\ne0$. This contradiction proves the bound.
-
-The [Copull proof collection](https://github.com/copull-ai/proofs) is the intended home for a companion Lean 4.36.0 development, `MagicStateStabilizerRank.lean`. Its `pivot_trace` and `gram_exclusion` lemmas describe the square-completion argument for positive pivots. The finite computations and the proof here are independent of that development.
