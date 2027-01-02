@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1",
+  "orbit": "S",
+  "m": 9,
+  "direction": "lower",
+  "rank": 10,
+  "certificate": {
+    "script": "verify_challenge/cert_strange_odd.py",
+    "expect": "CERTIFIED chi(S^9) >= 10",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Natsuki Yamaguchi (Copull)",
+    "github": [
+      "CYBELYSIA"
+    ],
+    "date": "2027-01-01",
+    "reference": "research/strange_odd/proof.md",
+    "method": "Two-site Pauli contraction, a three-site fidelity estimate and a Gram bound.",
+    "compute": {
+      "cpu_hours": 9.475e-06,
+      "gpu_hours": 0,
+      "wall_clock_hours": 1.2265763e-05,
+      "runs": 1,
+      "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Exact search for the odd-power fidelity and Gram inequalities.",
+      "llm": [
+        {
+          "model": "GPT-6.3",
+          "role": "proof search and certificate authoring"
+        }
+      ]
+    }
+  },
+  "notes": "The two-site loss uses a zero of the Strange state for each of the two nontrivial shifts. The single-column fidelity estimate and Gram comparison are rational, with both signs checked before squaring."
+}
