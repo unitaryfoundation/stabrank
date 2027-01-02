@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.1",
+  "orbit": "CS",
+  "m": 4,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_cs4_seven.py",
+    "expect": "CERTIFIED chi(CS^4) >= 8",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Natsuki Yamaguchi (Copull)",
+    "github": ["CYBELYSIA"],
+    "reference": "research/cs4_seven/proof.md, bounds/CS-m3-lower-6.json and research/cs_m4_bell/proof.md",
+    "date": "2027-01-01",
+    "method": "Seven-column exclusion by one-block postselection and the sixteen possible real/imaginary patterns of a local Pauli transition.",
+    "compute": {"hardware": "Single CPU process, no numerical search"}
+  },
+  "notes": "Raises the lower endpoint from 7 to 8. Uses Yuchen Liu's accepted three-copy lower theorem as a cited lemma. No cached data or enumeration is used for the four-copy step. The script rebuilds the two-qubit dictionary, all local contractions and the sixteen quadratic refinements, checks a planted three-term identity, and obtains 96^2 - 6^2 * 212 = 1584. The earlier argument of Mizar-107 used the weaker three-copy input 5. The rank-eight case remains open."
+}
