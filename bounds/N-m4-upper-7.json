@@ -4,6 +4,366 @@
   "m": 4,
   "direction": "upper",
   "rank": 7,
+  "witness": {
+    "terms": [
+      {
+        "k": 3,
+        "x0": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "W": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "Q": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "l": [
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "k": 4,
+        "x0": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "W": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "Q": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "l": [
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "k": 2,
+        "x0": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "W": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "Q": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "l": [
+          1,
+          1
+        ]
+      },
+      {
+        "k": 2,
+        "x0": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "W": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "Q": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "l": [
+          2,
+          1
+        ]
+      },
+      {
+        "k": 3,
+        "x0": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "W": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "Q": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "l": [
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "k": 2,
+        "x0": [
+          0,
+          2,
+          2,
+          0
+        ],
+        "W": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "Q": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "l": [
+          1,
+          2
+        ]
+      },
+      {
+        "k": 4,
+        "x0": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "W": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "Q": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "l": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "coeffs": [
+      "-sqrt(3)/8 + 3*I/8",
+      "3/8 + sqrt(3)*I/8",
+      "3/8 + sqrt(3)*I/8",
+      "3/8 + sqrt(3)*I/8",
+      "-sqrt(3)/8 + 3*I/8",
+      "3/8 + sqrt(3)*I/8",
+      "-1/8 - sqrt(3)*I/8"
+    ]
+  },
   "provenance": {
     "author": "Labib and Russo",
     "reference": "arXiv:2605.28586",
@@ -14,7 +374,7 @@
       "vprusso"
     ]
   },
-  "notes": "rank 6 floors at sqrt(211/4043) Now stated against stabRank: norrell_m4_stabRank_le_seven proves Stabilizer.stabRank IsStab |N>^4 <= 7 with all seven terms shown to be stabilizer states in the concrete sense (two 3-flats y1 = 2 and y0 = 2, three planes with two coordinates fixed at 2, and two full-support states, the phases being sums of the indicators [y_i = 2] = 2y_i^2 + y_i). With this every lean-tier qutrit upper bound on the board is a theorem about stabRank (the qubit_T m=4 module is a pointwise identity over three hand-written amplitude functions until a qubit predicate exists).",
+  "notes": "rank 6 floors at sqrt(211/4043) Now stated against stabRank: norrell_m4_stabRank_le_seven proves Stabilizer.stabRank IsStab |N>^4 <= 7 with all seven terms shown to be stabilizer states in the concrete sense (two 3-flats y1 = 2 and y0 = 2, three planes with two coordinates fixed at 2, and two full-support states, the phases being sums of the indicators [y_i = 2] = 2y_i^2 + y_i). With this every lean-tier qutrit upper bound on the board is a theorem about stabRank (the qubit_T m=4 module is a pointwise identity over three hand-written amplitude functions until a qubit predicate exists). The witness block writes out the same seven terms, transcribed from lean_proofs/LeanProofs/NorrellM4Pointwise.lean and equal up to phase to those in research/qutrit_m4_rank5/N_m4_rank7_witness.json, with the coefficients refit exactly.",
   "lean": {
     "module": "LeanProofs.M4StabRank",
     "theorem": "norrell_m4_stabRank_le_seven"
