@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "orbit": "S",
+  "m": 8,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_s_bell_moments.py",
+    "exact": true,
+    "expect": "CERTIFIED chi(S^8) >= 8"
+  },
+  "provenance": {
+    "author": "Xo1otl",
+    "reference": "research/s_bell_moments/proof.md",
+    "method": "Qutrit two-copy Bell contraction, coisotropic weight-2 exclusion over F_3^4, and quadratic second-moment Gram bound in exact Z[omega_3] arithmetic.",
+    "date": "2026-12-05",
+    "github": [
+      "Xo1otl"
+    ],
+    "compute": {
+      "llm": [
+        {
+          "model": "gemini-3-pro",
+          "role": "Derived the qutrit two-copy Bell-contraction and second-moment proof and wrote the exact Z[omega_3] certificate."
+        }
+      ]
+    }
+  },
+  "notes": "Strict improvement (+2 rank and attested -> verified) over bounds/S-m8-lower-6.json, narrowing S m=8 to 8 <= chi <= 16. At n=8, K=7 (from chi(S^6) >= 6, and independently by projection from chi(S^7) >= 8), the exact Z[omega_3] certificate excludes rank 7 directly with (a,b)=(2,3): col <= 1/18, Tr <= 7/18, mu^2 = 1/6561, squared Gram gap 1073/2916 > 0. Shared discovery cost is reported on S-m7-lower-8."
+}
