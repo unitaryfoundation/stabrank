@@ -221,7 +221,9 @@ def target_vector(orbit, m):
     out = v
     for _ in range(m - 1):
         out = sp.Matrix(sp.kronecker_product(out, v))
-    return sp.simplify(out)
+    # the entries of a power repeat, so simplify each distinct one once
+    simplified = {e: sp.simplify(e) for e in dict.fromkeys(out)}
+    return sp.ImmutableMatrix(out.rows, out.cols, [simplified[e] for e in out])
 
 
 # ------------------------------------------------------- stabilizer terms ----
@@ -348,7 +350,8 @@ def verify_upper(sub):
         acc += c * col
     diff = acc - tgt
     modes = set()
-    for d in diff:
+    # amplitudes repeat, so test each distinct difference once
+    for d in dict.fromkeys(diff):
         ok, how = is_zero(d)
         modes.add(how)
         if not ok:
