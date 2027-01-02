@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1",
+  "orbit": "qubit_T",
+  "m": 7,
+  "direction": "lower",
+  "rank": 9,
+  "certificate": {
+    "script": "verify_challenge/cert_qubit_t7_rank9.py",
+    "expect": "CERTIFIED chi(qubit_T^7) >= 9",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Natsuki Yamaguchi (Copull)",
+    "github": [
+      "CYBELYSIA"
+    ],
+    "date": "2027-01-02",
+    "reference": "research/qubit_t7_rank9/proof.md",
+    "method": "Spin reversal and a trace bound force shared even Pauli checks. Weighted Bell slices and a three-color rule exclude the six-term lifts.",
+    "compute": {
+      "cpu_hours": 0.11,
+      "wall_clock_hours": 0.83,
+      "runs": 28,
+      "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Runs count the metered discovery jobs, including a failed attempt. Hours are rounded estimates including supporting calculations and proof development. Separate validation is excluded.",
+      "llm": [
+        {
+          "model": "GPT-6.3",
+          "role": "Mathematical search, proof and certificate implementation"
+        }
+      ]
+    }
+  },
+  "notes": "This proves equality with the existing upper bound of nine, allowing arbitrary complex coefficients and entangled stabilizers. The certificate regenerates the five-copy lower bound, checks all 20,150 signed second outcomes in the five first-outcome cases, and excludes all 576 matches between weighted four-term lists. Each of the last 12 local patterns would require a term common to two disjoint sets of 216 weighted keys. All tests are symbolic, integral or over a prime field with independent minors protected by the Hadamard bound. No numerical margin or stored enumeration is used. The discovery cost for seven and eight copies is counted here once."
+}
