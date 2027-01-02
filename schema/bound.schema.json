@@ -38,8 +38,8 @@
     "m": {
       "type": "integer",
       "minimum": 1,
-      "maximum": 10,
-      "description": "number of copies; capped by the verification budget (a 2^10-entry qubit witness verifies in seconds, a 3^10-entry qutrit one would not). For a multi-qubit orbit m counts copies of the orbit state, so m copies of CS occupy 2m qubits (validate_bounds.py caps CS at m <= 4) and m copies of CCZ occupy 3m qubits (validate_bounds.py caps CCZ at m <= 3)"
+      "maximum": 12,
+      "description": "number of copies; capped by the verification budget. The maximum here is for the single-qubit orbits and the cat family (2^12 amplitudes); validate_bounds.py caps the qutrit orbits at m <= 10 and T5 at m <= 5. For a multi-qubit orbit m counts copies of the orbit state, so m copies of CS occupy 2m qubits (validate_bounds.py caps CS at m <= 4) and m copies of CCZ occupy 3m qubits (validate_bounds.py caps CCZ at m <= 3)"
     },
     "direction": {
       "enum": [
