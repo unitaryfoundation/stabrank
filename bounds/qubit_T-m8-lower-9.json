@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.1",
+  "orbit": "qubit_T",
+  "m": 8,
+  "direction": "lower",
+  "rank": 9,
+  "certificate": {
+    "script": "verify_challenge/cert_qubit_t7_rank9.py",
+    "expect": "CERTIFIED chi(qubit_T^8) >= 9",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Natsuki Yamaguchi (Copull)",
+    "github": [
+      "CYBELYSIA"
+    ],
+    "date": "2027-01-02",
+    "reference": "bounds/qubit_T-m7-lower-9.json and research/qubit_t7_rank9/proof.md",
+    "method": "Contract the last site with the zero-bit bra and use the exact seven-copy lower bound."
+  },
+  "notes": "The face state has nonzero first entry. A stabilizer contracts to a stabilizer up to scale or to zero. An expansion with at most eight terms would therefore give one on seven copies. The shared certificate recomputes the seven-copy exclusion and checks the target and a matching upper bound symbolically. All calculations are exact, with no numerical margin. The discovery cost is reported once in bounds/qubit_T-m7-lower-9.json."
+}
