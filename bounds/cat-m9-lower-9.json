@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1",
+  "orbit": "cat",
+  "m": 9,
+  "direction": "lower",
+  "rank": 9,
+  "certificate": {
+    "script": "verify_challenge/cert_cat_m9_rank9.py",
+    "expect": "CERTIFIED chi(cat_9) >= 9",
+    "exact": true,
+    "budget_s": 1800
+  },
+  "provenance": {
+    "author": "Natsuki Yamaguchi (Copull)",
+    "github": [
+      "CYBELYSIA"
+    ],
+    "date": "2027-01-01",
+    "reference": "research/cat_m9_rank9/proof.md",
+    "method": "Measurement bases and Gaussian coefficient bounds force two shared Pauli checks. Weighted slice lists and exact compatibility tests exclude the lifts.",
+    "compute": {
+      "cpu_hours": 0.8800951225,
+      "gpu_hours": 0,
+      "wall_clock_hours": 1.00066783279,
+      "runs": 78,
+      "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Includes exploratory runs, interrupted attempts and a complete serial replay (589.587 CPU seconds, 614.644 seconds elapsed). Validation excluded.",
+      "llm": [
+        {
+          "model": "GPT-6.3",
+          "role": "proof search and certificate authoring"
+        }
+      ]
+    }
+  },
+  "notes": "The existing nine-term upper bound makes this exact. The certificate regenerates the seven-site base case, covers 1,615 ordered measurement orbits and checks the surviving lists in both projection directions. All decompositions allow arbitrary complex coefficients."
+}
