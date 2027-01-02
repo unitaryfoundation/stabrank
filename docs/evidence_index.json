@@ -1,7 +1,7 @@
 {
  "generated_from": "bounds/",
- "head": "bcc30635eb8802c151f78fee673e3b4bd3721904",
- "generated": "2026-12-23",
+ "head": "9d33086c97581582fe4a581621ff32a21cd6afe1",
+ "generated": "2027-01-02",
  "since": "2026-09-15",
  "exponents": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "orbit": "N",
-   "published": 0.42061983571430495,
-   "published_txt": "log\u20834/3",
-   "reference": "labib2026stabilizer",
+   "published": 0.38988672806361824,
+   "published_txt": "0.3899",
+   "reference": "tang2026recursive",
    "best": {
     "gamma": 0.4077324383928644,
     "tier": "lean",
@@ -33,14 +33,14 @@
     "slug": "N-m8-upper-36",
     "date": "2026-12-04"
    },
-   "verdict": "beats",
-   "gap": -0.012887397321440563
+   "verdict": "trails",
+   "gap": 0.017845710329246145
   },
   {
    "orbit": "H3",
-   "published": 0.42061983571430495,
-   "published_txt": "log\u20834/3",
-   "reference": "labib2026stabilizer",
+   "published": 0.41889597104838394,
+   "published_txt": "0.4189",
+   "reference": "tang2026recursive",
    "best": {
     "gamma": 0.42061983571430495,
     "tier": "lean",
@@ -49,14 +49,14 @@
     "slug": "H3-m3-upper-4",
     "date": "2026-05-27"
    },
-   "verdict": "matches",
-   "gap": 0.0
+   "verdict": "trails",
+   "gap": 0.0017238646659210044
   },
   {
    "orbit": "T3",
-   "published": 0.5,
-   "published_txt": "1/2",
-   "reference": "labib2026stabilizer",
+   "published": 0.47097944664492203,
+   "published_txt": "log\u20831.6777",
+   "reference": "tang2026recursive",
    "best": {
     "gamma": 0.5,
     "tier": "lean",
@@ -65,14 +65,14 @@
     "slug": "T3-m2-upper-3",
     "date": "2020-03-02"
    },
-   "verdict": "matches",
-   "gap": 0.0
+   "verdict": "trails",
+   "gap": 0.02902055335507797
   },
   {
    "orbit": "qubit_H",
-   "published": 0.3962406251802891,
-   "published_txt": "log\u20823/4",
-   "reference": "qassim2021improved",
+   "published": 0.39,
+   "published_txt": "0.39",
+   "reference": "tang2026recursive",
    "best": {
     "gamma": 0.4169925001442312,
     "tier": "lean",
@@ -82,13 +82,13 @@
     "date": "2022-02-18"
    },
    "verdict": "trails",
-   "gap": 0.020751874963942152
+   "gap": 0.026992500144231213
   },
   {
    "orbit": "qubit_T",
-   "published": 0.3962406251802891,
-   "published_txt": "log\u20823/4",
-   "reference": "qassim2021improved",
+   "published": 0.375,
+   "published_txt": "3/8",
+   "reference": "bevins2026three",
    "best": {
     "gamma": 0.39068905956085187,
     "tier": "verified",
@@ -97,14 +97,14 @@
     "slug": "qubit_T-m10-upper-15",
     "date": "2026-10-12"
    },
-   "verdict": "beats",
-   "gap": -0.005551565619437204
+   "verdict": "trails",
+   "gap": 0.01568905956085187
   },
   {
    "orbit": "qubit_sqrtT",
-   "published": 0.5,
-   "published_txt": "1/2",
-   "reference": "qassim2021improved",
+   "published": 0.39,
+   "published_txt": "0.39",
+   "reference": "tang2026recursive",
    "best": {
     "gamma": 0.45849625007211564,
     "tier": "verified",
@@ -113,8 +113,8 @@
     "slug": "qubit_sqrtT-m10-upper-24",
     "date": "2026-09-06"
    },
-   "verdict": "beats",
-   "gap": -0.04150374992788436
+   "verdict": "trails",
+   "gap": 0.06849625007211563
   },
   {
    "orbit": "CS",
@@ -166,9 +166,9 @@
   },
   {
    "orbit": "cat",
-   "published": 0.3962406251802891,
-   "published_txt": "log\u20823/4",
-   "reference": "qassim2021improved",
+   "published": 0.39,
+   "published_txt": "0.39",
+   "reference": "tang2026recursive",
    "best": {
     "gamma": 0.396240625180289,
     "tier": "verified",
@@ -177,8 +177,8 @@
     "slug": "cat-m6-upper-3",
     "date": "2021-06-14"
    },
-   "verdict": "matches",
-   "gap": -5.551115123125783e-17
+   "verdict": "trails",
+   "gap": 0.006240625180289006
   }
  ],
  "cells": [
@@ -353,6 +353,21 @@
     "slug": "S-m8-upper-16",
     "date": "2026-09-22",
     "board_date": "2026-09-22",
+    "moved_since": true
+   },
+   "settled": false,
+   "moved_since": true
+  },
+  {
+   "orbit": "S",
+   "m": 10,
+   "lower": null,
+   "upper": {
+    "rank": 32,
+    "tier": "verified",
+    "slug": "S-m10-upper-32",
+    "date": "2027-01-01",
+    "board_date": "2027-01-02",
     "moved_since": true
    },
    "settled": false,
@@ -538,7 +553,14 @@
     "board_date": "2026-12-07",
     "moved_since": true
    },
-   "upper": null,
+   "upper": {
+    "rank": 64,
+    "tier": "verified",
+    "slug": "N-m9-upper-64",
+    "date": "2027-01-01",
+    "board_date": "2027-01-02",
+    "moved_since": true
+   },
    "settled": false,
    "moved_since": true
   },
@@ -712,7 +734,7 @@
     "tier": "verified",
     "slug": "H3-m7-upper-32",
     "date": "2026-12-23",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "settled": false,
@@ -734,7 +756,7 @@
     "tier": "verified",
     "slug": "H3-m8-upper-48",
     "date": "2026-12-23",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "settled": false,
@@ -751,7 +773,14 @@
     "board_date": "2026-12-23",
     "moved_since": true
    },
-   "upper": null,
+   "upper": {
+    "rank": 64,
+    "tier": "verified",
+    "slug": "H3-m9-upper-64",
+    "date": "2027-01-01",
+    "board_date": "2027-01-02",
+    "moved_since": true
+   },
    "settled": false,
    "moved_since": true
   },
@@ -918,7 +947,7 @@
     "tier": "verified",
     "slug": "T3-m7-upper-54",
     "date": "2026-12-23",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "settled": false,
@@ -940,7 +969,7 @@
     "tier": "verified",
     "slug": "T3-m8-upper-81",
     "date": "2026-12-23",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "settled": false,
@@ -1116,7 +1145,7 @@
     "tier": "verified",
     "slug": "qubit_H-m7-lower-9",
     "date": "2026-12-13",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "upper": {
@@ -1138,7 +1167,7 @@
     "tier": "verified",
     "slug": "qubit_H-m8-lower-9",
     "date": "2026-12-23",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "upper": {
@@ -1160,7 +1189,7 @@
     "tier": "verified",
     "slug": "qubit_H-m9-lower-11",
     "date": "2026-12-23",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "upper": {
@@ -1182,7 +1211,7 @@
     "tier": "verified",
     "slug": "qubit_H-m10-lower-11",
     "date": "2026-12-23",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "upper": {
@@ -1332,11 +1361,11 @@
    "orbit": "qubit_T",
    "m": 7,
    "lower": {
-    "rank": 8,
+    "rank": 9,
     "tier": "verified",
-    "slug": "qubit_T-m7-lower-8",
-    "date": "2026-12-04",
-    "board_date": "2026-12-04",
+    "slug": "qubit_T-m7-lower-9",
+    "date": "2027-01-02",
+    "board_date": "2027-01-02",
     "moved_since": true
    },
    "upper": {
@@ -1347,7 +1376,7 @@
     "board_date": "2026-10-21",
     "moved_since": true
    },
-   "settled": false,
+   "settled": true,
    "moved_since": true
   },
   {
@@ -1530,11 +1559,11 @@
    "orbit": "qubit_sqrtT",
    "m": 6,
    "lower": {
-    "rank": 7,
+    "rank": 8,
     "tier": "verified",
-    "slug": "qubit_sqrtT-m6-lower-7",
-    "date": "2026-10-23",
-    "board_date": "2026-10-24",
+    "slug": "qubit_sqrtT-m6-lower-8",
+    "date": "2027-01-01",
+    "board_date": "2027-01-02",
     "moved_since": true
    },
    "upper": {
@@ -1545,7 +1574,7 @@
     "board_date": "2026-11-16",
     "moved_since": true
    },
-   "settled": false,
+   "settled": true,
    "moved_since": true
   },
   {
@@ -1732,7 +1761,7 @@
     "tier": "verified",
     "slug": "CCZ-m1-lower-2",
     "date": "2026-12-13",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "upper": {
@@ -1740,7 +1769,7 @@
     "tier": "verified",
     "slug": "CCZ-m1-upper-2",
     "date": "2026-12-13",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "settled": true,
@@ -1754,7 +1783,7 @@
     "tier": "verified",
     "slug": "CCZ-m2-lower-4",
     "date": "2026-12-13",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "upper": {
@@ -1762,7 +1791,7 @@
     "tier": "verified",
     "slug": "CCZ-m2-upper-4",
     "date": "2026-12-13",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "settled": true,
@@ -1776,7 +1805,7 @@
     "tier": "verified",
     "slug": "CCZ-m3-lower-8",
     "date": "2026-12-13",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "upper": {
@@ -1784,7 +1813,7 @@
     "tier": "verified",
     "slug": "CCZ-m3-upper-8",
     "date": "2026-12-13",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "settled": true,
@@ -1838,11 +1867,11 @@
    "orbit": "T5",
    "m": 3,
    "lower": {
-    "rank": 6,
-    "tier": "attested",
-    "slug": "T5-m3-lower-6",
-    "date": "2026-10-02",
-    "board_date": "2026-10-15",
+    "rank": 7,
+    "tier": "verified",
+    "slug": "T5-m3-lower-7",
+    "date": "2027-01-01",
+    "board_date": "2027-01-02",
     "moved_since": true
    },
    "upper": {
@@ -1860,11 +1889,11 @@
    "orbit": "T5",
    "m": 4,
    "lower": {
-    "rank": 6,
-    "tier": "attested",
-    "slug": "T5-m4-lower-6",
-    "date": "2026-10-02",
-    "board_date": "2026-10-15",
+    "rank": 8,
+    "tier": "verified",
+    "slug": "T5-m4-lower-8",
+    "date": "2027-01-01",
+    "board_date": "2027-01-02",
     "moved_since": true
    },
    "upper": {
@@ -2084,7 +2113,7 @@
     "tier": "verified",
     "slug": "cat-m10-lower-9",
     "date": "2026-12-13",
-    "board_date": "2026-12-23",
+    "board_date": "2026-12-26",
     "moved_since": true
    },
    "upper": {
@@ -2316,6 +2345,22 @@
    "cpu_hours_per_solution": 0.001,
    "bounds": [
     "S-m8-upper-16"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "S",
+   "m": 10,
+   "rank": 32,
+   "runs": 1,
+   "log_runs": 0,
+   "cpu_hours": 0.000848263889,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.000848263889,
+   "bounds": [
+    "S-m10-upper-32"
    ],
    "board": [
     "verified"
@@ -2602,6 +2647,22 @@
    "cpu_hours_per_solution": 0.0,
    "bounds": [
     "N-m9-lower-8"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "N",
+   "m": 9,
+   "rank": 64,
+   "runs": 1,
+   "log_runs": 0,
+   "cpu_hours": 0.000951010833,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.000951010833,
+   "bounds": [
+    "N-m9-upper-64"
    ],
    "board": [
     "verified"
@@ -2919,6 +2980,22 @@
    "cpu_hours_per_solution": 0.0,
    "bounds": [
     "H3-m9-lower-8"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "H3",
+   "m": 9,
+   "rank": 64,
+   "runs": 3,
+   "log_runs": 0,
+   "cpu_hours": 0.010028635556,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.010028635556,
+   "bounds": [
+    "H3-m9-upper-64"
    ],
    "board": [
     "verified"
@@ -3974,16 +4051,18 @@
    "orbit": "qubit_T",
    "m": 7,
    "rank": 9,
-   "runs": 1,
+   "runs": 29,
    "log_runs": 0,
-   "cpu_hours": 0.001,
-   "solutions": 1,
-   "cpu_hours_per_solution": 0.001,
+   "cpu_hours": 0.111,
+   "solutions": 2,
+   "cpu_hours_per_solution": 0.0555,
    "bounds": [
-    "qubit_T-m7-upper-9"
+    "qubit_T-m7-upper-9",
+    "qubit_T-m7-lower-9"
    ],
    "board": [
-    "lean"
+    "lean",
+    "verified"
    ]
   },
   {
@@ -4322,6 +4401,22 @@
    "cpu_hours_per_solution": 0.0,
    "bounds": [
     "qubit_sqrtT-m6-lower-7"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "qubit_sqrtT",
+   "m": 6,
+   "rank": 8,
+   "runs": 8,
+   "log_runs": 0,
+   "cpu_hours": 0.6,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.6,
+   "bounds": [
+    "qubit_sqrtT-m6-lower-8"
    ],
    "board": [
     "verified"
@@ -4802,6 +4897,22 @@
   {
    "orbit": "T5",
    "m": 3,
+   "rank": 7,
+   "runs": 6,
+   "log_runs": 0,
+   "cpu_hours": 0.4,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.4,
+   "bounds": [
+    "T5-m3-lower-7"
+   ],
+   "board": [
+    "verified"
+   ]
+  },
+  {
+   "orbit": "T5",
+   "m": 3,
    "rank": 15,
    "runs": 1,
    "log_runs": 0,
@@ -4845,6 +4956,22 @@
    ],
    "board": [
     "attested"
+   ]
+  },
+  {
+   "orbit": "T5",
+   "m": 4,
+   "rank": 8,
+   "runs": 5,
+   "log_runs": 0,
+   "cpu_hours": 0.35,
+   "solutions": 1,
+   "cpu_hours_per_solution": 0.35,
+   "bounds": [
+    "T5-m4-lower-8"
+   ],
+   "board": [
+    "verified"
    ]
   },
   {
@@ -5532,6 +5659,24 @@
    "median_declared": 0.001,
    "cum_cpu_hours": 8299.078711111111,
    "cum_discoveries": 262
+  },
+  {
+   "date": "2027-01-01",
+   "seeded": false,
+   "cpu_hours": 1.361827910278,
+   "discoveries": 6,
+   "median_declared": 0.18001431777799998,
+   "cum_cpu_hours": 8300.440539021389,
+   "cum_discoveries": 268
+  },
+  {
+   "date": "2027-01-02",
+   "seeded": false,
+   "cpu_hours": 0.11,
+   "discoveries": 1,
+   "median_declared": 0.11,
+   "cum_cpu_hours": 8300.55053902139,
+   "cum_discoveries": 269
   }
  ],
  "bounds": [
@@ -5548,9 +5693,9 @@
    "author": "Dev D. Goyal",
    "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m1_m2_lower/proof.md",
    "method": "Exact enumeration over all 1,080 three-qubit stabilizer rays over Z[i] confirming |CCZ> is not a stabilizer state.",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "9bc5f3f17f789dfc77ee4efdbc48ac4ebb073a22",
    "added_date": "2026-12-23",
    "added_subject": "Add exact CCZ bounds for m=1, m=2 (chi=2, 4) and upper bound for m=3 (chi<=8) (#235)",
@@ -5583,9 +5728,9 @@
    "author": "Dev D. Goyal",
    "reference": "https://doi.org/10.5281/zenodo.25143695",
    "method": "Direct construction |CCZ> = |+++> - 2^(-1/2)|111> (exact symbolic witness).",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "9bc5f3f17f789dfc77ee4efdbc48ac4ebb073a22",
    "added_date": "2026-12-23",
    "added_subject": "Add exact CCZ bounds for m=1, m=2 (chi=2, 4) and upper bound for m=3 (chi<=8) (#235)",
@@ -5618,9 +5763,9 @@
    "author": "Dev D. Goyal",
    "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m1_m2_lower/proof.md",
    "method": "Exact local Clifford symmetry reduction (1,344 maps, 16 classes covering 7,840 cross-block Paulis) and opposite-branch check count over Z[i].",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "9bc5f3f17f789dfc77ee4efdbc48ac4ebb073a22",
    "added_date": "2026-12-23",
    "added_subject": "Add exact CCZ bounds for m=1, m=2 (chi=2, 4) and upper bound for m=3 (chi<=8) (#235)",
@@ -5653,9 +5798,9 @@
    "author": "Dev D. Goyal",
    "reference": "https://doi.org/10.5281/zenodo.25143695",
    "method": "Tensor square of |CCZ> = |+++> - 2^(-1/2)|111> (exact symbolic witness).",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "9bc5f3f17f789dfc77ee4efdbc48ac4ebb073a22",
    "added_date": "2026-12-23",
    "added_subject": "Add exact CCZ bounds for m=1, m=2 (chi=2, 4) and upper bound for m=3 (chi<=8) (#235)",
@@ -5688,9 +5833,9 @@
    "author": "Dev D. Goyal",
    "reference": "https://doi.org/10.5281/zenodo.25143695; research/ccz_m3_rank8/proof.md",
    "method": "Exact cut-bound, 30-class Pauli-projection exhaustion, non-circular phased extension proof, and support-boundary analysis over Z and Z[i] excluding seven-term decompositions of |CCZ>^{ot 3}.",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "fdaa7748933aeff00794074d1b6d4c3db2a86941",
    "added_date": "2026-12-23",
    "added_subject": "Add verified lower bound chi(|CCZ>^3) >= 8 (#236)",
@@ -5722,9 +5867,9 @@
    "author": "Dev D. Goyal",
    "reference": "https://doi.org/10.5281/zenodo.25143695",
    "method": "Tensor cube of |CCZ> = |+++> - 2^(-1/2)|111> (exact symbolic witness).",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "9bc5f3f17f789dfc77ee4efdbc48ac4ebb073a22",
    "added_date": "2026-12-23",
    "added_subject": "Add exact CCZ bounds for m=1, m=2 (chi=2, 4) and upper bound for m=3 (chi<=8) (#235)",
@@ -6970,9 +7115,9 @@
    "author": "this repository",
    "reference": "stabrank research/constructions/product_witness.py",
    "method": "structured construction",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "6256c30ba672d1e7ff79f3a6b6d575a9b5ba3e18",
    "added_date": "2026-12-23",
    "added_subject": "Add first upper witnesses for H3 and T3 at seven and eight copies (#241)",
@@ -7042,9 +7187,9 @@
    "author": "this repository",
    "reference": "stabrank research/constructions/product_witness.py",
    "method": "structured construction",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "6256c30ba672d1e7ff79f3a6b6d575a9b5ba3e18",
    "added_date": "2026-12-23",
    "added_subject": "Add first upper witnesses for H3 and T3 at seven and eight copies (#241)",
@@ -7097,6 +7242,48 @@
      {
       "model": "gemini-3-pro",
       "role": "Derived the three-copy qutrit Bell-contraction and disjoint-matching Galois second-moment proof and wrote the exact Z[omega_3] certificate."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "H3-m9-upper-64",
+   "file": "bounds/H3-m9-upper-64.json",
+   "orbit": "H3",
+   "m": 9,
+   "direction": "upper",
+   "rank": 64,
+   "tier": "verified",
+   "ok": true,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "reference": "research/tensor_h3_9/proof.md, research/constructions/data/H3_m3_rank4.json",
+   "method": "Product of affine quadratic-phase decompositions with exact normalization.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "9d33086c97581582fe4a581621ff32a21cd6afe1",
+   "added_date": "2027-01-02",
+   "added_subject": "Add a 64-term witness for 9 copies of H3 (#265)",
+   "receipt": "certs/H3-m9-upper-64.json",
+   "receipt_matches": true,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.010028635556,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.012783565584,
+    "runs": 3,
+    "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Direct exact construction and coefficient reduction. No numerical fitting.",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "proof search and certificate authoring"
      }
     ]
    }
@@ -8010,6 +8197,48 @@
    }
   },
   {
+   "slug": "N-m9-upper-64",
+   "file": "bounds/N-m9-upper-64.json",
+   "orbit": "N",
+   "m": 9,
+   "direction": "upper",
+   "rank": 64,
+   "tier": "verified",
+   "ok": true,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "reference": "research/tensor_n_9/proof.md, research/constructions/data/N_m3_rank4.json",
+   "method": "Product of affine quadratic-phase decompositions with exact normalization.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "b76e683d984f1d832ae746e2ea07fef7c4e22fe7",
+   "added_date": "2027-01-02",
+   "added_subject": "Add a 64-term witness for 9 copies of N (#264)",
+   "receipt": "certs/N-m9-upper-64.json",
+   "receipt_matches": true,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.000951010833,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.00109375195,
+    "runs": 1,
+    "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Direct exact construction and coefficient reduction. No numerical fitting.",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "proof search and certificate authoring"
+     }
+    ]
+   }
+  },
+  {
    "slug": "S-m1-lower-2",
    "file": "bounds/S-m1-lower-2.json",
    "orbit": "S",
@@ -8068,6 +8297,48 @@
    "lean_receipt": "certs/lean-LeanProofs-M1StabRank.json",
    "lean_receipt_ok": true,
    "compute": null
+  },
+  {
+   "slug": "S-m10-upper-32",
+   "file": "bounds/S-m10-upper-32.json",
+   "orbit": "S",
+   "m": 10,
+   "direction": "upper",
+   "rank": 32,
+   "tier": "verified",
+   "ok": true,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "reference": "research/strange_lines_10/proof.md",
+   "method": "Tensor the difference of the two lines through the origin with slopes 1 and 2.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "95a8cd31936d6ac14a6b064dbc90ba058d124358",
+   "added_date": "2027-01-02",
+   "added_subject": "Add a 32-term witness for 10 copies of S (#262)",
+   "receipt": "certs/S-m10-upper-32.json",
+   "receipt_matches": true,
+   "certificate_script": null,
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.000848263889,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.000893030245,
+    "runs": 1,
+    "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Direct exact construction and coefficient reduction. No numerical fitting.",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "proof search and certificate authoring"
+     }
+    ]
+   }
   },
   {
    "slug": "S-m2-lower-2",
@@ -9573,9 +9844,9 @@
    "author": "this repository",
    "reference": "stabrank research/constructions/product_witness.py",
    "method": "structured construction",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "6256c30ba672d1e7ff79f3a6b6d575a9b5ba3e18",
    "added_date": "2026-12-23",
    "added_subject": "Add first upper witnesses for H3 and T3 at seven and eight copies (#241)",
@@ -9649,9 +9920,9 @@
    "author": "this repository",
    "reference": "stabrank research/constructions/product_witness.py",
    "method": "structured construction",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "6256c30ba672d1e7ff79f3a6b6d575a9b5ba3e18",
    "added_date": "2026-12-23",
    "added_subject": "Add first upper witnesses for H3 and T3 at seven and eight copies (#241)",
@@ -9960,6 +10231,48 @@
    }
   },
   {
+   "slug": "T5-m3-lower-7",
+   "file": "bounds/T5-m3-lower-7.json",
+   "orbit": "T5",
+   "m": 3,
+   "direction": "lower",
+   "rank": 7,
+   "tier": "verified",
+   "ok": true,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "reference": "research/t5_three_seven/proof.md",
+   "method": "Weyl postselection, exact four-column exclusions, uniqueness of the four bright sum levels and a Gram bound averaged over the two conjugate pairs.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "52b91c62c604100ff40c38eb7480703233c0311c",
+   "added_date": "2027-01-02",
+   "added_subject": "Exclude six stabilizers for three cubic-phase ququints (#254)",
+   "receipt": "certs/T5-m3-lower-7.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_t5_three_seven.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.4,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.5,
+    "runs": 6,
+    "hardware": "Shared Linux x86_64 CPU, single-process sector, affine support, and Gram profile searches",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "drove the search, derived the Gram bound, and wrote the certificate"
+     }
+    ]
+   }
+  },
+  {
    "slug": "T5-m3-upper-15",
    "file": "bounds/T5-m3-upper-15.json",
    "orbit": "T5",
@@ -10069,6 +10382,48 @@
     "wall_clock_hours": 0.0,
     "runs": 0,
     "hardware": "none beyond the m=3 certificate, which this cell re-runs"
+   }
+  },
+  {
+   "slug": "T5-m4-lower-8",
+   "file": "bounds/T5-m4-lower-8.json",
+   "orbit": "T5",
+   "m": 4,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "reference": "research/t5_four_eight/proof.md",
+   "method": "Two Weyl postselections exclude three columns with a common signed check. Exact overlap identities on length-two paths and an averaged fidelity bound exclude a seven-column span.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "980c5aabbd1477ff29718ee3e48ab1d3e11941b0",
+   "added_date": "2027-01-02",
+   "added_subject": "Raise the four-copy T5 lower bound from 6 to 8 (#255)",
+   "receipt": "certs/T5-m4-lower-8.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_t5_four_eight.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.35,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.4,
+    "runs": 5,
+    "hardware": "Shared Linux x86_64 CPU, single-process sector, clique, and graph searches",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "drove the search, derived the path-overlap bound, and wrote the certificate"
+     }
+    ]
    }
   },
   {
@@ -10350,9 +10705,9 @@
    "author": "Dev D. Goyal",
    "reference": "https://doi.org/10.5281/zenodo.25143695; research/cat_m10_rank9/proof.md",
    "method": "Exact Pauli-census, four-term quartet catalog, and plane-lift exhaustion over Z[i] excluding eight-term decompositions of |cat_10>.",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "e37e5af97a3bfeeb8d29c39fc1fc77901e43ba63",
    "added_date": "2026-12-23",
    "added_subject": "Add verified lower bound chi(cat_10) >= 9 (#232)",
@@ -11361,9 +11716,9 @@
    "author": "Terra Colvin, Jr.",
    "reference": "bounds/qubit_H-m8-lower-9.json, research/h7_h9_bell/proof.md (Jonas Helsen)",
    "method": "Apply Jonas Helsen's Bell contraction and Gram estimate to the strengthened 8-copy lower bound of nine.",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "bcc30635eb8802c151f78fee673e3b4bd3721904",
    "added_date": "2026-12-23",
    "added_subject": "Raise the qubit_H lower bound at 10 copies to 11 (#250)",
@@ -12194,9 +12549,9 @@
    "author": "Terra Colvin, Jr.",
    "reference": "research/h7_rank9/proof.md",
    "method": "Parity Gram lower bound (H >= 10) vs. exact two-slice joins of the complete five-copy six-term dictionary and physical Z-check lifts (H <= 9).",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "eb0794bf2a027e4f4286f95998f81f7d3e19de9a",
    "added_date": "2026-12-23",
    "added_subject": "Add verified lower bound chi(qubit_H^7) >= 9 (#230)",
@@ -12385,9 +12740,9 @@
    "author": "Terra Colvin, Jr. (exact seven-copy base); this repository (projection wrapper)",
    "reference": "bounds/qubit_H-m7-lower-9.json; research/h7_rank9/proof.md",
    "method": "Projection monotonicity (<0|H> = cos(pi/8) != 0) applied to the exact bound chi(|H>^7) >= 9",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "f91d612340d293a1e989e57500e0fdff248e7e9f",
    "added_date": "2026-12-23",
    "added_subject": "Add verified lower bound chi(qubit_H^8) >= 9 (#242)",
@@ -12492,9 +12847,9 @@
    "author": "Terra Colvin, Jr.",
    "reference": "bounds/qubit_H-m7-lower-9.json, research/h7_h9_bell/proof.md (Jonas Helsen)",
    "method": "Apply Jonas Helsen's Bell contraction and Gram estimate to the strengthened 7-copy lower bound of nine.",
-   "pull_request": null,
-   "merge_commit": null,
-   "merge_date": null,
+   "pull_request": 247,
+   "merge_commit": "3e4cef9649152164f6e19599fede16f5a2b1089e",
+   "merge_date": "2026-12-26",
    "added_commit": "8ce98372f094b09fcac5a521037e9b9e4f5f1df1",
    "added_date": "2026-12-23",
    "added_subject": "Raise the qubit_H lower bound at 9 copies to 11 (#249)",
@@ -13553,6 +13908,47 @@
    }
   },
   {
+   "slug": "qubit_T-m7-lower-9",
+   "file": "bounds/qubit_T-m7-lower-9.json",
+   "orbit": "qubit_T",
+   "m": 7,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "date": "2027-01-02",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "reference": "research/qubit_t7_rank9/proof.md",
+   "method": "Spin reversal and a trace bound force shared even Pauli checks. Weighted Bell slices and a three-color rule exclude the six-term lifts.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "0844e24f9c4af777d3af45ee9cd7ff09f32ddba9",
+   "added_date": "2027-01-02",
+   "added_subject": "Prove that seven copies of the qubit face state have rank nine (#266)",
+   "receipt": "certs/qubit_T-m7-lower-9.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_qubit_t7_rank9.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.11,
+    "wall_clock_hours": 0.83,
+    "runs": 28,
+    "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Runs count the metered discovery jobs, including a failed attempt. Hours are rounded estimates including supporting calculations and proof development. Separate validation is excluded.",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "Mathematical search, proof and certificate implementation"
+     }
+    ]
+   }
+  },
+  {
    "slug": "qubit_T-m7-upper-9",
    "file": "bounds/qubit_T-m7-upper-9.json",
    "orbit": "qubit_T",
@@ -14536,6 +14932,48 @@
      {
       "model": "gpt-6.2-astra",
       "role": "Developed and checked the adapted proof and implemented the certificate."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "qubit_sqrtT-m6-lower-8",
+   "file": "bounds/qubit_sqrtT-m6-lower-8.json",
+   "orbit": "qubit_sqrtT",
+   "m": 6,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "reference": "research/sqrt_phase_six/proof.md",
+   "method": "Two successive Pauli measurements, a four-column Galois descent and purity of complementary marginal states force an impossible equality of two amplitudes.",
+   "pull_request": null,
+   "merge_commit": null,
+   "merge_date": null,
+   "added_commit": "816c31d003c74d46581e32bb8b842ce937637edf",
+   "added_date": "2027-01-02",
+   "added_subject": "Close the six-copy square-root-T rank at eight (#252)",
+   "receipt": "certs/qubit_sqrtT-m6-lower-8.json",
+   "receipt_matches": true,
+   "certificate_script": "verify_challenge/cert_sqrt_phase_six.py",
+   "certificate_budget_s": null,
+   "certificate_attested": null,
+   "lean_module": null,
+   "lean_theorem": null,
+   "lean_receipt": null,
+   "lean_receipt_ok": null,
+   "compute": {
+    "cpu_hours": 0.6,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.75,
+    "runs": 8,
+    "hardware": "Shared Linux x86_64 CPU, single-process projected dictionary and label searches",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "drove the search, derived the purity contradiction, and wrote the certificate"
      }
     ]
    }

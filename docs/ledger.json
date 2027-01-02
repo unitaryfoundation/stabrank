@@ -6888,6 +6888,229 @@
    },
    "budget_s": 3600,
    "attested": null
+  },
+  {
+   "slug": "H3-m9-upper-64",
+   "orbit": "H3",
+   "m": 9,
+   "direction": "upper",
+   "rank": 64,
+   "tier": "verified",
+   "ok": true,
+   "gamma": 0.42061983571430495,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "github": [
+    "CYBELYSIA"
+   ],
+   "method": "Product of affine quadratic-phase decompositions with exact normalization.",
+   "reference": "research/tensor_h3_9/proof.md, research/constructions/data/H3_m3_rank4.json",
+   "compute": {
+    "cpu_hours": 0.010028635556,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.012783565584,
+    "runs": 3,
+    "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Direct exact construction and coefficient reduction. No numerical fitting.",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "proof search and certificate authoring"
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "N-m9-upper-64",
+   "orbit": "N",
+   "m": 9,
+   "direction": "upper",
+   "rank": 64,
+   "tier": "verified",
+   "ok": true,
+   "gamma": 0.42061983571430495,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "github": [
+    "CYBELYSIA"
+   ],
+   "method": "Product of affine quadratic-phase decompositions with exact normalization.",
+   "reference": "research/tensor_n_9/proof.md, research/constructions/data/N_m3_rank4.json",
+   "compute": {
+    "cpu_hours": 0.000951010833,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.00109375195,
+    "runs": 1,
+    "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Direct exact construction and coefficient reduction. No numerical fitting.",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "proof search and certificate authoring"
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "S-m10-upper-32",
+   "orbit": "S",
+   "m": 10,
+   "direction": "upper",
+   "rank": 32,
+   "tier": "verified",
+   "ok": true,
+   "gamma": 0.3154648767857287,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "github": [
+    "CYBELYSIA"
+   ],
+   "method": "Tensor the difference of the two lines through the origin with slopes 1 and 2.",
+   "reference": "research/strange_lines_10/proof.md",
+   "compute": {
+    "cpu_hours": 0.000848263889,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.000893030245,
+    "runs": 1,
+    "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Direct exact construction and coefficient reduction. No numerical fitting.",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "proof search and certificate authoring"
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "T5-m3-lower-7",
+   "orbit": "T5",
+   "m": 3,
+   "direction": "lower",
+   "rank": 7,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "github": [
+    "CYBELYSIA"
+   ],
+   "method": "Weyl postselection, exact four-column exclusions, uniqueness of the four bright sum levels and a Gram bound averaged over the two conjugate pairs.",
+   "reference": "research/t5_three_seven/proof.md",
+   "compute": {
+    "cpu_hours": 0.4,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.5,
+    "runs": 6,
+    "hardware": "Shared Linux x86_64 CPU, single-process sector, affine support, and Gram profile searches",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "drove the search, derived the Gram bound, and wrote the certificate"
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "T5-m4-lower-8",
+   "orbit": "T5",
+   "m": 4,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "github": [
+    "CYBELYSIA"
+   ],
+   "method": "Two Weyl postselections exclude three columns with a common signed check. Exact overlap identities on length-two paths and an averaged fidelity bound exclude a seven-column span.",
+   "reference": "research/t5_four_eight/proof.md",
+   "compute": {
+    "cpu_hours": 0.35,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.4,
+    "runs": 5,
+    "hardware": "Shared Linux x86_64 CPU, single-process sector, clique, and graph searches",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "drove the search, derived the path-overlap bound, and wrote the certificate"
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "qubit_sqrtT-m6-lower-8",
+   "orbit": "qubit_sqrtT",
+   "m": 6,
+   "direction": "lower",
+   "rank": 8,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2027-01-01",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "github": [
+    "CYBELYSIA"
+   ],
+   "method": "Two successive Pauli measurements, a four-column Galois descent and purity of complementary marginal states force an impossible equality of two amplitudes.",
+   "reference": "research/sqrt_phase_six/proof.md",
+   "compute": {
+    "cpu_hours": 0.6,
+    "gpu_hours": 0,
+    "wall_clock_hours": 0.75,
+    "runs": 8,
+    "hardware": "Shared Linux x86_64 CPU, single-process projected dictionary and label searches",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "drove the search, derived the purity contradiction, and wrote the certificate"
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
+  },
+  {
+   "slug": "qubit_T-m7-lower-9",
+   "orbit": "qubit_T",
+   "m": 7,
+   "direction": "lower",
+   "rank": 9,
+   "tier": "verified",
+   "ok": true,
+   "gamma": null,
+   "date": "2027-01-02",
+   "author": "Natsuki Yamaguchi (Copull)",
+   "github": [
+    "CYBELYSIA"
+   ],
+   "method": "Spin reversal and a trace bound force shared even Pauli checks. Weighted Bell slices and a three-color rule exclude the six-term lifts.",
+   "reference": "research/qubit_t7_rank9/proof.md",
+   "compute": {
+    "cpu_hours": 0.11,
+    "wall_clock_hours": 0.83,
+    "runs": 28,
+    "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Runs count the metered discovery jobs, including a failed attempt. Hours are rounded estimates including supporting calculations and proof development. Separate validation is excluded.",
+    "llm": [
+     {
+      "model": "GPT-6.3",
+      "role": "Mathematical search, proof and certificate implementation"
+     }
+    ]
+   },
+   "budget_s": null,
+   "attested": null
   }
  ]
 }
