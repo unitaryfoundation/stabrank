@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1",
+  "orbit": "CS",
+  "m": 4,
+  "direction": "lower",
+  "rank": 9,
+  "certificate": {
+    "script": "verify_challenge/cert_cs4_rank9.py",
+    "expect": "CERTIFIED chi(CS^4) >= 9",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Natsuki Yamaguchi (Copull)",
+    "github": [
+      "CYBELYSIA"
+    ],
+    "date": "2027-01-01",
+    "reference": "research/cs4_rank9/proof.md, bounds/CS-m3-lower-6.json and research/cs_cube_lower_six/README.md",
+    "method": "Pauli projections, a Gaussian coefficient lattice and compatibility of weighted lists on commuting outcomes.",
+    "compute": {
+      "cpu_hours": 0.606679014167,
+      "gpu_hours": 0,
+      "wall_clock_hours": 0.63365439307,
+      "runs": 28,
+      "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Includes exploration, controls, unsuccessful attempts and a complete serial replay (491.874 CPU seconds, 514.707 seconds elapsed). Submission checks excluded.",
+      "llm": [
+        {
+          "model": "GPT-6.3",
+          "role": "proof search and certificate authoring"
+        }
+      ]
+    }
+  },
+  "notes": "The existing nine-term upper bound makes this exact. Uses the in-tree lower theorem for three copies by Yuchen Liu as a cited lemma. No earlier four-copy lower bound is needed. The checker recomputes 2,902 ordered measurement orbits and all surviving lists, including 183,118 weighted quartets. Arbitrary complex coefficients are allowed."
+}
