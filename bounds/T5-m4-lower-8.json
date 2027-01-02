@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1",
+  "orbit": "T5",
+  "m": 4,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_t5_four_eight.py",
+    "expect": "CERTIFIED chi(T5^4) >= 8",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Natsuki Yamaguchi (Copull)",
+    "github": [
+      "CYBELYSIA"
+    ],
+    "reference": "research/t5_four_eight/proof.md",
+    "date": "2027-01-01",
+    "method": "Two Weyl postselections exclude three columns with a common signed check. Exact overlap identities on length-two paths and an averaged fidelity bound exclude a seven-column span.",
+    "compute": {
+      "cpu_hours": 0.35,
+      "gpu_hours": 0,
+      "wall_clock_hours": 0.4,
+      "runs": 5,
+      "hardware": "Shared Linux x86_64 CPU, single-process sector, clique, and graph searches",
+      "llm": [
+        {
+          "model": "GPT-6.3",
+          "role": "drove the search, derived the path-overlap bound, and wrote the certificate"
+        }
+      ]
+    }
+  },
+  "notes": "Raises the four-copy lower endpoint from 6 to 8. This independent proof uses no prior rank census. All 235 postselections, 210 candidate cliques and 2250 ordered-degree graphs are rebuilt from scratch. Arithmetic uses a split prime with a proved norm bound and integer principal minors. Includes a planted four-column span and positive and singular matrix controls. Requires a C99 compiler."
+}
