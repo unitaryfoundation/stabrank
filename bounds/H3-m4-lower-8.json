@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1",
+  "orbit": "H3",
+  "m": 4,
+  "direction": "lower",
+  "rank": 8,
+  "certificate": {
+    "script": "verify_challenge/cert_h3_m4_rank8.py",
+    "expect": "CERTIFIED chi(H3^4) >= 8",
+    "exact": true
+  },
+  "provenance": {
+    "author": "Natsuki Yamaguchi (Copull)",
+    "github": [
+      "CYBELYSIA"
+    ],
+    "date": "2027-01-01",
+    "reference": "research/h3_m4_rank8/proof.md",
+    "method": "Galois descent, projective lines in measurement quotients, three-sector reconstruction and conditional projection bounds.",
+    "compute": {
+      "cpu_hours": 0.288956814722,
+      "gpu_hours": 0,
+      "wall_clock_hours": 0.316504301788,
+      "runs": 20,
+      "hardware": "Intel Core i7-6700 at 3.40 GHz, shared Linux x86-64, one CPU thread. Includes exploration, controls, unsuccessful attempts and a full serial replay (161.973 CPU seconds, 173.635 seconds elapsed). Shared probes counted once across the four-copy qutrit bounds. Submission checks excluded.",
+      "llm": [
+        {
+          "model": "GPT-6.3",
+          "role": "proof search and certificate authoring"
+        }
+      ]
+    }
+  },
+  "notes": "Excludes all seven-term decompositions of the four-copy qutrit Hadamard state. The proof includes a direct eight-term upper construction. All finite checks are recomputed by the script with the challenge dependencies and a C++20 compiler supporting signed 128-bit integers."
+}
