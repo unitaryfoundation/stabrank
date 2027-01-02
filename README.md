@@ -172,11 +172,16 @@ granting authority can be held responsible for them.
 
 The test suite runs under `pytest`. `pytest` is declared as an
 optional `test` extra (it is not a runtime dependency of the
-library), so run it via `uv` with the extra enabled:
+library), and the tests of the challenge pipeline need the `challenge`
+extra, without which they skip themselves. Run it via `uv` with both
+extras enabled:
 
 ```bash
-uv run --extra test python -m pytest -q tests
+uv run --extra test --extra challenge python -m pytest -q tests -n auto --dist loadfile
 ```
+
+`-n auto` spreads the files over the available cores, as CI does. On one
+core the whole suite takes about half an hour.
 
 ## License
 

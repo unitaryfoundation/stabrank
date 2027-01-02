@@ -131,14 +131,16 @@ Python (`test` extra; the challenge tests skip themselves when sympy is
 absent, so pass both extras to run them):
 
 ```
-uv run --extra challenge --extra test python -m pytest -q tests
+uv run --extra challenge --extra test python -m pytest -q tests -n auto --dist loadfile
 uv run --extra challenge --extra test python -m pytest -q tests/test_report.py tests/test_witness_format.py
 ```
 
 Runtime: the two named files, 17 tests, took 27 s in one session on an Apple
-silicon laptop under load. The whole suite is not timed in the repository;
-CI allows 15 minutes per Python version (`.github/workflows/tests.yml`, job
-`pytest`).
+silicon laptop under load. The whole suite took 9 minutes with four workers on a
+16-thread desktop under load, about half an hour of single-core work, most of
+it in `test_kernels_k6_p3.py`, `test_slice_cover.py`,
+`test_qutrit_m4_rank5.py`, and `test_t5_m3_lift.py`. CI allows 45 minutes per
+Python version (`.github/workflows/tests.yml`, job `pytest`).
 
 C++ (needs `cmake`, `ninja` and a C++20 compiler; no Python). CMake uses an
 installed Eigen 3.4 if one is found (`libeigen3-dev` on Ubuntu) and otherwise

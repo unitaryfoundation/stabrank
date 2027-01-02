@@ -18,7 +18,7 @@ jobs:
   pytest:
     name: Python ${{ matrix.python-version }}
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
@@ -48,7 +48,11 @@ jobs:
         run: uv lock --check
 
       - name: Run regression suite
-        run: uv run --extra test python -m pytest -q tests
+        # The tests of the verifier, the bound files, and the site import the
+        # challenge extra, and skip themselves without it. The suite is about
+        # half an hour of single-core work, so it runs on every core. loadfile
+        # keeps a file's tests on one worker, where they share fixtures.
+        run: uv run --extra test --extra challenge python -m pytest -q -rs tests -n auto --dist loadfile
 
   cpp-tests:
     name: C++ tests

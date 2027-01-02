@@ -7,7 +7,7 @@ per-copy exponent. These tests pin the definition to the paper's (Qassim,
 Pashayan, and Gosset, arXiv:2106.07740, Eq. 3), the exponent rule, the
 gluing identity behind it, the consistency of the cat cells with the
 qubit_H cells through chi(T^m)/2 <= chi(cat_m) <= chi(T^m) (their Eq. 4),
-and the thirteen committed bound files.
+and the committed bound files.
 """
 
 import glob
@@ -31,8 +31,13 @@ CAT_FILES = sorted(os.path.basename(p)[:-5]
                    for p in glob.glob(os.path.join(ROOT, "bounds", "cat-*.json")))
 UPPER = {2: 1, 3: 2, 4: 2, 5: 3, 6: 3, 7: 6, 8: 6}
 LOWER = {3: 2, 4: 2, 5: 3, 6: 3, 7: 4, 8: 4}
-# superseded cited lower bounds kept on disk (QPG's 3 at m = 7, 8)
+# superseded lower bounds kept on disk (QPG's 3 at m = 7, 8)
 SUPERSEDED_LOWER = {7: 3, 8: 3}
+# The files the track started with. Later bounds sit beside them, so the
+# checks on what a file cites apply to these and the rest hold for every cat file.
+FIRST_FILES = {f"cat-m{m}-upper-{r}" for m, r in UPPER.items()} \
+    | {f"cat-m{m}-lower-{r}" for m, r in LOWER.items()} \
+    | {f"cat-m{m}-lower-{r}" for m, r in SUPERSEDED_LOWER.items()}
 
 
 def _load(name):
@@ -120,10 +125,8 @@ def test_projection_and_bra_relations():
 
 # --------------------------------------------------------- the bound files ---
 
-def test_cat_files_present():
-    assert CAT_FILES == sorted([f"cat-m{m}-upper-{r}" for m, r in UPPER.items()]
-                               + [f"cat-m{m}-lower-{r}" for m, r in LOWER.items()]
-                               + [f"cat-m{m}-lower-{r}" for m, r in SUPERSEDED_LOWER.items()])
+def test_first_cat_files_stay_on_disk():
+    assert FIRST_FILES <= set(CAT_FILES)
 
 
 @pytest.mark.parametrize("name", CAT_FILES)
@@ -137,8 +140,10 @@ def test_cat_files_validate(name):
     assert not list(jsonschema.Draft202012Validator(schema).iter_errors(sub))
     errors, _ = tier_requirements(sub)
     assert errors == []
-    assert "2106.07740" in sub["provenance"]["reference"] or \
-        sub["provenance"]["reference"] == "stabrank verify_challenge"
+    reference = sub["provenance"]["reference"]
+    assert reference.strip()
+    if name in FIRST_FILES:
+        assert "2106.07740" in reference or reference == "stabrank verify_challenge"
 
 
 def test_cat_m_min():
@@ -169,7 +174,8 @@ def test_cat_upper_witnesses_verify(m):
 def test_cat_lower_tiers():
     """m = 3, 4 are exact rank-1 certificates; m = 5, 6 are the exact rank-2
     exclusion (verified); m = 7, 8 at rank 4 are the exact slice-and-lift
-    certificate; QPG's rank-3 citations at m = 7, 8 stay on disk, superseded."""
+    certificate; QPG's rank-3 bounds at m = 7, 8 stay on disk, superseded, and
+    carry an exact certificate of their own."""
     for m in (3, 4):
         sub = _load(f"cat-m{m}-lower-2")
         assert sub["certificate"]["exact"] is True
@@ -187,8 +193,10 @@ def test_cat_lower_tiers():
         assert sub["certificate"]["script"] == "verify_challenge/cert_cat_m7_lift.py"
         assert sub["certificate"]["expect"] == f"CERTIFIED chi(cat_{m}) >= 4"
         sub = _load(f"cat-m{m}-lower-3")
-        assert "certificate" not in sub and "lean" not in sub
-        assert verify(sub).tier == "cited"
+        assert "2106.07740" in sub["provenance"]["reference"]
+        assert sub["certificate"]["exact"] is True
+        assert sub["certificate"]["script"] == "verify_challenge/cert_cat_m7_to_m10_lift.py"
+        assert sub["certificate"]["expect"] == f"CERTIFIED chi(cat_{m}) >= 3"
     src = open(os.path.join(ROOT, "verify_challenge", "cert_cat_m7_lift.py")).read()
     for m in (7, 8):
         assert f'print("CERTIFIED chi(cat_{m}) >= 4")' in src
@@ -212,7 +220,7 @@ def test_cat_cells_consistent_with_qubit_H():
                 (sub["direction"] == "lower" and r > cur):
             best[key] = r
     common = sorted({k[1] for k in best if k[0] == "cat"} & {k[1] for k in best if k[0] == "qubit_H"})
-    assert common == [2, 3, 4, 5, 6, 7, 8]
+    assert set(common) >= set(range(2, 9))
     for m in common:
         cat_lo, cat_up = best.get(("cat", m, "lower"), 1), best[("cat", m, "upper")]
         h_lo, h_up = best.get(("qubit_H", m, "lower"), 1), best[("qubit_H", m, "upper")]

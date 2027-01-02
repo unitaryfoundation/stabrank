@@ -273,17 +273,39 @@ def test_sqrtt_galois_rank():
 
 # ------------------------------------------------------------- the cells ----
 
+# Every CS and sqrt(T) bound on the board. The tests below hold for all of
+# them, so merging a bound for either orbit needs no edit here.
 NEW_FILES = sorted(os.path.basename(p)[:-5] for pat in ("CS-*.json", "qubit_sqrtT-*.json")
                    for p in glob.glob(os.path.join(ROOT, "bounds", pat)))
-CELLS = {("CS", 1): (2, 2), ("CS", 2): (3, 3), ("CS", 3): (4, 6),
+# The best (lower, upper) pair per cell on 2026-12-23. A merge may improve a
+# cell or add one; it may not loosen one of these.
+CELLS = {("CS", 1): (2, 2), ("CS", 2): (3, 3), ("CS", 3): (6, 6), ("CS", 4): (7, 9),
          ("qubit_sqrtT", 1): (2, 2), ("qubit_sqrtT", 2): (3, 3),
          ("qubit_sqrtT", 3): (4, 4), ("qubit_sqrtT", 4): (5, 5),
-         ("qubit_sqrtT", 5): (6, 6), ("qubit_sqrtT", 6): (7, 12),
-         ("qubit_sqrtT", 7): (7, 12)}
+         ("qubit_sqrtT", 5): (6, 6), ("qubit_sqrtT", 6): (7, 8),
+         ("qubit_sqrtT", 7): (8, 12), ("qubit_sqrtT", 8): (9, 15),
+         ("qubit_sqrtT", 9): (10, 18), ("qubit_sqrtT", 10): (11, 24)}
 
 
-def test_new_bound_files_exist():
-    assert NEW_FILES == [
+def _best_bounds():
+    """(best lower, best upper) per cell over the files on disk."""
+    best = {}
+    for name in NEW_FILES:
+        sub = _load(name)
+        key = (sub["orbit"], sub["m"])
+        lo, up = best.get(key, (0, 10 ** 9))
+        if sub["direction"] == "upper":
+            up = min(up, sub["rank"])
+        else:
+            lo = max(lo, sub["rank"])
+        best[key] = (lo, up)
+    return best
+
+
+def test_first_bound_files_stay_on_disk():
+    """A superseded bound keeps its file, so the files the two orbits
+    started with are all still there."""
+    assert set(NEW_FILES) >= {
         "CS-m1-lower-2", "CS-m1-upper-2", "CS-m2-lower-3", "CS-m2-upper-3",
         "CS-m3-lower-3", "CS-m3-lower-4", "CS-m3-upper-6",
         "qubit_sqrtT-m1-lower-2", "qubit_sqrtT-m1-upper-2", "qubit_sqrtT-m2-lower-3",
@@ -291,7 +313,7 @@ def test_new_bound_files_exist():
         "qubit_sqrtT-m4-lower-4", "qubit_sqrtT-m4-lower-5", "qubit_sqrtT-m4-upper-5",
         "qubit_sqrtT-m5-lower-6", "qubit_sqrtT-m5-upper-6", "qubit_sqrtT-m6-lower-6",
         "qubit_sqrtT-m6-lower-7", "qubit_sqrtT-m6-upper-12", "qubit_sqrtT-m7-lower-7",
-        "qubit_sqrtT-m7-upper-12"]
+        "qubit_sqrtT-m7-upper-12"}
 
 
 @pytest.mark.parametrize("name", NEW_FILES)
@@ -304,25 +326,19 @@ def test_new_bound_files_validate(name):
     assert not list(jsonschema.Draft202012Validator(schema).iter_errors(sub))
     errors, _ = tier_requirements(sub)
     assert errors == []
-    lo, up = CELLS[(sub["orbit"], sub["m"])]
+    # no bound on disk, superseded or not, contradicts the best one opposite
+    lo, up = _best_bounds()[(sub["orbit"], sub["m"])]
     if sub["direction"] == "upper":
-        assert sub["rank"] == up
+        assert sub["rank"] >= lo
     else:
-        assert sub["rank"] <= lo
+        assert sub["rank"] <= up
 
 
 def test_best_bounds_per_cell():
-    best = {}
-    for name in NEW_FILES:
-        sub = _load(name)
-        key = (sub["orbit"], sub["m"])
-        lo, up = best.get(key, (0, 10 ** 9))
-        if sub["direction"] == "upper":
-            up = min(up, sub["rank"])
-        else:
-            lo = max(lo, sub["rank"])
-        best[key] = (lo, up)
-    assert best == CELLS
+    best = _best_bounds()
+    for cell, (lo, up) in CELLS.items():
+        got_lo, got_up = best[cell]
+        assert lo <= got_lo <= got_up <= up, cell
 
 
 @pytest.mark.parametrize("name", [n for n in NEW_FILES if "upper" in n])
@@ -333,17 +349,22 @@ def test_new_upper_witnesses_verify_symbolically(name):
 
 @pytest.mark.parametrize("name", [n for n in NEW_FILES if "lower" in n])
 def test_new_certificate_claims_match(name):
-    """Each lower bound's claim string is printed by its script, which
-    names it in its docstring, and `exact` is declared exactly where the
-    argument is exact."""
+    """Each lower bound's claim string names the bound's own cell and rank,
+    a script whose docstring lists its claims lists and prints this one, and
+    `exact` is declared exactly where the argument is exact. A script that
+    delegates or computes its claims need not list them: the verifier runs it
+    and requires the line either way."""
     sub = _load(name)
     cert = sub["certificate"]
-    src = open(os.path.join(ROOT, cert["script"])).read()
-    assert cert["expect"] in src.split('"""')[1], "the docstring must list the claim"
     expect = cert["expect"]
-    assert (f'print("{expect}")' in src
-            or (expect.startswith("CERTIFIED chi(qubit_sqrtT^")
-                and 'print(f"CERTIFIED chi(qubit_sqrtT^{m}) >= {r}")' in src))
+    assert expect == f"CERTIFIED chi({sub['orbit']}^{sub['m']}) >= {sub['rank']}"
+    src = open(os.path.join(ROOT, cert["script"])).read()
+    doc = src.split('"""')[1]
+    if "CERTIFIED chi(" in doc:
+        assert expect in doc, "the docstring lists claims but not this one"
+        assert (f'print("{expect}")' in src
+                or (expect.startswith("CERTIFIED chi(qubit_sqrtT^")
+                    and 'print(f"CERTIFIED chi(qubit_sqrtT^{m}) >= {r}")' in src))
     # exact everywhere except the two certificates whose completeness rests on a search or a stored enumeration
     assert cert.get("exact", False) == (cert["script"] not in (
         "verify_challenge/cert_cs_m3_lift.py", "verify_challenge/cert_sqrtt_m6_rank6_attested.py"))
